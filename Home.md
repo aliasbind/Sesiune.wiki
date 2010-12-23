@@ -49,3 +49,25 @@
     <td> Amf. I? </td>
    </tr>
 </table>
+
+### Restanțe
+
+<table>
+  <tr>
+    <th> Materie </th>
+    <th> Data </th>
+    <th> Grupa </th>
+    <th> Sala </th>
+  </tr>
+  <tr rowspan="2">
+    <td> Algebra </td>
+    <td> 1 februarie, ora 14 </td>
+    <td> 143 144 </td>
+    <td> ? </td>
+  </tr>
+  <tr>
+    <td> 2 februarie, ora 14 </td>
+    <td> 141 142 </td>
+    <td> ? </td>
+  </tr>
+</table>
