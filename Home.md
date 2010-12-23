@@ -1,4 +1,4 @@
-## Examenele
+### Examene
 
 <table>
   <tr>
@@ -27,4 +27,23 @@
      <td> ? </td>
   </tr>
 </table>
+
+### Verificări
+
+<table>
+  <tr>
+    <th> Materie </th>
+    <th> Data </th>
+    <th> Sala </th>
+  </tr>
+  <tr>
+    <td> Tehnici Web </td>
+    <td> 3-11 ianuarie </td>
+    <td> 221A / 308 </td>
+  </tr>
+  <tr>
+    <td> Tehnici Avansate de Programare </td>
+    <td> 12 ianuarie </td>
+    <td> ? </td>
+   </tr>
 </table>
