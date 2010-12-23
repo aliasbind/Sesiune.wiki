@@ -40,12 +40,12 @@
   </tr>
   <tr>
     <td> Tehnici Web [[★|https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor]] </td>
-    <td> 3-11 ianuarie </td>
+    <td> 3-11 ianuarie, ora 9 / 11 </td>
     <td> 221A / 308 </td>
   </tr>
   <tr>
     <td> Tehnici Avansate de Programare </td>
-    <td> 12 ianuarie </td>
+    <td> 12 ianuarie, ora 10? </td>
     <td> ? </td>
    </tr>
 </table>
