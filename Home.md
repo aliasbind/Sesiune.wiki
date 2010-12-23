@@ -37,7 +37,7 @@
     <th> Sala </th>
   </tr>
   <tr>
-    <td> Tehnici Web **[[\(^{[*]}\)|https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor]]** </td>
+    <td> Tehnici Web [[★|https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor]] </td>
     <td> 3-11 ianuarie </td>
     <td> 221A / 308 </td>
   </tr>
