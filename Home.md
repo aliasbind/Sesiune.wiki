@@ -46,7 +46,7 @@
   <tr>
     <td> Tehnici Avansate de Programare </td>
     <td> 12 ianuarie, ora 10? </td>
-    <td> Amf. I? </td>
+    <td> Amf. III? </td>
    </tr>
 </table>
 
