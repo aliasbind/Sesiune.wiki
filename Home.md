@@ -74,14 +74,16 @@
     <td rowspan="3"> Logică matematică și computațională </td>
     <td> 20 ianuarie, ora 11 </td>
     <td> 142 </td>
-    <td rowspan="3"> 219 </td>
+    <td> 219 </td>
   </tr>
   <tr>
     <td> 21 ianuarie, ora 8 </td>
     <td> 143 144 </td>
+    <td> 219 </td>
   </tr>
   <tr>
     <td> 21 ianuarie, ora 11 </td>
     <td> 141 </td>
+    <td> 219 </td>
   </tr>
 </table>
