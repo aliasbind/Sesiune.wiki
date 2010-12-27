@@ -71,7 +71,7 @@
     <td> Amf. II </td>
   </tr>
   <tr>
-    <td rowspan="3"> Logică matematică și computațională </td>
+    <td rowspan="3"> Logică </td>
     <td> 20 ianuarie, ora 11 </td>
     <td> 142 </td>
     <td> 219 </td>
