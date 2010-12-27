@@ -11,22 +11,22 @@
   <tr>
      <td> Geometrie Computațională </td>
      <td> 20 ianuarie, ora 10 </td>
-     <td> ? </td>
+     <td> Amf. III </td>
    </tr>
    <tr>
      <td> Calculabilitate și complexitate </td>
      <td> 25 ianuarie, ora 10 </td>
-     <td> ? </td>
+     <td> Amf. II </td>
    </tr>
    <tr>
      <td> Sisteme de operare </td>
      <td> 28 ianuarie, ora 8 </td>
-     <td> ? </td>
+     <td> Amf. II </td>
    </tr>
    <tr>
      <td> Probabilități </td>
      <td> 3 februarie, ora 14 </td>
-     <td> ? </td>
+     <td> Amf. Parter </td>
   </tr>
 </table>
 
@@ -63,14 +63,14 @@
     <td rowspan="2"> Algebră 1 </td>
     <td> 1 februarie, ora 14 </td>
     <td> 143 144 </td>
-    <td> ? </td>
+    <td> Amf. Parter </td>
   </tr>
   <tr>
     <td> 2 februarie, ora 14 </td>
     <td> 141 142 </td>
-    <td> ? </td>
+    <td> Amf. II </td>
   </tr>
-<tr>
+  <tr>
     <td rowspan="3"> Logică matematică și computațională </td>
     <td> 20 ianuarie, ora 11 </td>
     <td> 142 </td>
