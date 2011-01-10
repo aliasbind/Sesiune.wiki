@@ -87,3 +87,9 @@
     <td> 219 </td>
   </tr>
 </table>
+
+## News
+
+### 10 Ianuarie 2010
+Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/SO/probleme%20rezolvate]]. Toate problemele
+(mai putin A2) au primit binecuvântarea d-lui Drăgulici.
