@@ -39,14 +39,14 @@
     <th> Sala </th>
   </tr>
   <tr>
-    <td> Tehnici Web [[★|https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor]] </td>
-    <td> 3-11 ianuarie, ora 9 / 11 </td>
-    <td> 221A / 308 </td>
+    <td> <strike> Tehnici Web [[★|https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor]] </strike> </td>
+    <td> <strike> 3-11 ianuarie, ora 9 / 11 </strike> </td>
+    <td> <strike> 221A / 308 </strike> </td>
   </tr>
   <tr>
-    <td> Tehnici Avansate de Programare </td>
-    <td> 12 ianuarie, ora 10 </td>
-    <td> Amf. III </td>
+    <td> <strike> Tehnici Avansate de Programare </strike> </td>
+    <td> <strike> 12 ianuarie, ora 10 </strike> </td>
+    <td> <strike> Amf. III </strike> </td>
    </tr>
 </table>
 
