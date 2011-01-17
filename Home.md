@@ -9,17 +9,17 @@
      <th> Sala </th>
   </tr>
   <tr>
-     <td> Geometrie Computațională </td>
+     <td> [[Geometrie Computațională|http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)]] </td>
      <td> 20 ianuarie, ora 10 </td>
      <td> Amf. III </td>
    </tr>
    <tr>
-     <td> Calculabilitate și complexitate </td>
+     <td> [[Calculabilitate și complexitate|http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)]] </td>
      <td> 25 ianuarie, ora 10 </td>
      <td> Amf. II </td>
    </tr>
    <tr>
-     <td> Sisteme de operare </td>
+     <td> [[Sisteme de operare|http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)]] </td>
      <td> 28 ianuarie, ora 8 </td>
      <td> Amf. II </td>
    </tr>
