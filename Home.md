@@ -2,7 +2,7 @@
 
 ### Examene
 
-<table>
+<table style="font-size:2em">
   <tr>
      <th> Materie </th>
      <th> Data </th>
