@@ -9,9 +9,9 @@
      <th> Sala </th>
   </tr>
   <tr>
-     <td> [[Geometrie Computațională|http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)]] </td>
-     <td> 20 ianuarie, ora 10 </td>
-     <td> Amf. III </td>
+     <td> <strike> [[Geometrie Computațională|http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)]] </strike> </td>
+     <td> <strike> 20 ianuarie, ora 10 </strike> </td>
+     <td> <strike> Amf. III </strike> </td>
    </tr>
    <tr>
      <td> [[Calculabilitate și complexitate|http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)]] </td>
