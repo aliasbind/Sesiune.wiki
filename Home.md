@@ -2,6 +2,7 @@
 
 ### Examene
 
+<blockquote>
 <table>
   <tr>
      <th> Materie </th>
@@ -29,9 +30,10 @@
      <td> Amf. Parter </td>
   </tr>
 </table>
-
+</blockquote>
 ### Verificări
 
+<blockquote>
 <table>
   <tr>
     <th> Materie </th>
@@ -49,10 +51,12 @@
     <td> <strike> Amf. III </strike> </td>
    </tr>
 </table>
+</blockquote>
 
 ### Restanțe
 
-<table>
+<blockquote>
+<table border="1">
   <tr>
     <th> Materie </th>
     <th> Data </th>
@@ -72,9 +76,9 @@
   </tr>
   <tr>
     <td rowspan="3"> Logică </td>
-    <td> 20 ianuarie, ora 11 </td>
-    <td> 142 </td>
-    <td> 219 </td>
+    <td> <strike> 20 ianuarie, ora 11 </strike> </td>
+    <td> <strike> 142 </strike> </td>
+    <td> <strike> 219 </strike> </td>
   </tr>
   <tr>
     <td> 21 ianuarie, ora 8 </td>
@@ -87,6 +91,7 @@
     <td> 219 </td>
   </tr>
 </table>
+</blockquote>
 
 ## News
 
