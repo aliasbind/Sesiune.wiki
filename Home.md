@@ -2,56 +2,18 @@
 
 ### Examene
 
-<blockquote>
-<table>
-  <tr>
-     <th> Materie </th>
-     <th> Data </th>
-     <th> Sala </th>
-  </tr>
-  <tr>
-     <td> <strike> [[Geometrie Computațională|http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)]] </strike> </td>
-     <td> <strike> 20 ianuarie, ora 10 </strike> </td>
-     <td> <strike> Amf. III </strike> </td>
-   </tr>
-   <tr>
-     <td> [[Calculabilitate și complexitate|http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)]] </td>
-     <td> 25 ianuarie, ora 10 </td>
-     <td> Amf. II </td>
-   </tr>
-   <tr>
-     <td> [[Sisteme de operare|http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)]] </td>
-     <td> 28 ianuarie, ora 8 </td>
-     <td> Amf. II </td>
-   </tr>
-   <tr>
-     <td> Probabilități </td>
-     <td> 3 februarie, ora 14 </td>
-     <td> Amf. Parter </td>
-  </tr>
-</table>
-</blockquote>
-### Verificări
+>|                   Materie                        |                Data                    |           Sala             |
+>|:-------------------------------------------------|:---------------------------------------|:---------------------------|
+>| <del> [Geometrie Computațională][GC] </del>      | <del> 20 ianuarie, ora 10 </del>       |    <del> Amf. III </del>
+>| [Calculabilitate și complexitate][GC]            |          25 ianuarie, ora 10           |          Amf. II
+>| [Sisteme de operare][SO]                         |          28 ianuarie, ora 8            |          Amf. II
+>| Probabilități                                    |          3 februarie, ora 14           |          Amf. Parter
 
-<blockquote>
-<table>
-  <tr>
-    <th> Materie </th>
-    <th> Data </th>
-    <th> Sala </th>
-  </tr>
-  <tr>
-    <td> <strike> Tehnici Web [[★|https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor]] </strike> </td>
-    <td> <strike> 3-11 ianuarie, ora 9 / 11 </strike> </td>
-    <td> <strike> 221A / 308 </strike> </td>
-  </tr>
-  <tr>
-    <td> <strike> Tehnici Avansate de Programare </strike> </td>
-    <td> <strike> 12 ianuarie, ora 10 </strike> </td>
-    <td> <strike> Amf. III </strike> </td>
-   </tr>
-</table>
-</blockquote>
+### Verificări
+>|                   Materie                        |                Data                    |           Sala             |
+>|:-------------------------------------------------|:---------------------------------------|:---------------------------|
+>|<del> Tehnici Web [★][TW] </del>                  | <del> 3-11 ianuarie, ora 9 / 11 </del> | <del> 221A / 308 </del> 
+>|<del> Tehnici Avansate de Programare </del>       | <del> 12 ianuarie, ora 10 </del>       | <del> Amf. III </del> 
 
 ### Restanțe
 
@@ -98,3 +60,8 @@
 ### 10 Ianuarie 2010
 Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/SO/probleme%20rezolvate]]. Toate problemele
 (mai putin A2) au primit binecuvântarea d-lui Drăgulici.
+
+[GC]:http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)
+[CC]:http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)
+[SO]:http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)
+[TW]:https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor
