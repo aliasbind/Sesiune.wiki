@@ -20,7 +20,7 @@
 >|----------------------------------|-----------------------------------|----------------------|---------------------|
 >|              Algebră 1           |  1 februarie, ora 14              |    143 144           |   Amf. Parter       
 >|                                  |  2 februarie, ora 14              |    141 142           |   Amf. II           
->|              Logică              |  <del> 20 ianuarie, ora 11 </del> | <del> 142 </del>     | <del> 219 </del>
+>|        <del> Logică </del>       |  <del> 20 ianuarie, ora 11 </del> | <del> 142 </del>     | <del> 219 </del>
 >|                                  |  <del> 21 ianuarie, ora 8  </del> | <del> 143 144 </del> | <del> 219 </del>
 >|                                  |  <del> 21 ianuarie, ora 11 </del> | <del> 141 </del>     | <del> 219 </del>
 
