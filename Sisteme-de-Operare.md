@@ -44,4 +44,80 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
 **Rezolvare:**
 
-**TODO:** Sper să fac problema asta până în ora 19 (25/01).
+```c
+  #include <fcntl.h>
+  #include <stdio.h>
+  #include <stdlib.h>
+  #include <unistd.h>
+
+  int myFunct(char *f1, char *f2, int m, int n)
+  {
+      int fd_1, fd_2;
+
+      //Cum in cerinta scrie ca trebuie sa iau elementele dintre m si n,
+      //atunci trebuie sa fiu sigur ca m este strict mai mic ca n.
+      //Altfel, functia nu ar avea sens.
+      if( m > n )
+          return -1;
+
+      //Deschid fisierul 'f1' doar in citire
+      //si memorez descriptorul sau in fd_1
+      if( (fd_1 = open(f1, O_RDONLY)) < 0)
+      {
+          perror(f1);
+          return -1;
+      }
+
+      //Deschid fisierul 'f2' in citire si scriere, avand niste optiuni
+      //aditionale:
+      //
+      //O_RDWR = deschid fisierul in citire si scriere
+      //O_CREAT = creaza fisierul daca nu a fost creat
+      //O_APPEND = muta cursorul de citire/scriere la sfarsitul fisierului
+      //0644 = masca de drepturi pentru fisierul nou creat (daca nu a fost
+      //creat deja)
+      if( (fd_2 = open(f2, O_RDWR | O_CREAT | O_APPEND, 0644)) < 0)
+      {
+          perror(f2);
+          return -1;
+      }
+
+      //Mut cursorul de citire la pozitia 'm' a fisierului
+      if( lseek(fd_1, m, SEEK_SET) < 0)
+      {
+          perror(f1);
+          return -1;
+      }
+
+      int nr_de_char_scrisi = 0;
+
+      while(m <= n)
+      {
+          //Declar un char in care citesc din fisier.
+          char temp;
+
+          //Citesc un char.
+          if( read(fd_1, &temp, 1) < 0 )
+          {
+              perror(f1);
+              return -1;
+          }
+
+          //Verific daca char-ul citit este alfanumeric.
+          //Daca este, atunci il scriu in 'f2'.
+          if(isalnum(temp))
+          {
+              if( write(fd_2, &temp, 1) < 0 )
+              {
+                  perror(f2);
+                  return -1;
+              }
+
+              nr_de_char_scrisi++;
+          }
+
+          m++;
+      }
+      return nr_de_char_scrisi;
+  }
+```
