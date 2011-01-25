@@ -36,6 +36,11 @@
   }
 ```
 
+**Linkuri ajutătoare:**
+
+* [[read()|http://manpages.ubuntu.com/manpages/dapper/man2/read.2.html]]
+* [[perror()|http://manpages.ubuntu.com/manpages/dapper/man3/perror.3.html]]
+
 ### 2. Grupa 242 (2009 - 2010), Exercițiul 6.
 
 `int myFunct(char *f1, char *f2, int m, int n)`
@@ -49,6 +54,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
   #include <stdio.h>
   #include <stdlib.h>
   #include <unistd.h>
+  //fcntl.h conține constantele O_RDWR, O_RDONLY, O_CREAT, etc. și funcția open()
 
   int myFunct(char *f1, char *f2, int m, int n)
   {
@@ -121,3 +127,11 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
       return nr_de_char_scrisi;
   }
 ```
+
+**Linkuri ajutătoare:**
+
+* [[open()|http://manpages.ubuntu.com/manpages/dapper/man2/open.2.html]] A se observa că există două funcții având numele de `open`.
+* [[lseek()|http://manpages.ubuntu.com/manpages/dapper/man2/lseek.2.html]]
+* [[write()|http://manpages.ubuntu.com/manpages/dapper/man2/write.2.html]]
+* [[Articol Wikipedia despre masca de drepturi|http://en.wikipedia.org/wiki/Read_write_execute#Symbolic_notation]]
+* [[isalnum() și altele|http://manpages.ubuntu.com/manpages/maverick/en/man3/isalnum.3.html]]
