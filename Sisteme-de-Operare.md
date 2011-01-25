@@ -1,4 +1,6 @@
-# Probleme rezolvate
+# Sisteme de Operare
+
+## Probleme Rezolvate
 
 ### 1. Grupa 242 (2009 - 2010), Exercițiul 5. 
 
