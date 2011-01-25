@@ -21,7 +21,7 @@
       
       // Citesc '1' caracter din fisierul menționat de 
       // descriptorul 'fd' și îl pun în 'temp'.
-      if( read(fd, &temp, 1) < 0 )
+      if( read(fd, &temp, 1) >= 0 )
       {
           buf[*poz] = temp;
           (*poz)++;
