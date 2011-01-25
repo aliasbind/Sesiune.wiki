@@ -2,12 +2,12 @@
 
 ### Examene
 
->|                   Materie                        |                Data                    |           Sala             |
->|--------------------------------------------------|----------------------------------------|----------------------------|
->| <del> [Geometrie Computațională][GC] </del>      |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
->|       [Calculabilitate și complexitate][CC]      |          25 ianuarie, ora 10           |          Amf. II
->|       [Sisteme de operare][SO]                   |          28 ianuarie, ora 8            |          Amf. II
->|       Probabilități                              |          3 februarie, ora 14           |          Amf. Parter
+>|                   Materie                         |                Data                    |           Sala             |
+>|---------------------------------------------------|----------------------------------------|----------------------------|
+>| <del> [Geometrie Computațională][GC] </del>       |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
+>| <del> [Calculabilitate și complexitate][CC] </del>|    <del> 25 ianuarie, ora 10 </del>    |    <del> Amf. II  </del>
+>|       [Sisteme de operare][SO]                    |          28 ianuarie, ora 8            |          Amf. II
+>|       Probabilități                               |          3 februarie, ora 14           |          Amf. Parter
 
 ### Verificări
 >|                   Materie                        |                Data                    |           Sala             |
