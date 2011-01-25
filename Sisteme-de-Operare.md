@@ -19,7 +19,7 @@
   {
       char temp;
       
-      // Citesc '1' caracter din fisierul menționat de 
+      // Citesc '1' caracter din fișierul menționat de 
       // descriptorul 'fd' și îl pun în 'temp'.
       if( read(fd, &temp, 1) >= 0 )
       {
@@ -54,27 +54,27 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
   {
       int fd_1, fd_2;
 
-      //Cum in cerinta scrie ca trebuie sa iau elementele dintre m si n,
-      //atunci trebuie sa fiu sigur ca m este strict mai mic ca n.
-      //Altfel, functia nu ar avea sens.
+      //Cum în cerință scrie că trebuie să iau elementele dintre 'm' și 'n',
+      //atunci trebuie să fiu sigur că 'm' este strict mai mic ca 'n'.
+      //Altfel, funcția nu ar avea sens.
       if( m > n )
           return -1;
 
-      //Deschid fisierul 'f1' doar in citire
-      //si memorez descriptorul sau in fd_1
+      //Deschid fișierul 'f1' doar în citire
+      //și memorez descriptorul său în fd_1
       if( (fd_1 = open(f1, O_RDONLY)) < 0)
       {
           perror(f1);
           return -1;
       }
 
-      //Deschid fisierul 'f2' in citire si scriere, avand niste optiuni
-      //aditionale:
+      //Deschid fișierul 'f2' în citire și scriere, având niște opțiuni
+      //suplimentare:
       //
-      //O_RDWR = deschid fisierul in citire si scriere
-      //O_CREAT = creaza fisierul daca nu a fost creat
-      //O_APPEND = muta cursorul de citire/scriere la sfarsitul fisierului
-      //0644 = masca de drepturi pentru fisierul nou creat (daca nu a fost
+      //O_RDWR = deschid fișierul în citire și scriere
+      //O_CREAT = crează fișierul dacă nu a fost creat
+      //O_APPEND = mută cursorul de citire/scriere la sfârșitul fișierului
+      //0644 = masca de drepturi pentru fișierul nou creat (dacă nu a fost
       //creat deja)
       if( (fd_2 = open(f2, O_RDWR | O_CREAT | O_APPEND, 0644)) < 0)
       {
@@ -82,7 +82,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
           return -1;
       }
 
-      //Mut cursorul de citire la pozitia 'm' a fisierului
+      //Mut cursorul de citire la poziția 'm' a fișierului
       if( lseek(fd_1, m, SEEK_SET) < 0)
       {
           perror(f1);
@@ -93,7 +93,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
       while(m <= n)
       {
-          //Declar un char in care citesc din fisier.
+          //Declar un char in care citesc din fișier.
           char temp;
 
           //Citesc un char.
@@ -103,8 +103,8 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
               return -1;
           }
 
-          //Verific daca char-ul citit este alfanumeric.
-          //Daca este, atunci il scriu in 'f2'.
+          //Verific dacă char-ul citit este alfanumeric.
+          //Dacă este, atunci îl scriu în 'f2'.
           if(isalnum(temp))
           {
               if( write(fd_2, &temp, 1) < 0 )
