@@ -1,5 +1,8 @@
 # Sisteme de Operare
 
+**UPDATE 26.01 22:00**  
+Adăugată o problemă cu Shared Memory (Memorie Partajată) (Problema 5).
+
 **UPDATE 26.01 18:15**  
 M-am uitat puțin peste semafoare și am ajuns la concluzia că o să dureze ceva până o sa le înțeleg. Sper să reușesc să le bag la cap și voi posta (sper) ceva probleme cu ele mâine.
 
