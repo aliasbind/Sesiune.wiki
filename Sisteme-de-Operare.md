@@ -41,6 +41,8 @@
 * [[read()|http://manpages.ubuntu.com/manpages/dapper/man2/read.2.html]]
 * [[perror()|http://manpages.ubuntu.com/manpages/dapper/man3/perror.3.html]]
 
+***
+
 ### 2. Grupa 242 (2009 - 2010), Exercițiul 6.
 
 `int myFunct(char *f1, char *f2, int m, int n)`
@@ -135,3 +137,63 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 * [[write()|http://manpages.ubuntu.com/manpages/dapper/man2/write.2.html]]
 * [[Articol Wikipedia despre masca de drepturi|http://en.wikipedia.org/wiki/Read_write_execute#Symbolic_notation]]
 * [[isalnum() și altele|http://manpages.ubuntu.com/manpages/maverick/en/man3/isalnum.3.html]]
+
+***
+
+### 3. Grupa 231 (2009 - 2010), Exercițiul 5.
+
+`int myFunct(int *tab, int n)`
+
+`tab` este o listă de identificatori a `n` procese fiu. Funcția așteaptă terminarea tuturor proceselor din tabelă. Dacă cel puțin un proces nu s-a terminat, atunci se returnează `-1`. Dacă toate procesele s-au terminat, se returnează media aritmetică a codurilor de retur.
+
+```c
+  #include <stdlib.h>
+  #include <unistd.h>
+
+  int myFunct(int *tab, int n)
+  {
+      int i;
+      int suma_exit_statusurilor = 0;
+      
+      //Luăm pe rând toate pid-urile din vector
+      for(i=0; i<n; i++)
+      {
+          //wait_ret = reține valoarea returnată de un apel al funcției waitpid()
+          int wait_ret;
+          
+          //status = variabila în care se rețin informații legate de apelul waitpid()
+          int status;
+
+          //Facem un waitpid() neblocant (WNOHANG) asupra PID-ului curent (tab[i])
+          if( (wait_ret = waitpid(tab[i], &status, WNOHANG)) < 0)
+          {
+              //Deși în cerință nu scria ce să facem în cazul în care waitpid()
+              //eșuează am presupus că funcția ar returna, și în acest caz, -1.
+              
+              perror("waitpid");
+              return -1;
+          }
+
+          //În cazul în care, waitpid() returnează 0, atunci
+          //înseamnă că procesul curent (tab[i]) nu și-a terminat execuția.
+          //Deci, putem returna -1 conform cerinței.
+          if(wait_ret == 0)
+          {
+              return -1;
+          }
+
+          //Dacă waitpid() a returnat o valoare strict pozitivă,
+          //atunci luăm valoare de retur a procesului fiu și o adunăm
+          //la sumă.
+          suma_exit_statusurilor += WIFEXITED(status);
+      }
+
+      //Returnăm media aritmetică a valorilor de retur a proceselor fiu,
+      //având PID-urile în vectorul 'tab'.
+      return suma_exit_statusurilor / n;
+  }
+```
+
+**Linkuri ajutătoare:**
+
+* [[waitpid()|http://manpages.ubuntu.com/manpages/dapper/man2/wait.2.html]]. Aveți aici informații și despre `WNOHANG` și `WIFEXITED`.
