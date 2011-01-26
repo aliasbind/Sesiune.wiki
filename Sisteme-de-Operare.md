@@ -282,6 +282,8 @@ Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int 
 
 ## 5. Grupa 243 (2009-2010), Exercițiul 5 (Shared Memory)
 
+Problemă rezolvată de Eugen.
+
 Să se scrie o funcție `int myFunc(key_ t cheie)` care să transforme literele mici în litere mari și invers, din stringul de la începutul segmentului de memorie desemnat de `cheie`.
 
 ```c
