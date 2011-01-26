@@ -287,7 +287,7 @@ Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int 
 
 Problemă rezolvată de Eugen.
 
-Să se scrie o funcție `int myFunc(key_ t cheie)` care să transforme literele mici în litere mari și invers, din stringul de la începutul segmentului de memorie desemnat de `cheie`.
+Să se scrie o funcție `int myFunc(key_t cheie)` care să transforme literele mici în litere mari și invers, din stringul de la începutul segmentului de memorie desemnat de `cheie`.
 
 ```c
   #include <ctype.h>
