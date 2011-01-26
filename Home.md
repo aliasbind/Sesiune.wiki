@@ -6,14 +6,18 @@
 >|---------------------------------------------------|----------------------------------------|----------------------------|
 >| <del> [Geometrie Computațională][GC] </del>       |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
 >| <del> [Calculabilitate și complexitate][CC] </del>|    <del> 25 ianuarie, ora 10 </del>    |    <del> Amf. II  </del>
->|       [Sisteme de operare][SO] [★][SO_WIKI]        |          28 ianuarie, ora 8            |          Amf. II
+>|       [Sisteme de operare][SO] [★][SO_WIKI]       |          28 ianuarie, ora 8            |          Amf. II
 >|       Probabilități                               |          3 februarie, ora 14           |          Amf. Parter
+
+***
 
 ### Verificări
 >|                   Materie                        |                Data                    |           Sala             |
 >|--------------------------------------------------|----------------------------------------|----------------------------|
 >|<del> Tehnici Web [★][TW] </del>                  | <del> 3-11 ianuarie, ora 9 / 11 </del> | <del> 221A / 308 </del> 
 >|<del> Tehnici Avansate de Programare </del>       | <del> 12 ianuarie, ora 10 </del>       | <del> Amf. III </del> 
+
+***
 
 ### Restanțe
 >|               Materie            |         Data                      |      Grupa           |      Sala           |
@@ -23,6 +27,8 @@
 >|        <del> Logică </del>       |  <del> 20 ianuarie, ora 11 </del> | <del> 142 </del>     | <del> 219 </del>
 >|                                  |  <del> 21 ianuarie, ora 8  </del> | <del> 143 144 </del> | <del> 219 </del>
 >|                                  |  <del> 21 ianuarie, ora 11 </del> | <del> 141 </del>     | <del> 219 </del>
+
+***
 
 ## News
 
