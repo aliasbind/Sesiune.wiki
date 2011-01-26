@@ -15,7 +15,7 @@ Recomand să vedeți și pagina despre [[Pointeri]].
 
 ## Probleme Rezolvate
 
-### 1. Grupa 242 (2009 - 2010), Exercițiul 5. 
+### 1. Grupa 242 (2009 - 2010), Exercițiul 5. (Fișiere)
 
 `int myFunct(char *buf,int fd, int *poz)`
 
@@ -51,7 +51,7 @@ Recomand să vedeți și pagina despre [[Pointeri]].
 
 ***
 
-### 2. Grupa 242 (2009 - 2010), Exercițiul 6.
+### 2. Grupa 242 (2009 - 2010), Exercițiul 6. (Fișiere)
 
 `int myFunct(char *f1, char *f2, int m, int n)`
 
@@ -143,7 +143,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
 ***
 
-### 3. Grupa 231 (2009 - 2010), Exercițiul 5.
+### 3. Grupa 231 (2009 - 2010), Exercițiul 5. (Procese)
 
 `int myFunct(int *tab, int n)`
 
@@ -202,7 +202,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
 ***
 
-## 4. Grupa 232 (2009-2010), Exercițiul 6
+## 4. Grupa 232 (2009-2010), Exercițiul 6 (Semnale)
 
 Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int val)` *(sic)* care lansează un proces fiu care mai întâi maschează **(cum?)** semnalele din vectorul tab, ce are lungime `n` și apoi va executa funcția desemnată de `funct` cu argumentul `val`. Se va returna `-1` în caz de eroare sau dacă procesul fiu nu s-a terminat normal și `0` altfel.
 
@@ -277,3 +277,60 @@ Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int 
 * [[sigprocmask()|http://manpages.ubuntu.com/manpages/jaunty/man2/sigprocmask.2.html]]
 * [[fork()|http://manpages.ubuntu.com/manpages/jaunty/man2/fork.2.html]]
 * [[exit()|http://manpages.ubuntu.com/manpages/intrepid/man3/exit.3.html]]
+
+***
+
+## 5. Grupa 243 (2009-2010), Exercițiul 5 (Shared Memory)
+
+Să se scrie o funcție `int myFunc(key_ t cheie)` care să transforme literele mici în litere mari și invers, din stringul de la începutul segmentului de memorie desemnat de `cheie`.
+
+```c
+  #include <ctype.h>
+  #include <stdlib.h>
+  #include <sys/ipc.h>
+  #include <sys/shm.h>
+  #include <unistd.h>
+
+  int myFunct(key_t cheie)
+  {
+      //Presupunem dimensiunea memoriei partajate ca fiind de 100,
+      //întrucât în cerință nu se zice cât este.
+      int dim = 100;
+
+      //Accesăm prin funcția corespunzătoare cu ajutorul cheii.
+      int get;
+      get = shmget(cheie, dim, 0666);
+      if(get < 0)
+      {
+          return -1;
+      }
+
+      //Atașăm segmentul de memorie partajat la variabila 'str'.
+      char *str;
+      str = (char *) shmat(get, NULL, 0);
+      if(str == (void *) -1) 
+      {
+          return -1;
+      }
+
+      //Odată atașat, peste acest segment se pot desfășura operații
+      //ca în orice alt vector alocat cu 'malloc'
+      char *ss;
+      for(ss = str; (*ss) != '\\0'; ss++)
+      {
+          if(islower(*ss))  //caz literă mică
+              (*ss) = toupper(*ss);
+          else
+              if(isupper(*ss)) //caz literă mare
+                  (*ss) = tolower(*ss);
+      }
+
+      //Detașăm segmentul de memorie.
+      if(shmdt(str) < 0)
+      {
+          return -1;
+      }
+
+      return 0;
+  }
+```
