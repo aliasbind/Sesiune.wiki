@@ -1,5 +1,3 @@
-## Când și unde
-
 ### Examene
 
 >|                   Materie                         |                Data                    |           Sala             |
