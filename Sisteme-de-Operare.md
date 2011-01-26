@@ -1,5 +1,7 @@
 # Sisteme de Operare
 
+Recomand să vedeți și pagina despre [[Pointeri]].
+
 ## Probleme Rezolvate
 
 ### 1. Grupa 242 (2009 - 2010), Exercițiul 5. 
