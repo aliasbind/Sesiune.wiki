@@ -1,5 +1,8 @@
 # Sisteme de Operare
 
+**UPDATE 26.01 17:35**  
+Am mai adăugat o problemă cu semnale (Problema 4).
+
 **UPDATE 26.01 17:00**  
 Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui Baranga să folosim funcția asta la examen. (Mulțumesc, Eugen!).
 
@@ -193,3 +196,81 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 **Linkuri ajutătoare:**
 
 * [[waitpid()|http://manpages.ubuntu.com/manpages/dapper/man2/wait.2.html]]. Aveți aici informații și despre `WNOHANG` și `WIFEXITED`.
+
+***
+
+## 4. Grupa 232 (2009-2010), Exercițiul 6
+
+Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int val)` *(sic)* care lansează un proces fiu care mai întâi maschează **(cum?)** semnalele din vectorul tab, ce are lungime `n` și apoi va executa funcția desemnată de `funct` cu argumentul `val`. Se va returna `-1` în caz de eroare sau dacă procesul fiu nu s-a terminat normal și `0` altfel.
+
+**NOTĂ:** Nu este menționat clar cum se face mascarea (sau nu înțeleg eu), așa că am presupus că toate acele semnale din vectorul `tab` sunt mascate ca fiind ignorate. Totodată, header-ul dat în cerință este greșit.
+
+```c
+
+  int myFunct(int *tab, int n, void (funct) (int x), int val)
+  {
+      //Se creează un proces fiu. Din acest moment există două procese, ambele executând
+      //aceleași instrucțiuni până la al doilea 'if'.
+      pid_t child = fork();
+
+      //Se verifică dacă fork-ul s-a realizat cu succes. În cazul în care a eșuat, înseamnă
+      //că un proces nou nu a mai fost creat, iar funcția returnează -1
+      if(child < 0)
+      {
+          return -1;
+      }
+
+      //Aici se verifică dacă procesul este fiul. 
+      //Dacă da, se execută instrucțiunile explicate în cerință.
+      //(dacă child este 0, atunci înseamnă că ne aflăm în fiu)
+      if(child == 0)
+      {
+          //Declarăm o "mulțime de semnale".
+          //Aceasta este un fel de vector în care sunt reținute semnalele.
+          //Peste un 'sigset_t' se execută operații folosind anumite funcții
+          //(vezi mai jos la Linkuri ajutătoare).
+          sigset_t sset;
+
+          //Golim mulțimea de semnale.
+          if( sigemptyset(&sset) < 0)
+              exit(1);
+
+          int i;
+
+          //Adăugăm pe rând toate elementele din `tab` în această mulțime
+          for(i=0; i<n; i++)
+              if( sigaddset(&sset, tab[i]) < 0)
+                  exit(1);
+
+          //Acum, peste toată mulțimea, punem o mască de ignorare.
+          //Altfel spus, toate semnalele din 'sset' vor fi ignorate de acum în colo.
+          if( sigprocmask(SIG_SETMASK, &sset, NULL) < 0)
+              exit(1);
+
+          //Apelăm funcția din cerință.
+          funct(val);
+          exit(0);
+      }
+
+      //Aici suntem înapoi în procesul tată.
+      //Ultimul exit(0) ne asigură că procesul fiu nu v-a mai ajunge
+      //vreodată să execute instrucțiunile care urmează.
+
+      //Facem un 'wait' până când procesul fiu se termină de executat, după care îi vom lua
+      //codul de retur și, într-un final vom returna cum spune cerința.
+      int status;
+      wait(&status);
+
+      if(WIFEXITED(status) == 0)
+          return 0;
+
+      return -1;
+  }
+```
+
+**Linkuri ajutătoare:**
+
+* [[Funcții în care se folosește 'sigset_t'|http://manpages.ubuntu.com/manpages/karmic/fr/man3/sigaddset.3.html]]
+* [[sigprocmask()|http://manpages.ubuntu.com/manpages/jaunty/man2/sigprocmask.2.html]]
+* [[fork()|http://manpages.ubuntu.com/manpages/jaunty/man2/fork.2.html]]
+* [[exit()|http://manpages.ubuntu.com/manpages/intrepid/man3/exit.3.html]]
