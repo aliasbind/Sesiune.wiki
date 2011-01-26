@@ -336,3 +336,8 @@ Să se scrie o funcție `int myFunc(key_ t cheie)` care să transforme literele 
       return 0;
   }
 ```
+
+**Linkuri ajutătoare:**
+
+* [[shmget()|http://manpages.ubuntu.com/manpages/jaunty/man2/shmget.2.html]]
+* [[shmat(), shmdt()|http://manpages.ubuntu.com/manpages/maverick/en/man2/shmat.2.html]]
