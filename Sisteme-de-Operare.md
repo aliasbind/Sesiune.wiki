@@ -1,7 +1,10 @@
 # Sisteme de Operare
 
+**UPDATE 26.01 18:15**  
+M-am uitat puțin peste semafoare și am ajuns la concluzia că o să dureze ceva până o sa le înțeleg. Sper să reușesc să le bag la cap și voi posta (sper) ceva probleme cu ele mâine.
+
 **UPDATE 26.01 17:35**  
-Am mai adăugat o problemă cu semnale (Problema 4).
+Am mai adăugat o problemă cu semnale (Problema 4). 
 
 **UPDATE 26.01 17:00**  
 Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui Baranga să folosim funcția asta la examen. (Mulțumesc, Eugen!).
