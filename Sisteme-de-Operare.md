@@ -1,5 +1,10 @@
 # Sisteme de Operare
 
+**UPDATE 26.01 17:00**  
+Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui Baranga să folosim funcția asta la examen. (Mulțumesc, Eugen!).
+
+***
+
 Recomand să vedeți și pagina despre [[Pointeri]].
 
 ## Probleme Rezolvate
@@ -30,10 +35,6 @@ Recomand să vedeți și pagina despre [[Pointeri]].
           return 0;
       }
       
-      // (Opțional) Apelez 'perror' care va afișa
-      // un mesaj de eroare în cazul în care apelul
-      // "read" eșuază.
-      perror("read");
       return -1;
   }
 ```
@@ -41,7 +42,6 @@ Recomand să vedeți și pagina despre [[Pointeri]].
 **Linkuri ajutătoare:**
 
 * [[read()|http://manpages.ubuntu.com/manpages/dapper/man2/read.2.html]]
-* [[perror()|http://manpages.ubuntu.com/manpages/dapper/man3/perror.3.html]]
 
 ***
 
@@ -74,7 +74,6 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
       //și memorez descriptorul său în fd_1
       if( (fd_1 = open(f1, O_RDONLY)) < 0)
       {
-          perror(f1);
           return -1;
       }
 
@@ -88,14 +87,12 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
       //creat deja)
       if( (fd_2 = open(f2, O_RDWR | O_CREAT | O_APPEND, 0644)) < 0)
       {
-          perror(f2);
           return -1;
       }
 
       //Mut cursorul de citire la poziția 'm' a fișierului
       if( lseek(fd_1, m, SEEK_SET) < 0)
       {
-          perror(f1);
           return -1;
       }
 
@@ -109,7 +106,6 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
           //Citesc un char.
           if( read(fd_1, &temp, 1) < 0 )
           {
-              perror(f1);
               return -1;
           }
 
@@ -119,7 +115,6 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
           {
               if( write(fd_2, &temp, 1) < 0 )
               {
-                  perror(f2);
                   return -1;
               }
 
@@ -172,7 +167,6 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
               //Deși în cerință nu scria ce să facem în cazul în care waitpid()
               //eșuează am presupus că funcția ar returna, și în acest caz, -1.
               
-              perror("waitpid");
               return -1;
           }
 
