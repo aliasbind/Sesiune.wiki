@@ -483,7 +483,7 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 
       char buf1, buf2;
       int bytes_cititi;
-      int end1;
+      int end1 = 0, end2 = 0;
       while(1)
       {
           if( (bytes_cititi = read(fd_1, &buf1, 1)) == 0 )
@@ -498,16 +498,19 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 
           if( (bytes_cititi = read(fd_2, &buf2, 1)) == 0)
           {
-              if(end1)
-                  return 0;
-              else
-                  return 1;
+              end2 = 1;
           }
           else
           {
               if(bytes_cititi < 0)
                   return -1;
           }
+
+          if(end1 == 1 && end2 == 1)
+              return 0;
+          
+          if(end1 != end2)
+              return 1;
 
           if(buf1 != buf2)
               return 1;
