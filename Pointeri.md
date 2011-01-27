@@ -1,4 +1,4 @@
-### Alocarea unui vector de întregi de lungime `n`
+### Alocarea unui vector de întregi de lungime 'n'
 
 ```c
   int *vec = (int *) malloc(sizeof(int) * n);
