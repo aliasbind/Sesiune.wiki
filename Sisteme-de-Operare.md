@@ -471,31 +471,46 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 
   int myFunct(char *f1, char *f2)
   {
+      //Descriptorii fișierelor 'f1', respectiv 'f2'.
       int fd_1, fd_2;
 
+      //Deschid 'f1' in mod read-only.
       fd_1 = open(f1, O_RDONLY);
       if(fd_1 < 0)
           return -1;
 
+      //Analog 'f2'.
       fd_2 = open(f2, O_RDONLY);
       if(fd_2 < 0)
           return -1;
 
+      //Bufferii în care citesc caracterele din fișiere.
       char buf1, buf2;
+
+      //Rețin aici numărul de bytes citiți la fiecare 'read'.
       int bytes_cititi;
+
+      //Variabile care le setez cu '1' atunci când am ajuns
+      //la sfârșitul fișierului respectiv.
       int end1 = 0, end2 = 0;
+
       while(1)
       {
+          //Citesc un byte din 'f1'.
           if( (bytes_cititi = read(fd_1, &buf1, 1)) == 0 )
           {
+              //În cazul în care am ajuns la sfârșitul fișierului, intru în acest
+              //'if' și îi spun programului că am ajuns la sfârșitul fișierului.
               end1 = 1;
           }
           else
           {
+              //Intru aici când apelul read 'eșuează'.
               if(bytes_cititi < 0)
                   return -1;
           }
 
+          //Analog ca în 'if'-ul precedent, dar pentru 'f2'.
           if( (bytes_cititi = read(fd_2, &buf2, 1)) == 0)
           {
               end2 = 1;
@@ -506,13 +521,19 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
                   return -1;
           }
 
+          //Verific dacă ultimul char citit din 'f1' este identic cu
+          //ultimul char citit din 'f2'. Dacă da, continui. Dacă nu mă opresc.
+          if(buf1 != buf2)
+              return 1;
+
+          //Verific dacă fișierul 'f1' și 'f2' au ajuns la End-Of-File
+          //în același timp. Dacă da, înseamnă că fișierele sunt identice.
           if(end1 == 1 && end2 == 1)
               return 0;
           
+          //Dacă unul din fișiere a terminat înaintea celuilalt,
+          //e clar că fișierele nu sunt identice.
           if(end1 != end2)
-              return 1;
-
-          if(buf1 != buf2)
               return 1;
       }
   }
