@@ -1,5 +1,8 @@
 # Sisteme de Operare
 
+**UPDATE 27.01 13:55**  
+Adăugată o problemă cu Semafoare (Problema 6).
+
 **UPDATE 26.01 22:00**  
 Adăugată o problemă cu Shared Memory (Memorie Partajată) (Problema 5).
 
@@ -344,3 +347,63 @@ Să se scrie o funcție `int myFunc(key_t cheie)` care să transforme literele m
 
 * [[shmget()|http://manpages.ubuntu.com/manpages/jaunty/man2/shmget.2.html]]
 * [[shmat(), shmdt()|http://manpages.ubuntu.com/manpages/maverick/en/man2/shmat.2.html]]
+
+***
+
+## 6. Grupa 231 (2009-2010), Exercițiul 6 (Semafoare)
+
+Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(sic)* unde `id` e identificatorul unui semafor, care apelează semaforizat functia desemnată de `f` (înainte de apel semaforul se decrementează și după apel semaforul se incrementează). La adresa desemnată de `ret` se va depune codul de retur al funcției `f`. Se lucrează doar cu primul semafor din vector. `myFunct` returnează `0` în caz de succes sau `-1` în caz de eroare.
+
+```c
+
+  #include <sys/sem.h>
+
+  //Din nou, header-ul funcției dat în cerință este greșit.
+  //Dacă aș fi pus '(int *) f()' în loc de 'int (f)()' mi-ar fi dat eroare la compilare.
+  //Presupun că header-ul e așa întrucât am dedus în același mod header-ul de la problema 4.
+  int myFunct(int id, int (f)(), int *ret)
+  {
+      //Pentru a executa operațiunile de incrementare / decrementare
+      //trebuie să definim o structură de tip 'sembuf' în care
+      //să detaliem ceea ce vrem să facem.
+      struct sembuf sb;
+
+      //Alegem primul (și, în cazul nostru, singurul) semafor 
+      //din array-ul de semafoare.
+      sb.sem_num = 0;
+
+      //Selectăm tipul operațiunii
+      //(Număr negativ = scade valoarea semaforului cu acea valoare)
+      //(Număr pozitiv = crește valoarea semaforului cu acea valoare)
+      //(Zero = funcția va intra într-o stare de așteptare până când valoarea
+      //semaforului va fi zero).
+      sb.sem_op = -1;
+
+      //Setăm lista de flaguri, în cazul nostru rămânând vidă.
+      sb.sem_flg = 0;
+
+      //Executăm operația de decrementare.
+      if(semop(id, &sb, 1) < 0)
+          return -1;
+
+      //Apelăm funcția dată ca parametru și memorăm valoarea în
+      //locul indicat de 'ret'.
+      *ret = f();
+
+      //Acum va trebui să facem o incrementare. Cum am definit adineaori care semafor și ce
+      //flaguri avem nevoie, nu va mai trebui decât să modificăm 'sem_op' să incrementeze.
+      sb.sem_op = 1;
+
+      //Executarea operației de incrementare.
+      if(semop(id, &sb, 1) < 0)
+          return -1;
+
+      return 0;
+  }
+```
+
+**Linkuri ajutătoare:**
+
+* [[semop()|http://manpages.ubuntu.com/manpages/maverick/man2/semop.2.html]]
+* [[Tutorial despre semafoare (scurt)|http://beej.us/guide/bgipc/output/html/multipage/semaphores.html]]
+* [[Tutorial despre semafoare (lung)|http://www.cs.cf.ac.uk/Dave/C/node26.html]]
