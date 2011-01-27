@@ -415,3 +415,39 @@ Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(si
 * [[semop()|http://manpages.ubuntu.com/manpages/maverick/man2/semop.2.html]]
 * [[Tutorial despre semafoare (scurt)|http://beej.us/guide/bgipc/output/html/multipage/semaphores.html]]
 * [[Tutorial despre semafoare (lung)|http://www.cs.cf.ac.uk/Dave/C/node26.html]]
+
+***
+
+## 7. Grupa 242 (2008-2009), Exercițiul 5 (Procese)
+
+Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor proceselor fiu, pune într-un vector pid-urile acestora și returnează adresa acestuia. De asemenea `*n` va reține numărul de procese fiu.
+
+**Rezolvare:**
+
+```c
+
+  int *myFunct(int *n)
+  {
+      int *copii = (int *) malloc(sizeof(int) * 256);
+      int wait_stat;
+      int nr_de_copii = 0;
+
+      while(1)
+      {
+          wait_stat = wait(NULL);
+
+          if(wait_stat < 0)
+          {
+              if(errno = ECHILD)
+              {
+                  *n = nr_de_copii;
+                  return copii;
+              }
+              return NULL;
+          }
+      }
+
+      copii[nr_de_copii] = wait_stat;
+      nr_de_copii++;
+  }
+```
