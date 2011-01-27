@@ -21,4 +21,5 @@ Ce e scris în partea superioară a unei celule este echivalent cu ce este scris
 
 Alocarea unei matrici dinamic presupune alocarea inițială a unui vector de vectori, apoi fiecare vector din acest vector îi vom aloca un vector de întregi. Simplu, nu?
 
-**TODO:** De ilustrat operațiunea asta.
+În fine, aveți aici o ilustrație a unei matrici cu 4 rânduri și 5 coloane:
+![vector](https://github.com/aliasbind/Sesiune/raw/master/img/matrice.png)
