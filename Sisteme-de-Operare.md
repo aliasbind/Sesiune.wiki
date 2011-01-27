@@ -426,6 +426,10 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
 
 ```c
 
+  #include <errno.h>
+  #include <stdlib.h>
+  #include <unistd.h>
+
   int *myFunct(int *n)
   {
       int *copii = (int *) malloc(sizeof(int) * 256);
