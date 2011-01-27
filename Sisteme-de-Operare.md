@@ -155,6 +155,8 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
 `tab` este o listă de identificatori a `n` procese fiu. Funcția așteaptă terminarea tuturor proceselor din tabelă. Dacă cel puțin un proces nu s-a terminat, atunci se returnează `-1`. Dacă toate procesele s-au terminat, se returnează media aritmetică a codurilor de retur.
 
+**Rezolvare:**
+
 ```c
   #include <stdlib.h>
   #include <unistd.h>
@@ -213,6 +215,8 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int val)` *(sic)* care lansează un proces fiu care mai întâi maschează **(cum?)** semnalele din vectorul tab, ce are lungime `n` și apoi va executa funcția desemnată de `funct` cu argumentul `val`. Se va returna `-1` în caz de eroare sau dacă procesul fiu nu s-a terminat normal și `0` altfel.
 
 **NOTĂ:** Nu este menționat clar cum se face mascarea (sau nu înțeleg eu), așa că am presupus că toate acele semnale din vectorul `tab` sunt mascate ca fiind ignorate. Totodată, header-ul dat în cerință este greșit.
+
+**Rezolvare:**
 
 ```c
 
@@ -292,6 +296,8 @@ Problemă rezolvată de Eugen.
 
 Să se scrie o funcție `int myFunc(key_t cheie)` care să transforme literele mici în litere mari și invers, din stringul de la începutul segmentului de memorie desemnat de `cheie`.
 
+**Rezolvare:**
+
 ```c
   #include <ctype.h>
   #include <stdlib.h>
@@ -353,6 +359,8 @@ Să se scrie o funcție `int myFunc(key_t cheie)` care să transforme literele m
 ## 6. Grupa 231 (2009-2010), Exercițiul 6 (Semafoare)
 
 Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(sic)* unde `id` e identificatorul unui semafor, care apelează semaforizat functia desemnată de `f` (înainte de apel semaforul se decrementează și după apel semaforul se incrementează). La adresa desemnată de `ret` se va depune codul de retur al funcției `f`. Se lucrează doar cu primul semafor din vector. `myFunct` returnează `0` în caz de succes sau `-1` în caz de eroare.
+
+**Rezolvare:**
 
 ```c
 
