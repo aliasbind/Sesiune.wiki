@@ -1,5 +1,8 @@
 # Sisteme de Operare
 
+**UPDATE 27.01 16:00 - 22:00 **  
+Adăugate încă două probleme cu procese și fișiere, cu tot cu comentarii în sursă.
+
 **UPDATE 27.01 13:55**  
 Adăugată o problemă cu Semafoare (Problema 6).
 
@@ -432,30 +435,47 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
 
   int *myFunct(int *n)
   {
+      //Nu știu câți fii are procesul, așa că o să presupun că are maxim 256.
       int *copii = (int *) malloc(sizeof(int) * 256);
+
+      //În 'wait_stat' memorez valoarea returnată de 'wait()'
       int wait_stat;
+
+      //Aici număr câți copii avea procesul în total.
       int nr_de_copii = 0;
 
       while(1)
       {
+          //Aștept un fiu să termine.
           wait_stat = wait(NULL);
 
+          //Verific dacă wait-ul s-a desfășurat cu succes.
           if(wait_stat < 0)
           {
+              //În cazul în care 'wait()' eșuează și setează errno cu
+              //valoarea ECHILD, înseamnă că toate procesele fiu s-au terminat. 
               if(errno = ECHILD)
               {
+                  //Setez *n-ul și returnez vectorul de piduri conform cerinței.
                   *n = nr_de_copii;
                   return copii;
               }
+
+              //Returnez NULL dacă wait eșuează cu oricare errno în
+              //afară de ECHILD.
               return NULL;
           }
           
+          //Adaug pid-ul copilului "wait-at" în vector.
           copii[nr_de_copii] = wait_stat;
           nr_de_copii++;
       }
   }
 ```
 
+**Linkuri ajutătoare:**
+
+* [[errno|http://manpages.ubuntu.com/manpages/maverick/man7/errno.h.7posix.html]]
 ***
 ## 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
 
