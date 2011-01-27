@@ -1,7 +1,7 @@
 # Sisteme de Operare
 
 **UPDATE 27.01 16:00 - 22:00 **  
-Adăugate încă două probleme cu procese și fișiere, cu tot cu comentarii în sursă.
+Adăugate încă două probleme cu procese și fișiere cu tot cu comentarii în sursă.
 
 **UPDATE 27.01 13:55**  
 Adăugată o problemă cu Semafoare (Problema 6).
@@ -476,7 +476,9 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
 **Linkuri ajutătoare:**
 
 * [[errno|http://manpages.ubuntu.com/manpages/maverick/man7/errno.h.7posix.html]]
+
 ***
+
 ## 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
 
 Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dacă fișierele cu numele dat de `f1` și `f2` coincid, și 1 altfel. Se întoarce `-1` în caz de eroare.
