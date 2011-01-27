@@ -445,9 +445,9 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
               }
               return NULL;
           }
+          
+          copii[nr_de_copii] = wait_stat;
+          nr_de_copii++;
       }
-
-      copii[nr_de_copii] = wait_stat;
-      nr_de_copii++;
   }
 ```
