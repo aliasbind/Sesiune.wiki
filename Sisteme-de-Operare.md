@@ -455,3 +455,62 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
       }
   }
 ```
+
+***
+## 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
+
+Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dacă fișierele cu numele dat de `f1` și `f2` coincid, și 1 altfel. Se întoarce `-1` în caz de eroare.
+
+**Rezolvare:**
+
+```c
+
+  #include <fcntl.h>
+  #include <stdlib.h>
+  #include <unistd.h>
+
+  int myFunct(char *f1, char *f2)
+  {
+      int fd_1, fd_2;
+
+      fd_1 = open(f1, O_RDONLY);
+      if(fd_1 < 0)
+          return -1;
+
+      fd_2 = open(f2, O_RDONLY);
+      if(fd_2 < 0)
+          return -1;
+
+      char buf1, buf2;
+      int bytes_cititi;
+      int end1;
+      while(1)
+      {
+          if( (bytes_cititi = read(fd_1, &buf1, 1)) == 0 )
+          {
+              end1 = 1;
+          }
+          else
+          {
+              if(bytes_cititi < 0)
+                  return -1;
+          }
+
+          if( (bytes_cititi = read(fd_2, &buf2, 1)) == 0)
+          {
+              if(end1)
+                  return 0;
+              else
+                  return 1;
+          }
+          else
+          {
+              if(bytes_cititi < 0)
+                  return -1;
+          }
+
+          if(buf1 != buf2)
+              return 1;
+      }
+  }
+```
