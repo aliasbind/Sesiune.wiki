@@ -4,7 +4,7 @@
 >|---------------------------------------------------|----------------------------------------|----------------------------|
 >| <del> [Geometrie Computațională][GC] </del>       |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
 >| <del> [Calculabilitate și complexitate][CC] </del>|    <del> 25 ianuarie, ora 10 </del>    |    <del> Amf. II  </del>
->|       [Sisteme de operare][SO] [★][SO_WIKI]       |          28 ianuarie, ora [** 14 **][PDF]|        Amf. II
+>| <del> [Sisteme de operare][SO] [★][SO_WIKI] </del>|    <del> 28 ianuarie, ora [**14**][PDF] </del>| <del> Amf. II </del>
 >|       Probabilități                               |          3 februarie, ora 14           |          Amf. Parter
 
 ***
