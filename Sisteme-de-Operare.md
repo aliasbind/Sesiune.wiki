@@ -138,6 +138,8 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
           m++;
       }
+      close(fd_1);
+      close(fd_2);
       return nr_de_char_scrisi;
   }
 ```
@@ -145,6 +147,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 **Linkuri ajutătoare:**
 
 * [[open()|http://manpages.ubuntu.com/manpages/dapper/man2/open.2.html]] A se observa că există două funcții având numele de `open`.
+* [[close()|http://manpages.ubuntu.com/manpages/maverick/man2/close.2.html]]
 * [[lseek()|http://manpages.ubuntu.com/manpages/dapper/man2/lseek.2.html]]
 * [[write()|http://manpages.ubuntu.com/manpages/dapper/man2/write.2.html]]
 * [[Articol Wikipedia despre masca de drepturi|http://en.wikipedia.org/wiki/Read_write_execute#Symbolic_notation]]
