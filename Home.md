@@ -5,7 +5,7 @@
 >| <del> [Geometrie Computațională][GC] </del>       |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
 >| <del> [Calculabilitate și complexitate][CC] </del>|    <del> 25 ianuarie, ora 10 </del>    |    <del> Amf. II  </del>
 >| <del> [Sisteme de operare][SO] [★][SO_WIKI] </del>|    <del> 28 ianuarie, ora [**14**][PDF] </del>| <del> Amf. II </del>
->|       Probabilități                               |          3 februarie, ora 14           |          Amf. Parter
+>|       [Probabilități][P]                          |          3 februarie, ora 14           |          Amf. Parter
 
 ***
 
@@ -40,5 +40,6 @@ Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/
 [CC]:http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)
 [SO]:http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)
 [TW]:https://github.com/aliasbind/Sesiune/tree/master/TW/programarea%20examenelor
+[P]:http://fmi.is-a-geek.net/index.php/Probabilitati
 [SO_WIKI]:https://github.com/aliasbind/Sesiune/wiki/Sisteme-de-Operare
 [PDF]:http://fmi.unibuc.ro/ro/pdf/2011/examene/ianuarie_februarie/anul_ii.pdf
