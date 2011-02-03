@@ -28,7 +28,7 @@ Aflați repartiția, media și dispersia lui X.
 
 3.
 
-1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = \left\{ 
+    1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = \left\{ 
                                                   \begin{array}{rr}
                                                      \displaystyle\frac{a}{\sqrt{1-x^2}}, \quad x \in (-1, 1) \\\
                                                      0,                      \quad x \in \mathbb{R} \setminus (-1, 1) \\\
