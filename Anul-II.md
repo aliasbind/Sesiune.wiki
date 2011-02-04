@@ -1,3 +1,5 @@
+## Semestrul 1
+
 ## Examene
 
 >|                   Materie                         |                Data                    |           Sala             |
@@ -9,7 +11,7 @@
 
 ### Subiecte date
 
-**Sisteme de operare**
+**Sisteme de operare:**
 
 I.   Viteza de transmisie în rețea este de 1Mb/s. În cât timp se vor transfera 10Tb?  
 II.  Numiți 5 tipuri de fișiere UNIX.  
