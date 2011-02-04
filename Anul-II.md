@@ -55,12 +55,14 @@ Funcția returnează produsul scalar dintre `vec` și vectorul format din primel
   2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase. Aflați repartiția, media și dispersia lui X.
 
   3.  
-    1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = \left\{ 
+    1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = 
+                                              \left\{ 
                                                   \begin{array}{rr}
                                                      \displaystyle\frac{a}{\sqrt{1-x^2}}, \quad x \in (-1, 1) \\\
                                                      0,                      \quad x \in \mathbb{R} \setminus (-1, 1) \\\
                                                   \end{array}
-\right. \) să fie densitatea de repartiție a unei variabile aleatoare \( X \).
+                                              \right. \) 
+să fie densitatea de repartiție a unei variabile aleatoare \( X \).
 
       2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
 
