@@ -5,7 +5,7 @@
 ```
 
 De reținut că `vec` ține minte doar începutul vectorului. Aveți aici o ilustrare a vectorului:
-![vector](https://github.com/aliasbind/Sesiune/raw/master/img/vector.png)
+![vector](https://github.com/aliasbind/Sesiune/wiki/img/vector.png)
 
 Ce e scris în partea superioară a unei celule este echivalent cu ce este scris în partea inferioară. Aș recomanda să scrieți `vec[1]` în loc de  
 `*(vec+1)`. 
@@ -22,4 +22,4 @@ Ce e scris în partea superioară a unei celule este echivalent cu ce este scris
 Alocarea unei matrici dinamic presupune alocarea inițială a unui vector de vectori, apoi fiecare vector din acest vector îi vom aloca un vector de întregi. Simplu, nu?
 
 În fine, aveți aici o ilustrație a unei matrici cu 4 rânduri și 5 coloane:
-![vector](https://github.com/aliasbind/Sesiune/raw/master/img/matrice.png)
+![vector](https://github.com/aliasbind/Sesiune/wiki/img/matrice.png)
