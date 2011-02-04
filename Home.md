@@ -1,4 +1,4 @@
-### Examene
+## Examene
 
 >|                   Materie                         |                Data                    |           Sala             |
 >|---------------------------------------------------|----------------------------------------|----------------------------|
@@ -7,27 +7,52 @@
 >| <del> [Sisteme de operare][SO] [★][SO_WIKI] </del>|    <del> 28 ianuarie, ora [**14**][PDF] </del>| <del> Amf. II </del>
 >| <del> [Probabilități][P] </del>                   |    <del> 3 februarie, ora 14 </del>    |    <del> Amf. Parter </del>
 
-***
-
 ### Subiecte date
+
+**Sisteme de operare**
+
+I.   Viteza de transmisie în rețea este de 1Mb/s. În cât timp se vor transfera 10Tb?  
+II.  Numiți 5 tipuri de fișiere UNIX.  
+III. Enunțați 5 caracteristici memorate de un i-nod UNIX.  
+IV.  Enunțați 5 tipuri de periferice.  
+V. Se consideră definiția
+```c
+  typedef struct
+  {
+      char name[NAME_MAX];
+      struct stat st;
+  } MYSTR;
+```
+
+Scrieți o funcție C
+```c
+  MYSTR *myFunct(char *dir, int *n)
+```
+
+care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fișierelor și caracteristicile i-nodurilor din directorul cu numele `dir`. `n` comtinre *(sic)* numărul de elemente din `vec`. Se întoarce `NULL` în caz de eroare.
+
+VI. Scrieți o funcție C
+```c
+double myFunct(char *f, double *vec, int n, int *err)
+```
+
+unde `f` este numele unui fișier ce conține în format binar elemente de tip double, iar `n` numărul de elemente din `vec`.
+Funcția returnează produsul scalar dintre `vec` și vectorul format din primele `n` elemente din `f`. Dacă sunt mai puțin de `n` elemente în `f`, atunci elementele lipsă vor fi considerate ca având valoarea `0.0`. `err` este parametru de ieșire și va avea valoarea `0` în caz de success și `-1` în caz de eroare.
+
+***
 
 **Probabilități:**
 
-I.
+**I**.
 
-1. Se aruncă 2 zaruri  
-
+  1. Se aruncă 2 zaruri  
     1. Care e probabilitatea ca suma obținută să fie mai mare (>) ca 5?
-
     2. Dar probabilitatea ca minimul numerelor să fie impar?
-
     3. Cunoscând că suma obținută e mai mare ca 5, care e probabilitatea ca minimul numărului sa fie impar?
 
-2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase.
-Aflați repartiția, media și dispersia lui X.
+  2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase. Aflați repartiția, media și dispersia lui X.
 
-3.
-
+  3.  
     1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = \left\{ 
                                                   \begin{array}{rr}
                                                      \displaystyle\frac{a}{\sqrt{1-x^2}}, \quad x \in (-1, 1) \\\
@@ -35,10 +60,24 @@ Aflați repartiția, media și dispersia lui X.
                                                   \end{array}
 \right. \) să fie densitatea de repartiție a unei variabile aleatoare \( X \).
 
-    2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
+      2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
+
+
+
+**II**.
+
+  1. Definiți:
+    1. Probabilitate finit aditivă
+    2. Corp borelian generat de o familie de submulțimi
+    3. Evenimente independente
+  2. Enunțați:
+    1. Formula lui Poincare
+    2. Schema bilei neîntoarse
+    3. Inegalitatea lui Marcov
+  3. Demonstrați inegalitatea lui Marcov
 ***
 
-### Verificări
+## Verificări
 >|                   Materie                        |                Data                    |           Sala             |
 >|--------------------------------------------------|----------------------------------------|----------------------------|
 >|<del> Tehnici Web [★][TW] </del>                  | <del> 3-11 ianuarie, ora 9 / 11 </del> | <del> 221A / 308 </del> 
@@ -46,7 +85,7 @@ Aflați repartiția, media și dispersia lui X.
 
 ***
 
-### Restanțe
+## Restanțe
 >|               Materie            |         Data                      |      Grupa           |         Sala            |
 >|----------------------------------|-----------------------------------|----------------------|-------------------------|
 >|        <del> Algebră 1 </del>    |  <del> 1 februarie, ora 14 </del> | <del> 143 144 </del> | <del> Amf. Parter </del>
