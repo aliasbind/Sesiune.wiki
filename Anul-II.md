@@ -106,7 +106,7 @@ Funcția returnează produsul scalar dintre `vec` și vectorul format din primel
 Am pus niște probleme rezolvate la Sisteme de Operare [[aici|Sisteme-de-Operare]] și câte ceva despre Pointeri [[aici|Pointeri]].
 
 ### 10 Ianuarie 2011
-Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/an2/SO/probleme%20rezolvate]]. Toate problemele (mai putin A2) au primit binecuvântarea d-lui Drăgulici.
+Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/an2/SO/probleme%20rezolvate]]. Toate problemele (mai puțin A2) au primit binecuvântarea d-lui Drăgulici.
 
 [GC]:http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)
 [CC]:http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)
