@@ -106,7 +106,7 @@ să fie densitatea de repartiție a unei variabile aleatoare \( X \).
 Am pus niște probleme rezolvate la Sisteme de Operare [[aici|Sisteme-de-Operare]] și câte ceva despre Pointeri [[aici|Pointeri]].
 
 ### 10 Ianuarie 2011
-Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/SO/probleme%20rezolvate]]. Toate problemele (mai putin A2) au primit binecuvântarea d-lui Drăgulici.
+Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/an2/SO/probleme%20rezolvate]]. Toate problemele (mai putin A2) au primit binecuvântarea d-lui Drăgulici.
 
 [GC]:http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)
 [CC]:http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)
