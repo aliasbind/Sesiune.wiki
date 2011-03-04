@@ -216,7 +216,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 
 ***
 
-## 4. Grupa 232 (2009-2010), Exercițiul 6 (Semnale)
+### 4. Grupa 232 (2009-2010), Exercițiul 6 (Semnale)
 
 Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int val)` *(sic)* care lansează un proces fiu care mai întâi maschează **(cum?)** semnalele din vectorul tab, ce are lungime `n` și apoi va executa funcția desemnată de `funct` cu argumentul `val`. Se va returna `-1` în caz de eroare sau dacă procesul fiu nu s-a terminat normal și `0` altfel.
 
@@ -296,7 +296,7 @@ Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int 
 
 ***
 
-## 5. Grupa 243 (2009-2010), Exercițiul 5 (Shared Memory)
+### 5. Grupa 243 (2009-2010), Exercițiul 5 (Shared Memory)
 
 Problemă rezolvată de Eugen.
 
@@ -362,7 +362,7 @@ Să se scrie o funcție `int myFunc(key_t cheie)` care să transforme literele m
 
 ***
 
-## 6. Grupa 231 (2009-2010), Exercițiul 6 (Semafoare)
+### 6. Grupa 231 (2009-2010), Exercițiul 6 (Semafoare)
 
 Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(sic)* unde `id` e identificatorul unui semafor, care apelează semaforizat functia desemnată de `f` (înainte de apel semaforul se decrementează și după apel semaforul se incrementează). La adresa desemnată de `ret` se va depune codul de retur al funcției `f`. Se lucrează doar cu primul semafor din vector. `myFunct` returnează `0` în caz de succes sau `-1` în caz de eroare.
 
@@ -424,7 +424,7 @@ Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(si
 
 ***
 
-## 7. Grupa 242 (2008-2009), Exercițiul 5 (Procese)
+### 7. Grupa 242 (2008-2009), Exercițiul 5 (Procese)
 
 Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor proceselor fiu, pune într-un vector pid-urile acestora și returnează adresa acestuia. De asemenea `*n` va reține numărul de procese fiu.
 
@@ -482,7 +482,7 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
 
 ***
 
-## 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
+### 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
 
 Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dacă fișierele cu numele dat de `f1` și `f2` coincid, și 1 altfel. Se întoarce `-1` în caz de eroare.
 
