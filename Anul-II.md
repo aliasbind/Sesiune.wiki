@@ -2,12 +2,12 @@
 
 ## Examene
 
->|                   Materie                         |                Data                    |           Sala             |
->|---------------------------------------------------|----------------------------------------|----------------------------|
->| <del> [Geometrie Computațională][GC] </del>       |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
->| <del> [Calculabilitate și complexitate][CC] </del>|    <del> 25 ianuarie, ora 10 </del>    |    <del> Amf. II  </del>
->| <del> [Sisteme de operare][SO] [★][SO_WIKI] </del>|    <del> 28 ianuarie, ora [**14**][PDF] </del>| <del> Amf. II </del>
->| <del> [Probabilități][P] </del>                   |    <del> 3 februarie, ora 14 </del>    |    <del> Amf. Parter </del>
+Materie                                            |                Data                    |           Sala
+---------------------------------------------------|----------------------------------------|----------------------------|
+<del> [Geometrie Computațională][GC] </del>        |    <del> 20 ianuarie, ora 10 </del>    |    <del> Amf. III </del>
+<del> [Calculabilitate și complexitate][CC] </del> |    <del> 25 ianuarie, ora 10 </del>    |    <del> Amf. II  </del>
+<del> [Sisteme de operare][SO] [★][SO_WIKI] </del> |    <del> 28 ianuarie, ora [**14**][PDF] </del>| <del> Amf. II </del>
+<del> [Probabilități][P] </del>                    |    <del> 3 februarie, ora 14 </del>    |    <del> Amf. Parter </del>
 
 ### Subiecte date
 
@@ -46,59 +46,48 @@ Funcția returnează produsul scalar dintre `vec` și vectorul format din primel
 **Probabilități:**
 
 **I**.
+>1. Se aruncă 2 zaruri
+     >1. Care e probabilitatea ca suma obținută să fie mai mare (>) ca 5?
+     >2. Dar probabilitatea ca minimul numerelor să fie impar?
+     >3. Cunoscând că suma obținută e mai mare ca 5, care e probabilitatea ca minimul numărului sa fie impar?
+>2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase. Aflați repartiția, media și dispersia lui X.
 
-  1. Se aruncă 2 zaruri  
-    1. Care e probabilitatea ca suma obținută să fie mai mare (>) ca 5?
-    2. Dar probabilitatea ca minimul numerelor să fie impar?
-    3. Cunoscând că suma obținută e mai mare ca 5, care e probabilitatea ca minimul numărului sa fie impar?
-
-  2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase. Aflați repartiția, media și dispersia lui X.
-
-  3.  
-    1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = 
+>3.  
+     >1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = 
                                               \left\{ 
                                                   \begin{array}{rr}
                                                      \displaystyle\frac{a}{\sqrt{1-x^2}}, \quad x \in (-1, 1) \\\
                                                      0,                      \quad x \in \mathbb{R} \setminus (-1, 1) \\\
                                                   \end{array}
                                               \right. 
-\) să fie densitatea de repartiție a unei variabile aleatoare \( X \).
-
-      2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
-
-
+         \) să fie densitatea de repartiție a unei variabile aleatoare \( X \).
+     >2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
 
 **II**.
-
-  1. Definiți:
-    1. Probabilitate finit aditivă
-    2. Corp borelian generat de o familie de submulțimi
-    3. Evenimente independente
-  2. Enunțați:
-    1. Formula lui Poincare
-    2. Schema bilei neîntoarse
-    3. Inegalitatea lui Marcov
-  3. Demonstrați inegalitatea lui Marcov
-***
+>1. Definiți:
+    >1. Probabilitate finit aditivă
+    >2. Corp borelian generat de o familie de submulțimi
+    >3. Evenimente independente
+>2. Enunțați:
+    >1. Formula lui Poincare
+    >2. Schema bilei neîntoarse
+    >3. Inegalitatea lui Marcov
+3. Demonstrați inegalitatea lui Marcov
 
 ## Verificări
->|                   Materie                        |                Data                    |           Sala             |
->|--------------------------------------------------|----------------------------------------|----------------------------|
->|<del> Tehnici Web [★][TW] </del>                  | <del> 3-11 ianuarie, ora 9 / 11 </del> | <del> 221A / 308 </del> 
->|<del> Tehnici Avansate de Programare </del>       | <del> 12 ianuarie, ora 10 </del>       | <del> Amf. III </del> 
-
-***
+Materie                                      |                Data                    |           Sala             
+---------------------------------------------|----------------------------------------|--------------------------
+<del> Tehnici Web [★][TW] </del>             | <del> 3-11 ianuarie, ora 9 / 11 </del> | <del> 221A / 308 </del> 
+<del> Tehnici Avansate de Programare </del>  | <del> 12 ianuarie, ora 10 </del>       | <del> Amf. III </del> 
 
 ## Restanțe
->|               Materie            |         Data                      |      Grupa           |         Sala            |
->|----------------------------------|-----------------------------------|----------------------|-------------------------|
->|        <del> Algebră 1 </del>    |  <del> 1 februarie, ora 14 </del> | <del> 143 144 </del> | <del> Amf. Parter </del>
->|                                  |  <del> 2 februarie, ora 14 </del> | <del> 141 142 </del> | <del> Amf. II </del>       
->|        <del> Logică </del>       |  <del> 20 ianuarie, ora 11 </del> | <del> 142 </del>     | <del> 219 </del>
->|                                  |  <del> 21 ianuarie, ora 8  </del> | <del> 143 144 </del> | <del> 219 </del>
->|                                  |  <del> 21 ianuarie, ora 11 </del> | <del> 141 </del>     | <del> 219 </del>
-
-***
+Materie                |         Data                      |      Grupa           |         Sala            
+-----------------------|-----------------------------------|----------------------|-------------------------
+<del> Algebră 1 </del> |  <del> 1 februarie, ora 14 </del> | <del> 143 144 </del> | <del> Amf. Parter </del>
+                       |  <del> 2 februarie, ora 14 </del> | <del> 141 142 </del> | <del> Amf. II </del>       
+<del> Logică </del>    |  <del> 20 ianuarie, ora 11 </del> | <del> 142 </del>     | <del> 219 </del>
+                       |  <del> 21 ianuarie, ora 8  </del> | <del> 143 144 </del> | <del> 219 </del>
+                       |  <del> 21 ianuarie, ora 11 </del> | <del> 141 </del>     | <del> 219 </del>
 
 ## News
 
