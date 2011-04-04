@@ -22,7 +22,18 @@ Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui 
 
 Recomand să vedeți și pagina despre [[Pointeri]].
 
-## Probleme Rezolvate
+## Cuprins
+**[1.  Fișiere](#1) **  
+**[2.  Fișiere](#2) **  
+**[3.  Procese](#3) **  
+**[4.  Semnale](#4) **  
+**[5.  Shared Memory](#5) **  
+**[6.  Semafoare](#6) **  
+**[7.  Procese](#7) **  
+**[8.  Fișiere](#8) **  
+**[9.  Directoare](#9) **  
+**[10. Fișiere](#10)**  
+
 <a name="1"></a>
 ### 1. Grupa 242 (2009 - 2010), Exercițiul 5. (Fișiere)
 
@@ -715,7 +726,7 @@ care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fiș
 
 ***
 <a name="10"></a>
-### 10. Grupa 242 (Anul curent), Exercițiul 6 (I/O)
+### 10. Grupa 242 (Anul curent), Exercițiul 6 (Fișiere)
 
 Scrieți o funcție C
 
