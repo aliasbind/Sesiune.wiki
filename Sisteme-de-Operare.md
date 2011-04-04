@@ -564,6 +564,8 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
   }
 ```
 
+***
+
 ### 9. Grupa 242 (Anul curent), Exercițiul 5 (Directoare)
 
 Se consideră definiția
