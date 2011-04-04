@@ -481,9 +481,9 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
 * [[errno|http://manpages.ubuntu.com/manpages/maverick/man7/errno.h.7posix.html]]
 
 ***
-
-### 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
 <a name="8"></a>
+### 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
+
 Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dacă fișierele cu numele dat de `f1` și `f2` coincid, și 1 altfel. Se întoarce `-1` în caz de eroare.
 
 **Rezolvare:**
@@ -565,9 +565,9 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 ```
 
 ***
-
-### 9. Grupa 242 (Anul curent), Exercițiul 5 (Directoare)
 <a name="9"></a>
+### 9. Grupa 242 (Anul curent), Exercițiul 5 (Directoare)
+
 Se consideră definiția
 ```c
   typedef struct
