@@ -23,7 +23,7 @@ Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui 
 Recomand să vedeți și pagina despre [[Pointeri]].
 
 ## Probleme Rezolvate
-
+<a name="1"></a>
 ### 1. Grupa 242 (2009 - 2010), Exercițiul 5. (Fișiere)
 
 `int myFunct(char *buf,int fd, int *poz)`
@@ -59,7 +59,7 @@ Recomand să vedeți și pagina despre [[Pointeri]].
 * [[read()|http://manpages.ubuntu.com/manpages/dapper/man2/read.2.html]]
 
 ***
-
+<a name="2"></a>
 ### 2. Grupa 242 (2009 - 2010), Exercițiul 6. (Fișiere)
 
 `int myFunct(char *f1, char *f2, int m, int n)`
@@ -154,7 +154,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 * [[isalnum() și altele|http://manpages.ubuntu.com/manpages/maverick/en/man3/isalnum.3.html]]
 
 ***
-
+<a name="3"></a>
 ### 3. Grupa 231 (2009 - 2010), Exercițiul 5. (Procese)
 
 `int myFunct(int *tab, int n)`
@@ -215,7 +215,7 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
 * [[waitpid()|http://manpages.ubuntu.com/manpages/dapper/man2/wait.2.html]]. Aveți aici informații și despre `WNOHANG` și `WIFEXITED`.
 
 ***
-
+<a name="4"></a>
 ### 4. Grupa 232 (2009-2010), Exercițiul 6 (Semnale)
 
 Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int val)` *(sic)* care lansează un proces fiu care mai întâi maschează **(cum?)** semnalele din vectorul tab, ce are lungime `n` și apoi va executa funcția desemnată de `funct` cu argumentul `val`. Se va returna `-1` în caz de eroare sau dacă procesul fiu nu s-a terminat normal și `0` altfel.
@@ -295,7 +295,7 @@ Scrieți o funcție C `int myFunct(int *tab, int n, (void *)funct( int x ), int 
 * [[exit()|http://manpages.ubuntu.com/manpages/intrepid/man3/exit.3.html]]
 
 ***
-
+<a name="5"></a>
 ### 5. Grupa 243 (2009-2010), Exercițiul 5 (Shared Memory)
 
 Problemă rezolvată de Eugen.
@@ -361,7 +361,7 @@ Să se scrie o funcție `int myFunc(key_t cheie)` care să transforme literele m
 * [[shmat(), shmdt()|http://manpages.ubuntu.com/manpages/maverick/en/man2/shmat.2.html]]
 
 ***
-
+<a name="6"></a>
 ### 6. Grupa 231 (2009-2010), Exercițiul 6 (Semafoare)
 
 Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(sic)* unde `id` e identificatorul unui semafor, care apelează semaforizat functia desemnată de `f` (înainte de apel semaforul se decrementează și după apel semaforul se incrementează). La adresa desemnată de `ret` se va depune codul de retur al funcției `f`. Se lucrează doar cu primul semafor din vector. `myFunct` returnează `0` în caz de succes sau `-1` în caz de eroare.
@@ -423,7 +423,7 @@ Scrieți o funcție C sub forma `int myFunct(int id, (int *)f(), int *ret)` *(si
 * [[Tutorial despre semafoare (lung)|http://www.cs.cf.ac.uk/Dave/C/node26.html]]
 
 ***
-
+<a name="7"></a>
 ### 7. Grupa 242 (2008-2009), Exercițiul 5 (Procese)
 
 Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor proceselor fiu, pune într-un vector pid-urile acestora și returnează adresa acestuia. De asemenea `*n` va reține numărul de procese fiu.
@@ -483,7 +483,7 @@ Scrieți o funcție `int *myFunct(int *n)` care asteaptă terminarea tuturor pro
 ***
 
 ### 8. Grupa 231 (sau 233) (Anul curent), Exercițiul 5 (Fișiere)
-
+<a name="8"></a>
 Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dacă fișierele cu numele dat de `f1` și `f2` coincid, și 1 altfel. Se întoarce `-1` în caz de eroare.
 
 **Rezolvare:**
@@ -567,7 +567,7 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 ***
 
 ### 9. Grupa 242 (Anul curent), Exercițiul 5 (Directoare)
-
+<a name="9"></a>
 Se consideră definiția
 ```c
   typedef struct
@@ -714,7 +714,7 @@ care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fiș
 * [[stat()|http://manpages.ubuntu.com/manpages/natty/en/man2/stat.2.html]]
 
 ***
-
+<a name="10"></a>
 ### 10. Grupa 242 (Anul curent), Exercițiul 6 (I/O)
 
 Scrieți o funcție C
