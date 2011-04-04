@@ -34,6 +34,8 @@ Recomand să vedeți și pagina despre [[Pointeri]].
 **[9.  Directoare](#9) **  
 **[10. Fișiere](#10)**  
 
+***
+
 <a name="1"></a>
 ### 1. Grupa 242 (2009 - 2010), Exercițiul 5. (Fișiere)
 
