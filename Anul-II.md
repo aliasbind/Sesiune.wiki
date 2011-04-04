@@ -31,7 +31,7 @@ Scrieți o funcție C
   MYSTR *myFunct(char *dir, int *n)
 ```
 
-care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fișierelor și caracteristicile i-nodurilor din directorul cu numele `dir`. `n` comtinre *(sic)* numărul de elemente din `vec`. Se întoarce `NULL` în caz de eroare.
+care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fișierelor și caracteristicile i-nodurilor din directorul cu numele `dir`. `n` (va) comtinre *(sic)* numărul de elemente din `vec`. Se întoarce `NULL` în caz de eroare.
 
 VI. Scrieți o funcție C
 ```c
