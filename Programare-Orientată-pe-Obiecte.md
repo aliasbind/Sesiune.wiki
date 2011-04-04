@@ -1,6 +1,13 @@
+## Salt Rapid
+**Examinarea codului:**
+
+**[01](#1)** | **[02](#2)** | **[03](#3)** | **[04](#4)**  | **[05](#5)**  | **[06](#6)**
+------------ | ------------ | ------------ | ------------- | ------------- | ------------- 
+**[07](#7)** | **[08](#8)** | **[09](#9)** | **[10](#10)** | **[11](#11)** | **[12](#12)**
+
 ## Exerciții - Examinarea codului
 <a name="1"></a>
-1. Spuneți de câte ori se apelează fiecare constructor în programul de mai jos și în ce ordine.
+**[1](#1)**. Spuneți de câte ori se apelează fiecare constructor în programul de mai jos și în ce ordine.
 
 ```c++
 class cls1
@@ -41,7 +48,7 @@ int main()
 
 ***
 <a name="2"></a>
-2. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[2](#2)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -68,7 +75,7 @@ int main()
 
 ***
 <a name="3"></a>
-3. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[3](#3)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -98,7 +105,7 @@ int main()
 
 ***
 <a name="4"></a>
-4. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[4](#4)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -131,7 +138,7 @@ int main()
 
 ***
 <a name="5"></a>
-5. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[5](#5)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -160,7 +167,7 @@ int main()
 
 ***
 <a name="6"></a>
-6. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[6](#6)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -203,7 +210,7 @@ int main()
 
 ***
 <a name="7"></a>
-7. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[7](#7)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -241,7 +248,7 @@ int main()
 
 ***
 <a name="8"></a>
-8. Spuneți de câte ori se apelează destructorul clasei cls în programul de mai jos. Justificați.
+**[8](#8)**. Spuneți de câte ori se apelează destructorul clasei cls în programul de mai jos. Justificați.
 
 ```c++
 class cls
@@ -267,7 +274,7 @@ main()
 
 ***
 <a name="9"></a>
-9. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[9](#9)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -298,7 +305,7 @@ int main()
 
 ***
 <a name="10"></a>
-10. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[10](#10)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -330,7 +337,7 @@ int main()
 
 ***
 <a name="11"></a>
-11. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[11](#11)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -354,7 +361,7 @@ void main()
 
 ***
 <a name="12"></a>
-12. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează pentru o
+**[12](#12)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează pentru o
 valoare întreagă citită egală cu 7, în caz negativ spuneți de ce nu este corect.
 
 ```c++
