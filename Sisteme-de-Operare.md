@@ -706,3 +706,7 @@ care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fiș
 
 **Linkuri ajutătoare:**
 
+* [[opendir()|http://manpages.ubuntu.com/manpages/natty/man3/opendir.3.html]]
+* [[readdir()|http://manpages.ubuntu.com/manpages/natty/en/man3/readdir.3.html]]
+* [[closedir()|http://manpages.ubuntu.com/manpages/natty/en/man3/closedir.3.html]]
+* [[stat()|http://manpages.ubuntu.com/manpages/natty/en/man2/stat.2.html]]
