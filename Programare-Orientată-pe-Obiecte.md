@@ -280,7 +280,7 @@ main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include <iostream.h>
+#include<iostream.h>
 
 class B
 {
@@ -311,7 +311,7 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include <iostream.h>
+#include<iostream.h>
 
 class cls
 {
@@ -343,7 +343,7 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include <iostream.h>
+#include<iostream.h>
 
 class cls
 {
