@@ -31,7 +31,8 @@ Scrieți o funcție C
   MYSTR *myFunct(char *dir, int *n)
 ```
 
-care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fișierelor și caracteristicile i-nodurilor din directorul cu numele `dir`. `n` (va) comtinre *(sic)* numărul de elemente din `vec`. Se întoarce `NULL` în caz de eroare.
+care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fișierelor și caracteristicile i-nodurilor din directorul cu numele `dir`. `n` (va) comtinre *(sic)* numărul de elemente din `vec`. Se întoarce `NULL` în caz de eroare. 
+(**[[Rezolvare|https://github.com/aliasbind/Sesiune/wiki/Sisteme-de-Operare#9]]**)
 
 VI. Scrieți o funcție C
 ```c
@@ -40,7 +41,7 @@ double myFunct(char *f, double *vec, int n, int *err)
 
 unde `f` este numele unui fișier ce conține în format binar elemente de tip double, iar `n` numărul de elemente din `vec`.
 Funcția returnează produsul scalar dintre `vec` și vectorul format din primele `n` elemente din `f`. Dacă sunt mai puțin de `n` elemente în `f`, atunci elementele lipsă vor fi considerate ca având valoarea `0.0`. `err` este parametru de ieșire și va avea valoarea `0` în caz de success și `-1` în caz de eroare.
-
+(**[[Rezolvare|https://github.com/aliasbind/Sesiune/wiki/Sisteme-de-Operare#10]]**)
 ***
 
 **Probabilități:**
