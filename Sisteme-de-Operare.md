@@ -1,5 +1,22 @@
 # Sisteme de Operare
 
+## Cuprins
+**[1.  Fișiere](#1) **  
+**[2.  Fișiere](#2) **  
+**[3.  Procese](#3) **  
+**[4.  Semnale](#4) **  
+**[5.  Shared Memory](#5) **  
+**[6.  Semafoare](#6) **  
+**[7.  Procese](#7) **  
+**[8.  Fișiere](#8) **  
+**[9.  Directoare](#9) **  
+**[10. Fișiere](#10)**  
+
+## Știri 
+**UPDATE 04.04**  
+Adăugat un "Cuprins" pentru navigarea mai ușoară a paginii
+și două exerciții rezolvate, date la grupa noastră în sesiunea trecută.
+
 **UPDATE 27.01 16:00 - 22:00 **  
 Adăugate încă două probleme cu procese și fișiere cu tot cu comentarii în sursă.
 
@@ -21,18 +38,6 @@ Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui 
 ***
 
 Recomand să vedeți și pagina despre [[Pointeri]].
-
-## Cuprins
-**[1.  Fișiere](#1) **  
-**[2.  Fișiere](#2) **  
-**[3.  Procese](#3) **  
-**[4.  Semnale](#4) **  
-**[5.  Shared Memory](#5) **  
-**[6.  Semafoare](#6) **  
-**[7.  Procese](#7) **  
-**[8.  Fișiere](#8) **  
-**[9.  Directoare](#9) **  
-**[10. Fișiere](#10)**  
 
 ***
 
@@ -740,3 +745,43 @@ unde `f` este numele unui fișier ce conține în format binar elemente de tip d
 Funcția returnează produsul scalar dintre `vec` și vectorul format din primele `n` elemente din `f`. Dacă sunt mai puțin de `n` elemente în `f`, atunci elementele lipsă vor fi considerate ca având valoarea `0.0`. `err` este parametru de ieșire și va avea valoarea `0` în caz de success și `-1` în caz de eroare.
 
 **Rezolvare:**
+```c
+
+  #include <stdio.h>
+  #include <stdlib.h>
+  #include <fcntl.h>
+  #include <unistd.h>
+
+  double myFunct(char *f, double *vec, int n, int *err)
+  {
+      int fd = open(f, O_RDONLY);
+      if(fd < 0)
+      {
+          *err = -1;
+          return 0.0;
+      }
+
+      int bytes_read;
+      int i = 0;
+      double prod_scalar = 0;
+      double buf;
+      while( (bytes_read = read(fd, &buf, sizeof(double))) >= sizeof(double) && i < n)
+      {
+          if(bytes_read == -1)
+          {
+              close(fd);
+              *err = -1;
+              return 0.0;
+          }
+
+          prod_scalar += buf * vec[i];
+          i++;
+      }
+
+      *err = 0;
+      close(fd);
+      return prod_scalar;
+  }
+```
+
+**TODO:** De explicat exercițiul ăsta.
