@@ -6,6 +6,7 @@
 ------------ | ------------ | ------------ | ------------- | ------------- | -------------
 **[07](#7)** | **[08](#8)** | **[09](#9)** | **[10](#10)** | **[11](#11)** | **[12](#12)**
 
+**[Sări la teorie](#teorie)**
 ***
 
 <a name="1"></a>
@@ -404,6 +405,7 @@ int main()
 }
 ```
 
+<a name="teorie"></a>
 ## Teorie
 1. Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
 abstractă.
