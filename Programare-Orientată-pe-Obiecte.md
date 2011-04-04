@@ -2,10 +2,10 @@
 
 ** Salt rapid **
 
-**[01](#1)**  | **[02](#2)**  | **[03](#3)** | **[04](#4)**  | **[05](#5)**  | **[06](#6)**
-------------- | ------------- | ------------ | ------------- | ------------- | -------------
-**[07](#7)**  | **[08](#8)**  | **[09](#9)** | **[10](#10)** | **[11](#11)** | **[12](#12)**
-**[13](#13)** | **[14](#14)** |
+**[01](#1)**  | **[02](#2)**  | **[03](#3)**  | **[04](#4)**  | **[05](#5)**  | **[06](#6)**
+------------- | ------------- | ------------- | ------------- | ------------- | -------------
+**[07](#7)**  | **[08](#8)**  | **[09](#9)**  | **[10](#10)** | **[11](#11)** | **[12](#12)**
+**[13](#13)** | **[14](#14)** | **[15](#15)** |
 
 **[Sări la teorie](#teorie)**
 ***
@@ -480,6 +480,39 @@ int main()
     return 0;
 }
 ```
+
+***
+<a name="15"></a>
+**[14](#14)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
+afișează, altfel, spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class cls1
+{
+protected:
+    int x;
+
+public:
+    cls1(int i = 10) { x = i; }
+    int get_x() { return x; }
+};
+
+class cls2: cls1
+{
+public:
+    cls2(int i) : cls1(i) {}
+};
+
+int main()
+{
+    cls d(37);
+    cout << d.get_x();
+    return 0;
+}
+```
+
 <a name="teorie"></a>
 ## Teorie
 1. Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
