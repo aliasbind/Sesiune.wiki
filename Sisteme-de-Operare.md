@@ -563,3 +563,84 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
       }
   }
 ```
+
+### 9. Grupa 242 (Anul curent), Exercițiul 5 (Directoare)
+
+**Rezolvare:**
+```c
+
+  #include <dirent.h>
+  #include <limits.h>
+  #include <stdlib.h>
+  #include <string.h>
+  #include <sys/stat.h>
+
+  typedef struct
+  {
+      char name[NAME_MAX];
+      struct stat st;
+  } MYSTR;
+
+  MYSTR *myFunct(const char *dir, int *n)
+  {
+      DIR *dirp = opendir(dir);
+      if(dirp == NULL)
+      {
+          return NULL;
+      }
+
+      struct dirent *dirs = readdir(dirp);
+      if(dirs == NULL)
+      {
+          closedir(dirp);
+          return NULL;
+      }
+
+      (*n) = 1;
+      while( (dirs = readdir(dirp)) != NULL)
+      {
+          (*n)++;
+      }
+      closedir(dirp);
+
+      dirp = opendir(dir);
+      if(dirp == NULL)
+      {
+          return NULL;
+      }
+
+      MYSTR *files = (MYSTR *) malloc(sizeof(MYSTR) * (*n));
+      if(files == NULL)
+      {
+          closedir(dirp);
+          return NULL;
+      }
+
+      char *current_file_path = malloc(sizeof(char) * PATH_MAX);
+      int i = 0;
+      while( (dirs = readdir(dirp)) != NULL)
+      {
+          strcpy(files[i].name, dirs->d_name);
+
+          strcpy(current_file_path, dir);
+          strcat(current_file_path, "/");
+          strcat(current_file_path, files[i].name);
+
+          if( stat(current_file_path, &files[i].st) < 0)
+          {
+              free(current_file_path);
+              free(files);
+              closedir(dirp);
+              return NULL;
+          }
+          i++;
+      }
+
+      free(current_file_path);
+      closedir(dirp);
+      return files;
+  }
+```
+
+**Linkuri ajutătoare:**
+
