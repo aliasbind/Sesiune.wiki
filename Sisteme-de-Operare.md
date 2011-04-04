@@ -39,8 +39,6 @@ Am scos tot ce ținea de funcția `perror()` că se pare că nu-i convine d-lui 
 
 Recomand să vedeți și pagina despre [[Pointeri]].
 
-***
-
 ## Probleme rezolvate
 
 <a name="1"></a>
