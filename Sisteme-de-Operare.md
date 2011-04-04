@@ -41,6 +41,8 @@ Recomand să vedeți și pagina despre [[Pointeri]].
 
 ***
 
+## Probleme rezolvate
+
 <a name="1"></a>
 ### 1. Grupa 242 (2009 - 2010), Exercițiul 5. (Fișiere)
 
