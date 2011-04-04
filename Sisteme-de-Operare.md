@@ -566,14 +566,36 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 
 ### 9. Grupa 242 (Anul curent), Exercițiul 5 (Directoare)
 
+Se consideră definiția
+```c
+  typedef struct
+  {
+      char name[NAME_MAX];
+      struct stat st;
+  } MYSTR;
+```
+
+Scrieți o funcție C
+```c
+  MYSTR *myFunct(char *dir, int *n)
+```
+
+care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fișierelor și caracteristicile i-nodurilor din directorul cu numele `dir`. `n` (va) comtinre *(sic)* numărul de elemente din `vec`. Se întoarce `NULL` în caz de eroare.
+
 **Rezolvare:**
 ```c
 
   #include <dirent.h>
+  // Pentru operații pe directoare cum ar fi:
+  // * opendir()
+  // * readdir()
+  // * closedir()
   #include <limits.h>
+  // Pentru constantele NAME_MAX și PATH_MAX
   #include <stdlib.h>
   #include <string.h>
   #include <sys/stat.h>
+  // Pentru funcția și structura 'stat'.
 
   typedef struct
   {
@@ -583,19 +605,31 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
 
   MYSTR *myFunct(const char *dir, int *n)
   {
+      // Deschidem directorul aflat la calea specificată
+      // de 'dir'.
       DIR *dirp = opendir(dir);
       if(dirp == NULL)
       {
+          (*n) = 0;
           return NULL;
       }
 
+      // Citim primul fișier din director pentru a verifica
+      // dacă directorul a fost deschis cum trebuie și se pot
+      // executa operațiile de citire.
       struct dirent *dirs = readdir(dirp);
       if(dirs == NULL)
       {
+          (*n) = 0;
           closedir(dirp);
           return NULL;
       }
 
+      // Setăm numărul de fișiere cu 1 pentru că citisem
+      // adineaori primul fișier, apoi citim restul de fișiere
+      // și incrementăm n-ul de fiecare dată.
+      // Acest pas este important pentru a ști lungimea
+      // finală a vectorului de structuri 'MYSTR'.
       (*n) = 1;
       while( (dirs = readdir(dirp)) != NULL)
       {
@@ -603,12 +637,17 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
       }
       closedir(dirp);
 
+      // Închidem și redeschidem directorul dat pentru a
+      // o lua de la capăt cu citirea datelor. De data
+      // asta vom citi și numele fișierelor + informațiile
+      // oferite de 'stat'.
       dirp = opendir(dir);
       if(dirp == NULL)
       {
           return NULL;
       }
 
+      // Alocăm vectorul de structuri mai sus menționat.
       MYSTR *files = (MYSTR *) malloc(sizeof(MYSTR) * (*n));
       if(files == NULL)
       {
@@ -616,16 +655,35 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
           return NULL;
       }
 
+      // Pentru a obține informații la nivel de sistem
+      // despre un anumit fișier, avem nevoie de calea lui exactă.
+      // Astfel, vom aloca un vector de caractere (aka string)
+      // de lungime PATH_MAX (lungimea maximă a unei căi oarecare
+      // acceptată pe un sistem de operare POSIX).
       char *current_file_path = malloc(sizeof(char) * PATH_MAX);
       int i = 0;
+
+      // Începem citirea riguroasă a fișierelor.
+      // Reamintesc că la fiecare readdir(dirp) se obține o
+      // referință către un alt fișier din directorul referit
+      // de 'dirp'. Când nu mai sunt fișiere, 'readdir' returnează 'NULL'.
       while( (dirs = readdir(dirp)) != NULL)
       {
+          // Luăm de la fiecare fișier numele și îl reținem
+          // în vectorul nostru de structuri.
           strcpy(files[i].name, dirs->d_name);
 
+          // Aici creăm calea la fișierul curent, relativă
+          // la directorul 'dir'.
+          // Spre exemplu, dacă 'dir' = "NewFolder" și denumirea
+          // fișierului curent ar fi "NewFile", calea relativă
+          // ar fi "NewFolder/NewFile".
           strcpy(current_file_path, dir);
           strcat(current_file_path, "/");
           strcat(current_file_path, files[i].name);
 
+          // Executăm 'stat()' și punem informațiile
+          // în vectorul nostru.
           if( stat(current_file_path, &files[i].st) < 0)
           {
               free(current_file_path);
@@ -633,11 +691,15 @@ Scrieți o funcție C `int myFunct (char *f1, char *f2)` care întoarce `0` dac�
               closedir(dirp);
               return NULL;
           }
+
           i++;
       }
 
+      // Eliberăm memoria alocată de noi care nu mai
+      // folosește programului și închidem directoarele.
       free(current_file_path);
       closedir(dirp);
+
       return files;
   }
 ```
