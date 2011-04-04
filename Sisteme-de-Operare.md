@@ -712,3 +712,18 @@ care construiește un vector de structuri `MYSTR` ce conțin fiecare numele fiș
 * [[readdir()|http://manpages.ubuntu.com/manpages/natty/en/man3/readdir.3.html]]
 * [[closedir()|http://manpages.ubuntu.com/manpages/natty/en/man3/closedir.3.html]]
 * [[stat()|http://manpages.ubuntu.com/manpages/natty/en/man2/stat.2.html]]
+
+***
+
+### 10. Grupa 242 (Anul curent), Exercițiul 6 (I/O)
+
+Scrieți o funcție C
+
+```c
+double myFunct(char *f, double *vec, int n, int *err)
+```
+
+unde `f` este numele unui fișier ce conține în format binar elemente de tip double, iar `n` numărul de elemente din `vec`.
+Funcția returnează produsul scalar dintre `vec` și vectorul format din primele `n` elemente din `f`. Dacă sunt mai puțin de `n` elemente în `f`, atunci elementele lipsă vor fi considerate ca având valoarea `0.0`. `err` este parametru de ieșire și va avea valoarea `0` în caz de success și `-1` în caz de eroare.
+
+**Rezolvare:**
