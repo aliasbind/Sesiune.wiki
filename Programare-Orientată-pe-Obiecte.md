@@ -5,7 +5,7 @@
 **[01](#1)**  | **[02](#2)**  | **[03](#3)**  | **[04](#4)**  | **[05](#5)**  | **[06](#6)**
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------
 **[07](#7)**  | **[08](#8)**  | **[09](#9)**  | **[10](#10)** | **[11](#11)** | **[12](#12)**
-**[13](#13)** | **[14](#14)** | **[15](#15)** |
+**[13](#13)** | **[14](#14)** | **[15](#15)** | **[16](#16)** | **[17](#17)** | **[18](#18)**
 
 **[Sări la teorie](#teorie)**
 ***
@@ -483,7 +483,7 @@ int main()
 
 ***
 <a name="15"></a>
-**[14](#14)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
+**[15](#15)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
 afișează, altfel, spuneți de ce nu este corect.
 
 ```c++
@@ -512,6 +512,67 @@ int main()
     return 0;
 }
 ```
+
+***
+<a name="16"></a>
+**[16](#16)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
+afișează, altfel, spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class cls
+{
+    int x;
+
+public:
+    cls(int y) { x = y; }
+    int operator*(cls a, cls b) {return a.x * b.x; }
+};
+
+int main()
+{
+    cls m(100), n(15);
+    cout << m*n;
+    return 0;
+}
+```
+
+***
+<a name="17"></a>
+**[17](#17)**. Cum trebuie definită variabila n din clasa de mai jos, dacă dorim ca ea să 
+contorizeze numărul tuturor obiectelor care aparțin clasei cls la un moment dat?
+
+```c++
+class cls
+{
+    int n;
+
+public:
+    cls()  { n++; }
+    ~cls() { n--; }
+};
+```
+
+***
+<a name="18"></a>
+**[18](#18)**. Fiind date următoarele tipuri de clase:
+
+```c++
+class B { /* instructiuni */ };
+class D1: virtual B { /* instructiuni */ };
+class D2: virtual B { /* instructiuni */ };
+class D3: B { /* instructiuni */ };
+class D4: private B { /* instructiuni */ };
+class D5: virtual public B { /* instructiuni */ };
+class M1: D1, public D2, D3, private D4, virtual D5
+{ /* instructiuni */ };
+class M2: D1, D2, virtual D3, virtual D4, virtual D5
+{ /* instructiuni */ };
+```
+spuneți de câte ori este moștenită clasa B în clasa M1. Dar în clasa M2?
+Justificați.
+
 
 <a name="teorie"></a>
 ## Teorie
