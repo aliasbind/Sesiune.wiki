@@ -1,11 +1,13 @@
-## Salt Rapid
-**Examinarea codului:**
+## Examinarea codului
+
+** Salt rapid **
 
 **[01](#1)** | **[02](#2)** | **[03](#3)** | **[04](#4)**  | **[05](#5)**  | **[06](#6)**
 ------------ | ------------ | ------------ | ------------- | ------------- | ------------- 
 **[07](#7)** | **[08](#8)** | **[09](#9)** | **[10](#10)** | **[11](#11)** | **[12](#12)**
 
-## Exerciții - Examinarea codului
+***
+
 <a name="1"></a>
 **[1](#1)**. Spuneți de câte ori se apelează fiecare constructor în programul de mai jos și în ce ordine.
 
@@ -401,3 +403,13 @@ int main()
     return 0;
 }
 ```
+
+## Teorie
+1. Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
+abstractă.
+1. Spuneți pe scurt prin ce se caracterizează un câmp static al unei clase.
+1. Spuneți ce reprezintă o funcție prietenă (friend) a unei clase.
+1. Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al unei funcții și dacă
+da, în ce situații. Justificați.
+1. Descrieți pe scurt ce reprezintă obiectul implicit al unei metode.
+1. Descrieți pe scurt ce reguli verifică supraîncărcarea operatorilor.
