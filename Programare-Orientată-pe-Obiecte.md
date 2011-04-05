@@ -6,6 +6,7 @@
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------
 **[07](#7)**  | **[08](#8)**  | **[09](#9)**  | **[10](#10)** | **[11](#11)** | **[12](#12)**
 **[13](#13)** | **[14](#14)** | **[15](#15)** | **[16](#16)** | **[17](#17)** | **[18](#18)**
+**[19](#19)** | **[20](#20)** | **[21](#21)** | **[22](#22)** | **[23](#23)** | **[24](#24)**
 
 **[Sări la teorie](#teorie)**
 ***
@@ -573,6 +574,215 @@ class M2: D1, D2, virtual D3, virtual D4, virtual D5
 spuneți de câte ori este moștenită clasa B în clasa M1. Dar în clasa M2?
 Justificați.
 
+***
+<a name="19"></a>
+**[19](#19)**. Spuneți care dintre declarațiile funcției main() sunt corecte în programul de mai
+jos. Justificați.
+
+```c++
+#include <iostream.h>
+
+class B1
+{
+public:
+    int x;
+};
+
+class B2
+{
+    int y;
+};
+
+class B3
+{
+public:
+    int z;
+};
+
+class B4
+{
+public:
+    int t;
+};
+
+class D: private B1, protected B2, public B3, B4
+{
+    int u;
+};
+
+int main()
+{
+    D d;
+    cout << d.u;
+    cout << d.x;
+    cout << d.y;
+    cout << d.z;
+    cout << d.t;
+    return 0;
+}
+```
+
+***
+<a name="20"></a>
+**[20](#20)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce 
+afișează, în caz negativ spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class cls
+{
+    int vi;
+
+public:
+    cls(int v = 37) { vi = v; }
+    friend int& f(cls);
+};
+
+int& f(cls c) 
+{
+    return c.vi;
+}
+
+int main()
+{
+    const cls d(15);
+    f(d) = 8;
+    cout << f(d);
+    return 0;
+}
+```
+
+***
+<a name="21"></a>
+**[21](#21)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
+afișează, altfel, spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class cls1
+{
+public:
+    int x;
+    cls1(int i = 20) { x = i; }
+};
+
+class cls2
+{
+public:
+    int y;
+    cls2(int i = 30) { y = i; }
+    operator cls1()
+    {
+        cls1 ob;
+        ob.x = y;
+        return ob;
+    }
+};
+
+cls1 f(cls1 ob)
+{
+    ob.x++;
+    return ob;
+}
+
+int main()
+{
+    cls1 ob1;
+    f(ob1);
+    cout << ob1.x;
+    
+    cls2 ob2;
+    f(ob2);
+    cout << ob2.y;
+    
+    return 0;
+}
+```
+
+***
+<a name="22"></a>
+**[22](#22)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
+afișează, altfel, spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class cls
+{
+    int x;
+
+public:
+    cls(int i = 25) { x = i; }
+    int f();
+};
+
+int cls::f() { return x; }
+
+int main()
+{
+    const cls d(15);
+    cout << d.f();
+    return 0;
+}
+```
+
+***
+<a name="23"></a>
+**[23](#23)**. Spuneți de câte ori se apelează destructorul clasei cls în programul de mai jos.
+Justificați.
+
+```c++
+#include <iostream.h>
+
+class cls
+{
+public:
+    int x;
+    cls(int i = 0) { x = i; }
+};
+
+cls f(cls c)
+{
+    c.x++;
+    return c;
+}
+
+int main()
+{
+    cls r(10);
+    cls s = f(r);
+    return 0;
+}
+```
+
+***
+<a name="24"></a>
+**[24](#24)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce
+afișează, în caz negativ spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+template <class tip>
+tip dif(tip x, tip y)
+{
+    return x-y;
+}
+
+unsigned dif(unsigned x, unsigned y)
+{
+    return x >= y ? x-y : y-x;
+}
+
+int main()
+{
+    unsigned i=7, j=8;
+    cout << dif(i,j);
+    return 0;
+}
+```
 
 <a name="teorie"></a>
 ## Teorie
@@ -584,3 +794,13 @@ abstractă.
 da, în ce situații. Justificați.
 1. Descrieți pe scurt ce reprezintă obiectul implicit al unei metode.
 1. Descrieți pe scurt ce reguli verifică supraîncărcarea operatorilor.
+1. Descrieți pe scurt diferența dintre funcțiile care returnează 
+valoare și cele care returnează referință.
+1. Descrieți pe scurt cum se pot defini funcții de conversie între tipuri (clase).
+1. Spuneți care este diferența dintre clasa generică (template) și clasa abstractă și în
+ce situații se folosește fiecare dintre ele.
+1. Descrieți pe scurt diferența dintre transferul prin valoare și transferul prin
+referință al parametrilor în cazul apelului unei funcții.
+1. Spuneți pe scurt prin ce se caracterizează o metodă statică a unei clase.
+1. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și
+când se folosește fiecare metodă.
