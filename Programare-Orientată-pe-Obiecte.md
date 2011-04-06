@@ -12,7 +12,7 @@
 ***
 
 <a name="1"></a>
-**[1](#1)**. Spunețti de câte ori se apelează fiecare constructor în programul de mai jos și în ce ordine.
+**[1](#1)**. Spuneți de câte ori se apelează fiecare constructor în programul de mai jos și în ce ordine.
 
 ```c++
 class cls1
