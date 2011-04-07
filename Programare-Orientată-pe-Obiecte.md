@@ -7,6 +7,7 @@
 **[07](#7)**  | **[08](#8)**  | **[09](#9)**  | **[10](#10)** | **[11](#11)** | **[12](#12)**
 **[13](#13)** | **[14](#14)** | **[15](#15)** | **[16](#16)** | **[17](#17)** | **[18](#18)**
 **[19](#19)** | **[20](#20)** | **[21](#21)** | **[22](#22)** | **[23](#23)** | **[24](#24)**
+**[25](#25)** | **[26](#26)** | **[27](#27)** | **[28](#28)** | **[29](#29)** | **[30](#30)**
 
 **[Sări la teorie](#teorie)**
 ***
@@ -784,6 +785,232 @@ int main()
 }
 ```
 
+***
+<a name="25"></a>
+**[25](25)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, precizați exact constructorii
+care se execută și în ce ordine. În caz negativ spuneți de ce nu este corect.
+
+```c++
+
+#include<iostream.h>
+
+class cls1
+{
+public:
+    int x;
+    cls1(int i = 13) { x = i; }
+};
+
+class cls2: virtual public cls1
+{
+public:
+    cls2(int i = 15) { x = i; }
+};
+
+class cls3: virtual public cls1
+{
+public:
+    cls3(int i = 17) { x = i; }
+};
+
+class cls4: public cls1
+{
+public:
+    cls4(int i = 19) { x = i; }
+};
+
+class cls5: public cls2, public cls3, public cls4
+{
+public:
+    int y;
+    
+    cls5(int i, int j) : cls4(i), cls2(j)
+    {
+        y = i + j;
+    }
+
+    cls5(cls5& ob)
+    {
+        y = -ob.y;
+    }
+};
+
+int main()
+{
+    cls5 ob1(-9,3), ob2 = ob1;
+    cout << ob2.y;
+    return 0;
+}
+```
+
+***
+<a name="26"></a>
+**[26](26)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
+
+```c++
+#include<iostream.h>
+class cls
+{
+    int x;
+    const int y;
+
+public:
+    cls(int i, int j) : x(i), y(j) {}
+    int imp(int, int) const;
+};
+
+int imp(int i, int j) const
+{
+    x = i;
+    y = j;
+    return x+y; 
+}
+
+int main()
+{
+    cls ob(5);
+    cout << ob.imp(-9,8);
+    return 0;
+}
+```
+
+***
+<a name="27"></a>
+**[27](27)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
+
+```c++
+#include <iostream.h>
+class B
+{
+    int a;
+
+public:
+    B(int i=0)  { a = i; }
+    int get_a() { return a; }
+};
+
+class D: private B
+{
+public:
+    D(int x=0) : B(x) {}
+    int get_a() { return B::get_a(); }
+};
+
+int main()
+{
+    D d(-89);
+    cout << d.get_a();
+    return 0;
+}
+```
+
+***
+<a name="28"></a>
+**[28](28)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
+
+```c++
+#include<iostream.h>
+class B
+{
+protected:
+    int x;
+    B(int i = 10) { x = i; }
+
+public:
+    virtual B operator+(B ob)
+    {
+        B y(x + ob.x);
+        return y;
+    }
+};
+
+class D: public B
+{
+    public: D(int i = 10) { x = i; }
+    void operator=(B p) { x = p.x; }
+    
+    B operator+(B ob)
+    {
+        B y(x + ob.x + 1);
+        return y;
+    }
+
+    void afisare() { cout << x; }
+};
+
+int main()
+{
+    D p1(-59), p2(32), *p3=new D;
+    *p3=p1+p2;
+    p3->afisare();
+    return 0;
+}
+```
+
+***
+<a name="29"></a>
+**[29](29)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
+
+```c++
+#include<iostream.h>
+
+class cls
+{
+public:
+    int sa;
+    cls(int s = 0) { sa = s; }
+    operator int() { return sa; }
+    int f(int c) { return sa * (1 + c/100); }
+};
+
+int main()
+{
+    cls p(37);
+    cout << p.f(p);
+    return 0;
+}
+```
+
+***
+<a name="30"></a>
+**[30](30)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
+
+```c++
+#include<iostream.h>
+
+class B
+{
+public:
+    int x;
+    B(int i = 0) { x = i; }
+    virtual B aduna(B ob) { return x + ob.x; }
+    B minus() { return 1-x; }
+    void afisare(){ cout << x; }
+};
+
+class D: public B
+{
+public:
+    D(int i = 0) { x = i; }
+    B aduna(B ob) { return x + ob.x + 1; }
+};
+
+int main()
+{
+    B *p1, *p2;
+    p1 = new D(138);
+    p2 = new B(-37);
+    *p2 = p2->aduna(*p1);
+    *p1 = p2->minus();
+    p1->afisare();
+    return 0;
+}
+```
 <a name="teorie"></a>
 ## Teorie
 01. Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
