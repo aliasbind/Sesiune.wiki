@@ -8,6 +8,7 @@
 **[13](#13)** | **[14](#14)** | **[15](#15)** | **[16](#16)** | **[17](#17)** | **[18](#18)**
 **[19](#19)** | **[20](#20)** | **[21](#21)** | **[22](#22)** | **[23](#23)** | **[24](#24)**
 **[25](#25)** | **[26](#26)** | **[27](#27)** | **[28](#28)** | **[29](#29)** | **[30](#30)**
+**[31](#31)** | **[32](#32)** | **[33](#33)** | **[34](#34)** | **[35](#35)** | **[36](#36)**
 
 **[Sări la teorie](#teorie)**
 ***
@@ -787,7 +788,7 @@ int main()
 
 ***
 <a name="25"></a>
-**[25](25)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, precizați exact constructorii
+**[25](#25)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, precizați exact constructorii
 care se execută și în ce ordine. În caz negativ spuneți de ce nu este corect.
 
 ```c++
@@ -845,7 +846,7 @@ int main()
 
 ***
 <a name="26"></a>
-**[26](26)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[26](#26)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -877,7 +878,7 @@ int main()
 
 ***
 <a name="27"></a>
-**[27](27)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[27](#27)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -908,7 +909,7 @@ int main()
 
 ***
 <a name="28"></a>
-**[28](28)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[28](#28)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -952,7 +953,7 @@ int main()
 
 ***
 <a name="29"></a>
-**[29](29)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[29](#29)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -977,7 +978,7 @@ int main()
 
 ***
 <a name="30"></a>
-**[30](30)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+**[30](#30)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
 ```c++
@@ -1011,6 +1012,214 @@ int main()
     return 0;
 }
 ```
+
+***
+<a name="31"></a>
+**[31](#31)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz
+negativ spuneţi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+template <class tip>
+class cls
+{
+    tip z;
+    public: cls(tip i) { z = i; }
+    tip operator-(cls);
+};
+
+template <class tip>
+tip cls<tip>::operator-(cls<tip> a)
+{
+    return z - a.z;
+}
+
+template <class tip>
+tip dif(tip x, tip y)
+{
+    return x - y;
+}
+
+int dif(int x, int y)
+{
+    return x >= y ? x-y : y-x;
+}
+
+int main()
+{
+    cls<int> i=3; cls<float> j=4;
+    cout << dif(i,j);
+    return 0;
+}
+```
+
+***
+<a name="32"></a>
+**[32](#32)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz
+negativ spuneţi de ce nu este corect.
+
+```c++
+#include<iostream.h>
+
+class cls
+{
+    static int x;
+
+public:
+    cls(int i = 25) { x = i; }
+    friend int& f(cls);
+};
+
+int cls::x = -13;
+
+int& f(cls c)
+{
+    return c.x;
+}
+
+int main()
+{
+    cls d(15);
+    cout<<f(d);
+    return 0;
+}
+```
+
+***
+<a name="33"></a>
+**[33](#33)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz negativ spuneţi de ce nu este corect.
+
+```c++
+#include<iostream.h>
+
+class cls
+{
+    int v, nr;
+
+public:
+    cls(int i)
+    {
+        nr = i;
+        v = new int[i];
+    }
+
+    friend int& operator[](int);
+    friend ostream& operator<<(ostream&, cls);
+};
+
+int& operator[](cls& x, int i)
+{
+    return x.v[i];
+}
+
+ostream& operator<<(ostream& o, cls x)
+{
+    for(int i=0; i<x.nr; i++)
+        cout << x.v[i] <<" ";
+    return o;
+}
+
+int main()
+{
+    cls x(10);
+    x[5] = 7;
+    cout << x;
+    return 0;
+}
+```
+
+<a name="34"></a>
+**[34](#34)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz negativ spuneţi de ce nu este corect.
+
+```c++
+#include<iostream.h>
+
+class cls
+{
+    static int i;
+    int j;
+
+public:
+    cls(int x=7) { j = x; }
+    static int imp(int k)
+    {
+        cls a;
+        return i + k + a.j;
+    }
+};
+
+int cls::i;
+
+int main()
+{
+    int k=5;
+    cout << cls::imp(k);
+    return 0;
+}
+```
+
+***
+<a name="35"></a>
+**[35](#35)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz negativ spuneţi de ce nu este corect.
+
+```c++
+#include<iostream.h>
+class cls
+{
+    int x;
+
+public:
+    cls(int i = 32) { x = i; }
+    int f() const;
+};
+
+int cls::f() const
+{
+    return x++;
+}
+
+void main()
+{
+    const cls d(-15);
+    cout << d.f();
+}
+```
+
+***
+<a name="36"></a>
+**[36](#36)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează pentru o
+valoare întreagă citită egală cu 7, în caz negativ spuneţi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+float f(float f)
+{
+    if(f) throw f;
+    return f/2;
+}
+
+int main()
+{
+    int x;
+
+    try
+    {
+        cout << "Da-mi un numar intreg: ";
+        cin >> x;
+        if(x) f(x);
+        else throw x;
+        cout << "Numarul " << x << " e bun!" << endl;
+    }
+    catch (int i)
+    {
+        cout << "Numarul " << i << " nu e bun!" << endl;
+    }
+    
+    return 0;
+}
+```
+
 <a name="teorie"></a>
 ## Teorie
 01. Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
