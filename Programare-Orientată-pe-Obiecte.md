@@ -411,7 +411,7 @@ int main()
 
 ***
 <a name="13"></a>
-**[13](#13)**. Spuneţi de câte ori se execută fiecare constructor în programul de mai jos și în ce ordine.
+**[13](#13)**. Spuneți de câte ori se execută fiecare constructor în programul de mai jos și în ce ordine.
 
 ```c++
 #include <iostream.h>
@@ -1015,8 +1015,8 @@ int main()
 
 ***
 <a name="31"></a>
-**[31](#31)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz
-negativ spuneţi de ce nu este corect.
+**[31](#31)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
 
 ```c++
 #include <iostream.h>
@@ -1055,8 +1055,8 @@ int main()
 
 ***
 <a name="32"></a>
-**[32](#32)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz
-negativ spuneţi de ce nu este corect.
+**[32](#32)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
+negativ spuneți de ce nu este corect.
 
 ```c++
 #include<iostream.h>
@@ -1087,7 +1087,7 @@ int main()
 
 ***
 <a name="33"></a>
-**[33](#33)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz negativ spuneţi de ce nu este corect.
+**[33](#33)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz negativ spuneți de ce nu este corect.
 
 ```c++
 #include<iostream.h>
@@ -1129,7 +1129,7 @@ int main()
 ```
 
 <a name="34"></a>
-**[34](#34)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz negativ spuneţi de ce nu este corect.
+**[34](#34)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz negativ spuneți de ce nu este corect.
 
 ```c++
 #include<iostream.h>
@@ -1160,7 +1160,7 @@ int main()
 
 ***
 <a name="35"></a>
-**[35](#35)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează, în caz negativ spuneţi de ce nu este corect.
+**[35](#35)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz negativ spuneți de ce nu este corect.
 
 ```c++
 #include<iostream.h>
@@ -1187,8 +1187,8 @@ void main()
 
 ***
 <a name="36"></a>
-**[36](#36)**. Spuneţi dacă programul de mai jos este corect. În caz afirmativ, spuneţi ce afişează pentru o
-valoare întreagă citită egală cu 7, în caz negativ spuneţi de ce nu este corect.
+**[36](#36)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează pentru o
+valoare întreagă citită egală cu 7, în caz negativ spuneți de ce nu este corect.
 
 ```c++
 #include <iostream.h>
