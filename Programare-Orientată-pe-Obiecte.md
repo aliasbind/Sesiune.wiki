@@ -793,7 +793,7 @@ care se execută și în ce ordine. În caz negativ spuneți de ce nu este corec
 
 ```c++
 
-#include<iostream.h>
+#include <iostream.h>
 
 class cls1
 {
@@ -850,7 +850,8 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
+
 class cls
 {
     int x;
@@ -883,6 +884,7 @@ negativ spuneți de ce nu este corect.
 
 ```c++
 #include <iostream.h>
+
 class B
 {
     int a;
@@ -913,7 +915,8 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
+
 class B
 {
 protected:
@@ -957,7 +960,7 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
 
 class cls
 {
@@ -982,7 +985,7 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
 
 class B
 {
@@ -1020,6 +1023,7 @@ negativ spuneți de ce nu este corect.
 
 ```c++
 #include <iostream.h>
+
 template <class tip>
 class cls
 {
@@ -1059,7 +1063,7 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
 
 class cls
 {
@@ -1090,7 +1094,7 @@ int main()
 **[33](#33)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
 
 class cls
 {
@@ -1132,7 +1136,7 @@ int main()
 **[34](#34)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
 
 class cls
 {
@@ -1163,7 +1167,8 @@ int main()
 **[35](#35)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
+
 class cls
 {
     int x;
