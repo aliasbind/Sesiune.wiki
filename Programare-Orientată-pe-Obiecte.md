@@ -1238,16 +1238,15 @@ ce situații se folosește fiecare dintre ele.
 10\. Descrieți pe scurt diferența dintre transferul prin valoare și transferul prin
 referință al parametrilor în cazul apelului unei funcții.  
 11\. Spuneți pe scurt prin ce se caracterizează o metodă statică a unei clase.  
-12\. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și
-când se folosește fiecare metodă.
+12\. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și când se folosește fiecare metodă.  
 13\. Descrieți pe scurt constructorul de copiere și situațiile în care 
-acesta este folosit.
+acesta este folosit.  
 14\. Descrieți pe scurt ce reprezintă obiectul implicit al unei funcții.
-15\. Descrieți diferența dintre un pointer și o referință.
+15\. Descrieți diferența dintre un pointer și o referință.  
 16\. Descrieți pe scurt cum puteți prelua o dată prin incluziune și a doua 
 oară prin moștenire o clasă numar într-o clasă lista care descrie liste 
-nevide de dimensiune variabilă de elemente de tip numar.
+nevide de dimensiune variabilă de elemente de tip numar.  
 17\. Descrieți pe scurt metoda de identificare a tipului în timpul rulării 
-(RTTI).
+(RTTI).  
 18\. Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al 
-unei funcții și dacă da, în ce situații. Justificați.
+unei funcții și dacă da, în ce situații. Justificați.  
