@@ -1241,7 +1241,7 @@ referință al parametrilor în cazul apelului unei funcții.
 12\. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și când se folosește fiecare metodă.  
 13\. Descrieți pe scurt constructorul de copiere și situațiile în care 
 acesta este folosit.  
-14\. Descrieți pe scurt ce reprezintă obiectul implicit al unei funcții.
+14\. Descrieți pe scurt ce reprezintă obiectul implicit al unei funcții.  
 15\. Descrieți diferența dintre un pointer și o referință.  
 16\. Descrieți pe scurt cum puteți prelua o dată prin incluziune și a doua 
 oară prin moștenire o clasă numar într-o clasă lista care descrie liste 
