@@ -1222,21 +1222,32 @@ int main()
 
 <a name="teorie"></a>
 ## Teorie
-01. Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
-abstractă.
-02. Spuneți pe scurt prin ce se caracterizează un câmp static al unei clase.
-03. Spuneți ce reprezintă o funcție prietenă (friend) a unei clase.
-04. Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al unei funcții și dacă
-da, în ce situații. Justificați.
-05. Descrieți pe scurt ce reprezintă obiectul implicit al unei metode.
-06. Descrieți pe scurt ce reguli verifică supraîncărcarea operatorilor.
-07. Descrieți pe scurt diferența dintre funcțiile care returnează 
-valoare și cele care returnează referință.
-08. Descrieți pe scurt cum se pot defini funcții de conversie între tipuri (clase).
-09. Spuneți care este diferența dintre clasa generică (template) și clasa abstractă și în
+1\.  Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
+abstractă.  
+2\.  Spuneți pe scurt prin ce se caracterizează un câmp static al unei clase.  
+3\.  Spuneți ce reprezintă o funcție prietenă (friend) a unei clase.  
+4\.  Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al unei funcții și dacă
+da, în ce situații. Justificați.  
+5\.  Descrieți pe scurt ce reprezintă obiectul implicit al unei metode.  
+6\.  Descrieți pe scurt ce reguli verifică supraîncărcarea operatorilor.  
+7\.  Descrieți pe scurt diferența dintre funcțiile care returnează 
+valoare și cele care returnează referință.  
+8\.  Descrieți pe scurt cum se pot defini funcții de conversie între tipuri (clase).  
+9\.  Spuneți care este diferența dintre clasa generică (template) și clasa abstractă și în
 ce situații se folosește fiecare dintre ele.  
-10. Descrieți pe scurt diferența dintre transferul prin valoare și transferul prin
+10\. Descrieți pe scurt diferența dintre transferul prin valoare și transferul prin
 referință al parametrilor în cazul apelului unei funcții.  
-11. Spuneți pe scurt prin ce se caracterizează o metodă statică a unei clase.  
-12. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și
+11\. Spuneți pe scurt prin ce se caracterizează o metodă statică a unei clase.  
+12\. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și
 când se folosește fiecare metodă.
+13\. Descrieți pe scurt constructorul de copiere și situațiile în care 
+acesta este folosit.
+14\. Descrieți pe scurt ce reprezintă obiectul implicit al unei funcții.
+15\. Descrieți diferența dintre un pointer și o referință.
+16\. Descrieți pe scurt cum puteți prelua o dată prin incluziune și a doua 
+oară prin moștenire o clasă numar într-o clasă lista care descrie liste 
+nevide de dimensiune variabilă de elemente de tip numar.
+17\. Descrieți pe scurt metoda de identificare a tipului în timpul rulării 
+(RTTI).
+18\. Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al 
+unei funcții și dacă da, în ce situații. Justificați.
