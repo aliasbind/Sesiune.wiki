@@ -1,11 +1,11 @@
 ## Examene
 
-Materie                                |   Data   |   Sala             
--------------------------------------- | -------- | --------
-[Baze de date][BD]                     |   TBD    |   TBD   
-[Inteligență Artificială][IA]          |   TBD    |   TBD   
-[Metode de dezvoltare software][MDS]   |   TBD    |   TBD   
-Programare Logică                      |   TBD    |   TBD   
+Materie                                |   Data        |   Sala             
+-------------------------------------- | ------------- | --------
+[Baze de date][BD]                     |   17 iunie?   |   TBD   
+[Inteligență Artificială][IA]          |   TBD         |   TBD   
+[Metode de dezvoltare software][MDS]   |   TBD         |   TBD   
+Programare Logică                      |   TBD         |   TBD   
       
 ## Verificări
 
