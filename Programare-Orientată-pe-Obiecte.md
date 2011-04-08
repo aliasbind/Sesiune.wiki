@@ -1629,7 +1629,8 @@ int main()
     int i=0;
     for(; i<10; i++)
         p[i].set_x(i);
-    for(i=0; i<10; i++) cout << p[i].get_x(i);
+    for(i=0; i<10; i++)
+        cout << p[i].get_x(i);
     return 0;
 }
 ```
