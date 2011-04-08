@@ -11,8 +11,10 @@ Programare Logică                      |   TBD    |   TBD
 
 Materie                 |   Data   |   Sala
 ----------------------- | -------- | --------
-Rețele de calculatoare  |   TBD    |   TBD
 Statistică              |   TBD    |   TBD
+
+La Rețele de calculatoare nu se va mai ține examen, ci se va pune notă doar pe activitatea de la
+laborator. (HELL YEAH!)
 
 ## [[Arhivă semestrul 1|Anul II]]
 
