@@ -2110,14 +2110,18 @@ int main()
 
 <a name="teorie"></a>
 ## Teorie
-1\.  Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
-abstractă.  
-2\.  Spuneți pe scurt prin ce se caracterizează un câmp static al unei clase.  
-3\.  Spuneți ce reprezintă o funcție prietenă (friend) a unei clase.  
-4\.  Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al unei funcții și dacă
-da, în ce situații. Justificați.  
-5\.  Descrieți pe scurt ce reprezintă obiectul implicit al unei metode.  
-6\.  Descrieți pe scurt ce reguli verifică supraîncărcarea operatorilor.  
+
+### 2005
+1\. Descrieți trei metode de proiectare diferite prin care elementele unei clase se pot regăsi în
+dublu exemplar, sub diverse forme, în definiția altei clase.  
+2\. Spuneți ce este obiectul implicit al unei metode și descrieți pe scurt proprietățile pe care le
+cunoașteți despre acesta.  
+3\. Descrieți pe scurt moștenirea virtuală și scopul în care este folosită.  
+4\. Enumerați 3 metode de implementare a polimorfismului de compilare.  
+5\. Descrieți pe scurt mecanismul de tratare a excepțiilor.  
+6\. Descrieți pe scurt diferența dintre un pointer și o referință.  
+
+### 2006
 7\.  Descrieți pe scurt diferența dintre funcțiile care returnează 
 valoare și cele care returnează referință.  
 8\.  Descrieți pe scurt cum se pot defini funcții de conversie între tipuri (clase).  
@@ -2127,6 +2131,8 @@ ce situații se folosește fiecare dintre ele.
 referință al parametrilor în cazul apelului unei funcții.  
 11\. Spuneți pe scurt prin ce se caracterizează o metodă statică a unei clase.  
 12\. Spuneți care este diferența dintre incluziunea de clase și moștenirea de clase și când se folosește fiecare metodă.  
+
+### 2007
 13\. Descrieți pe scurt constructorul de copiere și situațiile în care 
 acesta este folosit.  
 14\. Descrieți pe scurt ce reprezintă obiectul implicit al unei funcții.  
@@ -2138,11 +2144,22 @@ nevide de dimensiune variabilă de elemente de tip numar.
 (RTTI).  
 18\. Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al 
 unei funcții și dacă da, în ce situații. Justificați.  
-19\. Descrieți trei metode de proiectare diferite prin care elementele unei clase se pot regăsi în
-dublu exemplar, sub diverse forme, în definiția altei clase.  
-20\. Spuneți ce este obiectul implicit al unei metode și descrieți pe scurt proprietățile pe care le
+
+### 2008
+19\.  Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
+abstractă.  
+20\.  Spuneți pe scurt prin ce se caracterizează un câmp static al unei clase.  
+21\.  Spuneți ce reprezintă o funcție prietenă (friend) a unei clase.  
+22\.  Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al unei funcții și dacă
+da, în ce situații. Justificați.  
+23\.  Descrieți pe scurt ce reprezintă obiectul implicit al unei metode.  
+24\.  Descrieți pe scurt ce reguli verifică supraîncărcarea operatorilor.  
+
+### 2009
+25\. Descrieți pe scurt cum se comportă constructorii de copiere la moștenire.  
+26\. Descrieți pe scurt operatorul `typeid`.  
+27\. Spuneți ce este obiectul implicit al unei metode și descrieți pe scurt proprietățile pe care le
 cunoașteți despre acesta.  
-21\. Descrieți pe scurt moștenirea virtuală și scopul în care este folosită.  
-22\. Enumerați 3 metode de implementare a polimorfismului de compilare.  
-23\. Descrieți pe scurt mecanismul de tratare a excepțiilor.  
-24\. Descrieți pe scurt diferența dintre un pointer și o referință.  
+28\. Descrieți pe scurt functiile virtuale și scopul în care sunt folosite.  
+29\. Descrieți pe scurt funcțiile constante si dați un exemplu de utilizare.  
+30\. Descrieți pe scurt diferența dintre un pointer și o referință.  
