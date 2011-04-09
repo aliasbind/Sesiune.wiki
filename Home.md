@@ -16,6 +16,11 @@ Statistică              |   TBD    |   TBD
 La Rețele de calculatoare nu se va mai ține examen, ci se va pune notă doar pe activitatea de la
 laborator. (HELL YEAH!)
 
+## Materii cu pagini proprii
+
+* **[[Programare Orientată pe Obiecte]]**
+* **[[Sisteme de Operare]]**
+
 ## [[Arhivă semestrul 1|Anul II]]
 
 [BD]:http://fmi.is-a-geek.net/index.php/Baze_de_date_(Ileana_Popescu)
