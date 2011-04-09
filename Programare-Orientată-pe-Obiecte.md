@@ -1693,3 +1693,11 @@ nevide de dimensiune variabilă de elemente de tip numar.
 (RTTI).  
 18\. Spuneți dacă o variabilă constantă poate fi transmisă ca parametru al 
 unei funcții și dacă da, în ce situații. Justificați.  
+19\. Descrieți trei metode de proiectare diferite prin care elementele unei clase se pot regăsi în
+dublu exemplar, sub diverse forme, în definiția altei clase.  
+20\. Spuneți ce este obiectul implicit al unei metode și descrieți pe scurt proprietățile pe care le
+cunoașteți despre acesta.  
+21\. Descrieți pe scurt moștenirea virtuală și scopul în care este folosită.  
+22\. Enumerați 3 metode de implementare a polimorfismului de compilare.  
+23\. Descrieți pe scurt mecanismul de tratare a excepțiilor.  
+24\. Descrieți pe scurt diferența dintre un pointer și o referință.  
