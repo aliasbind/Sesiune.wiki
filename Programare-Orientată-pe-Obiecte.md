@@ -1931,7 +1931,7 @@ int main()
 **[56](#56)**.  Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
 negativ spuneți de ce nu este corect.
 
-```c+++
+```c++
 #include <iostream.h>
 
 class A
@@ -2002,7 +2002,7 @@ int main()
 negativ spuneți de ce nu este corect.
 
 ```c++
-#include<iostream.h>
+#include <iostream.h>
 
 class A
 {
