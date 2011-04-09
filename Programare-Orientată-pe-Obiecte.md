@@ -1701,7 +1701,7 @@ int main()
 ***
 <a name="50"></a>
 **[50](#50)**. Spuneți dacă programul de mai jos este corect. În caz afirmativ, spuneți ce afișează, în caz
-      negativ spuneți de ce nu este corect.
+negativ spuneți de ce nu este corect.
 
 ```c++
 #include <iostream.h>
