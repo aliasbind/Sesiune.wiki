@@ -18,8 +18,13 @@ laborator. (HELL YEAH!)
 
 ## Materii cu pagini proprii
 
-* **[[Programare Orientată pe Obiecte]]**
+* **[[Programare Orientată pe Obiecte]]** 
+  * Cuprinde modele de subiecte date între anii 2005-2009.
+Ele sunt identice cu cele din [[pdf-uri|https://github.com/aliasbind/Sesiune/tree/master/an1/subiecte/POO]],
+însă am zis să le scriu pe categorii, într-un format mai plăcut ochilor și mai ușor de navigat.
 * **[[Sisteme de Operare]]**
+  * Cuprinde câteva rezolvări la subiecte date în anii anteriori, cerințele fiind luate de pe
+[[wikia cealaltă|http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)]].
 
 ## [[Arhivă semestrul 1|Anul II]]
 
