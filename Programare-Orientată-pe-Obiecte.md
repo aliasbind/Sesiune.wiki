@@ -1663,6 +1663,454 @@ int main()
 }
 ```
 
+***
+<a name="49"></a>
+**[49](#49)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A
+{
+    int x;
+
+public:
+    A(int i=0) { x = i; }
+    A operator+(const A& a) { return x + a.x; }
+    
+    template <class T>
+    friend ostream& operator<<(ostream&,T);
+};
+
+template <class T>
+ostream& operator<<(ostream& o, T t)
+{
+    o << t.x;
+    return o;
+}
+
+int main()
+{
+    A a1(33), a2(-21);
+    cout << a1+a2;
+    return 0;
+}
+```
+
+***
+<a name="50"></a>
+**[50](#50)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+      negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A
+{
+protected:
+    int x;
+
+public:
+    A(int i=-31) { x = i; }
+    virtual A operator+(A a) { return x + a.x; }
+};
+
+class B: public A
+{
+public:
+    B(int i=12) { x = i; }
+    B operator+(B b) { return x + b.x + 1; }
+    void afisare(){ cout << x; }
+};
+
+int main()
+{
+    A *p1 = new B, *p2 = new A;
+    B *p3 = new A(p2->operator+(*p1));
+    p3->afisare();
+    return 0;
+}
+```
+
+***
+<a name="51"></a>
+**[51](#51)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A
+{
+    int x;
+    static int y;
+
+public:
+    A(int i, int j) : x(i), y(j) {}
+    int f() const;
+};
+
+int A::y;
+int A::f() const { return y; }
+
+int main()
+{
+    const A a(21,2);
+    cout << a.f();
+    return 0;
+}
+```
+
+***
+<a name="52"></a>
+**[52](#52)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A
+{
+    int *v, dim;
+
+public:
+    A(int i)
+    {
+        dim = i;
+        v = new int[dim];
+        for(int j=0; j<dim; j++)
+            v[j] = j;
+    }
+
+    A(A& a)
+    {
+        dim = a.dim;
+        v = new int[dim];
+        for(int j=0; j<dim; j++)
+            v[j] = a.v[j];
+    }
+
+    ~A() { delete[] v; }
+    int size() { return dim; }
+    int& operator[](int i) { return v[i]; }
+    A operator+(A a1);
+};
+
+A A::operator+(A a1)
+{
+    A a2(0);
+    a2.dim = dim;
+    v = new int[a2.dim];
+
+    for(int j=0; j<a2.dim; j++)
+        a2.v[j] = v[j] + a1.v[j];
+    return a2;
+}
+
+ostream& operator<<(ostream& o, A a)
+{
+    for(int i=0; i<a.size(); i++)
+        cout << a[i] << " ";
+    return o;
+}
+
+int main()
+{
+    A a(10), b(10), c(10);
+    c = a+b;
+    cout << c;
+    return 0;
+}
+```
+
+***
+<a name="53"></a>
+**[53](#53)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A;
+
+class B
+{
+    int x;
+
+public:
+    B(int i=107) { x = i; }
+    operator A();
+};
+
+B::operator A() { return x; }
+
+class A
+{
+    int x;
+
+public:
+    A(int i=6) { x = i; }
+    int get_x() { return x; }
+};
+
+int main()
+{
+    B b;
+    A a = b;
+    cout << a.get_x();
+    return 0;
+}
+```
+
+***
+<a name="54"></a>
+**[54](#54)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+class A
+{
+    int x;
+
+public:
+    A(int i=0) : x(i) {}
+    int get_x() { return x; }
+    int& set_x(int i) { x = i; }
+};
+
+A operator=(A a1, A a2)
+{
+    a1.set_x(a2.get_x());
+    return a2;
+}
+
+int main()
+{
+    A a(212), b;
+    cout << (b=a).get_x();
+    return 0;
+}
+```
+
+***
+<a name="55"></a>
+**[55](#55)**. SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A
+{
+public:
+    int x;
+    A(int i=0) { x = i; }
+    virtual A minus() { return 1-x; }
+};
+
+class B: public A
+{
+public:
+    B(int i=0) { x = i; }
+    void afisare() { cout << x; }
+};
+
+int main()
+{
+    A *p1 = new B(18);
+    *p1 = p1->minus();
+    p1->afisare();
+    return 0;
+}
+```
+
+***
+<a name="56"></a>
+**[56](#56)**.  SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c+++
+#include <iostream.h>
+
+class A
+{
+    int x, *y;
+
+public:
+    A(int i)
+    {
+        x = i;
+        y = new int[x];
+    }
+
+    A(A& a)
+    {
+        x = a.x;
+        y = new int[x];
+    }
+
+    int get_x() const { return x; }
+};
+
+int f(A a) { return a.get_x(); }
+
+int main()
+{
+    const A a(5);
+    cout << (a.get_x() == f(a));
+    return 0;
+}
+```
+
+***
+<a name="57"></a>
+**[57](#57)**.  SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+class A
+{
+protected:
+    int x;
+
+public:
+    A(int i=14) { x=i; }
+};
+
+class B: A
+{
+public:
+    B(B& b) { x = b.x; }
+    void afisare() { cout<<x; }
+};
+
+int main()
+{
+    B b1, b2(b1);
+    b2.afisare();
+    return 0;
+}
+```
+
+***
+<a name="58"></a>
+**[58](#58)**.  SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include<iostream.h>
+
+class A
+{
+public:
+    int x;
+    A(int i=-13) { x = i; }
+};
+
+class B: virtual public A
+{
+public:
+    B(int i=-15) { x = i; }
+};
+
+class C: virtual public A
+{
+public:
+    C(int i=-17) { x = i; }
+};
+
+class D: virtual public A
+{
+public:
+    D(int i=-19) { x = i; }
+};
+
+class E: public B, public C, public D
+{
+public:
+    int y;
+    E(int i, int j) : D(i), B(j) { y = x + i + j; }
+    E(E& ob) { y = ob.x + ob.y; }
+};
+
+int main()
+{
+    E e1(-21,2), e2 = e1;
+    cout << e2.y;
+    char c;
+    cin >> c;
+    return 0;
+}
+```
+
+***
+<a name="59"></a>
+**[59](#59)**.  SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează pentru o
+valoare întreagă citită egală cu -35, în caz negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+int f(int y)
+{
+    if (y<0)
+        throw y;
+    return y/2;
+}
+
+int main()
+{
+    int x;
+    try
+    {
+        cout << "Da-mi un numar par: ";
+        cin >> x;
+    
+        if(x % 2)
+            x = f(x);
+        else
+            throw x;
+        cout << "Numarul " << x << " e bun!" << endl;
+    }
+    catch (int i)
+    {
+        cout << "Numarul " << i << " nu e bun!" << endl;
+    }
+    return 0;
+}
+```
+
+***
+<a name="60"></a>
+**[60](#60)**.  SpuneŃi dacă programul de mai jos este corect. În caz afirmativ, spuneŃi ce afişează, în caz
+negativ spuneŃi de ce nu este corect.
+
+```c++
+#include <iostream.h>
+
+template<class T>
+T f(T x, T y)
+{
+    return x+y;
+}
+
+int f(int x, int y)
+{
+    return x-y;
+}
+
+int main()
+{
+    int *a = new int(3), *b = new int(23);
+    cout << f(a,b);
+    return 0;
+}
+```
+
 <a name="teorie"></a>
 ## Teorie
 1\.  Spuneți ce reprezintă o funcție virtuală și în ce condiții o funcție virtuală definește o clasă
