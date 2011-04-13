@@ -1,17 +1,17 @@
 ## Examene
 
-Materie                                |   Data        |   Sala             
--------------------------------------- | ------------- | --------
-[Baze de date][BD]                     |   17 iunie?   |   TBD   
-[Inteligență Artificială][IA]          |   TBD         |   TBD   
-[Metode de dezvoltare software][MDS]   |   TBD         |   TBD   
-Programare Logică                      |   TBD         |   TBD   
+**Materie**                            |       **Data**        | **Sala**
+---------------------------------------|-----------------------|---------
+[Inteligență Artificială][IA]          |   31 mai, ora TBA     |   TBD   
+[Baze de date][BD]                     |   17 iunie, ora 9:00  |   TBD   
+[Metode de dezvoltare software][MDS]   |   TBD                 |   TBD   
+Programare Logică                      |   TBD                 |   TBD   
       
 ## Verificări
 
-Materie                 |   Data   |   Sala
------------------------ | -------- | --------
-Statistică              |   TBD    |   TBD
+**Materie**             | **Data** | **Sala**
+------------------------|----------|---------
+Statistică              |   TBD    |   TBD   
 
 La Rețele de calculatoare nu se va mai ține examen, ci se va pune notă doar pe activitatea de la
 laborator. (HELL YEAH!)
