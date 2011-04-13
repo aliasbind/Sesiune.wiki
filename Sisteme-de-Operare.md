@@ -1,15 +1,15 @@
 # Sisteme de Operare
 
 ## Cuprins
-**[1.  Fișiere](#1) **  
-**[2.  Fișiere](#2) **  
-**[3.  Procese](#3) **  
-**[4.  Semnale](#4) **  
-**[5.  Shared Memory](#5) **  
-**[6.  Semafoare](#6) **  
-**[7.  Procese](#7) **  
-**[8.  Fișiere](#8) **  
-**[9.  Directoare](#9) **  
+**[1.  Fișiere](#1)**  
+**[2.  Fișiere](#2)**  
+**[3.  Procese](#3)**  
+**[4.  Semnale](#4)**  
+**[5.  Shared Memory](#5)**  
+**[6.  Semafoare](#6)**  
+**[7.  Procese](#7)**  
+**[8.  Fișiere](#8)**  
+**[9.  Directoare](#9)**  
 **[10. Fișiere](#10)**  
 
 ## Știri 
@@ -17,7 +17,7 @@
 Adăugat un "Cuprins" pentru navigarea mai ușoară a paginii
 și două exerciții rezolvate date la grupa noastră în sesiunea trecută.
 
-**UPDATE 27.01 16:00 - 22:00 **  
+**UPDATE 27.01 16:00 - 22:00**  
 Adăugate încă două probleme cu procese și fișiere cu tot cu comentarii în sursă.
 
 **UPDATE 27.01 13:55**  
