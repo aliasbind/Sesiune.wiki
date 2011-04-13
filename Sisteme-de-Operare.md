@@ -15,7 +15,7 @@
 ## Știri 
 **UPDATE 04.04**  
 Adăugat un "Cuprins" pentru navigarea mai ușoară a paginii
-și două exerciții rezolvate, date la grupa noastră în sesiunea trecută.
+și două exerciții rezolvate date la grupa noastră în sesiunea trecută.
 
 **UPDATE 27.01 16:00 - 22:00 **  
 Adăugate încă două probleme cu procese și fișiere cu tot cu comentarii în sursă.
