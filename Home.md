@@ -2,10 +2,10 @@
 
 **Materie**                            |       **Data**        | **Sala**
 ---------------------------------------|-----------------------|---------
-[Inteligență Artificială][IA]          |   31 mai, ora TBA     |   TBD   
+[Inteligență Artificială][IA]          |   31 mai, ora TBD     |   TBD   
+[Metode de dezvoltare software][MDS]   |   5 iunie, ora TBD    |   TBD   
+Programare Logică                      |   10 iunie, ora TBD   |   TBD   
 [Baze de date][BD]                     |   17 iunie, ora 9:00  |   TBD   
-[Metode de dezvoltare software][MDS]   |   TBD                 |   TBD   
-Programare Logică                      |   TBD                 |   TBD   
       
 ## Verificări
 
