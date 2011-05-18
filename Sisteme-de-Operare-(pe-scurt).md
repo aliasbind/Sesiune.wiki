@@ -54,7 +54,6 @@
 ```
 
  * Citește conținutul directorului deschis mai înainte.
- * **Returnează** o structură ce conține date despre un fișier din acest director. La următoare apelare a lui `readdir()` se va obține o altă structură a altui fișier din director, și tot așa până cand nu mai sunt fișiere, caz în care se returnează `NULL`.
  * Structura `dirent` este definită astfel:
 ```c
   struct dirent
@@ -64,3 +63,5 @@
       ...               // Alte date neimportante.
   };
 ```
+
+* **Returnează** o structură ce conține date despre un fișier din acest director. La următoare apelare a lui `readdir()` se va obține o altă structură a altui fișier din director, și tot așa până cand nu mai sunt fișiere, caz în care se returnează `NULL`.
