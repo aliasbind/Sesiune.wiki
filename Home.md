@@ -1,11 +1,11 @@
 ## Examene
 
-**Materie**                            |                 **Data**                 | **Sala**
----------------------------------------|------------------------------------------|---------
-[Inteligență Artificială][IA]          |   Marți, 31 mai, ora 12:00               |   TBD   
-[Metode de dezvoltare software][MDS]   |   Duminică, 5 iunie, ora 14:00 (incert)  |   TBD   
-Programare Logică                      |   Vineri, 10 iunie, ora 14:00 (incert)   |   TBD   
-[Baze de date][BD]                     |   Vineri, 17 iunie, ora 9:00             |   TBD   
+**Materie**                            |             **Data**             | **Sala**
+---------------------------------------|----------------------------------|---------
+[Inteligență Artificială][IA]          |   Marți, 31 mai, ora 12:00       |   TBD   
+[Metode de dezvoltare software][MDS]   |   Duminică, 5 iunie, ora 14:00   |   TBD   
+Programare Logică                      |   Vineri, 10 iunie, ora 14:00    |   TBD   
+[Baze de date][BD]                     |   Vineri, 17 iunie, ora 9:00     |   TBD   
       
 ## Verificări
 
