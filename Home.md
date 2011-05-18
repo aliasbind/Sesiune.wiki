@@ -6,7 +6,8 @@
 [Metode de dezvoltare software][MDS]   |   Duminică, 5 iunie, ora 14:00   |   TBD   
 Programare Logică                      |   Vineri, 10 iunie, ora 14:00    |   TBD   
 [Baze de date][BD]                     |   Vineri, 17 iunie, ora 9:00     |   TBD   
-      
+
+**[[Sursa (PDF)|http://fmi.unibuc.ro/ro/pdf/2011/examene/mai-iunie/Programare_examene_anul%20II_sesiunea_22_mai-19_iunie_2011.pdf]]**
 ## Verificări
 
 **Materie**             |               **Data**               |    **Sala**
