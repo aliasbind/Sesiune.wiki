@@ -68,7 +68,7 @@
       ...               // Alte date neimportante.
   };
 ```
- * **Returnează** o structură ce conține date despre un fișier din acest director. La următoare apelare a lui `readdir()` se va obține o altă structură a altui fișier din director, și tot așa până cand nu mai sunt fișiere, caz în care se returnează `NULL`.
+ * **Returnează** o structură ce conține date despre un fișier din acest director. La următoarea apelare a lui `readdir()` se va obține o altă structură a altui fișier din director, și tot așa până cand nu mai sunt fișiere, caz în care se returnează `NULL`.
 
 ### Închidere
 ```c
@@ -77,3 +77,22 @@
 
  * Închide directorul reprezentat de `dirp`.
  * **Returnează** `0` dacă apelul s-a executat cu succes, `-1` altfel. La fel ca la `close()`, nu e cazul să verifici dacă apelul s-a executat sau nu cu succes.
+
+## Pipes (aka "Tuburi")
+### Crearea
+```c
+  int pipe(int pipefd[2]);
+```
+
+ * Primește ca parametru un vector de doi întregi în care se pun doi descriptori:
+   * Unul pentru citire (`pipefd[0]`)
+   * Unul pentru scriere (`pipefd[1]`)
+ * Se folosesc aceleași apeluri de I/O ca la fișiere, adică `read()` pentru citire din pipe și `write()` pentru scriere în pipe.
+ * **Returnează** `0` în caz de succes, `-1` în caz de eroare.
+
+### Închiderea
+ * Se face asemănător fișierelor, numai că se închid ambele capete:
+```c
+  close(pipefd[0]);
+  close(pipefd[1]);
+```
