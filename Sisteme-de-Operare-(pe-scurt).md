@@ -32,7 +32,7 @@
 
 ### Închidere
 ```c
-  int close(int fd)
+  int close(int fd)ș
 ```
 
  * Închide fișierul având descriptorul `fd`.
