@@ -59,5 +59,8 @@
 ```c
   struct dirent
   {
-      ino_t d_ino
+      ino_t d_ino;      // Numărul i-nodului.
+      char d_name[256]; // Numele fișierului.
+      ...               // Alte date neimportante.
+  };
 ```
