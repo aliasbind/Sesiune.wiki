@@ -7,6 +7,11 @@
  
  * Deschide fișierul aflat la calea `pathname` cu opțiunile date în `flags`.  
  * **Returnează** un descriptor la fișierul respectiv sau `-1` în caz de eroare.
+ * Câteva flag-uri importante:
+   * `O_RDONLY`, `O_WRONLY`, `O_RDWR` - deschide fișierul în modul Read-Only, Write-Only, respectiv Read-Write.
+   * `O_APPEND` - deschide fișierul în apendare, adică înainte de fiecare `write()` cursorul de scriere se va muta la sfârșitul fișierului.
+   * `O_EXCL` - în cazul în care fișierul nu există, `open()` va returna `-1` (eroare)
+   * `O_CREAT` - creează fișierul în cazul în care acesta nu există. De menționat că dacă se folosește acest flag, trebuie menționate și drepturile pe care le va avea fișierul, deci trebuie folosit apelul de mai jos cu 3 parametrii.
 
 ```c
   int open(const char *pathname, int flags, mode_t mode);
@@ -64,3 +69,11 @@
   };
 ```
  * **Returnează** o structură ce conține date despre un fișier din acest director. La următoare apelare a lui `readdir()` se va obține o altă structură a altui fișier din director, și tot așa până cand nu mai sunt fișiere, caz în care se returnează `NULL`.
+
+### Închidere
+```c
+  int closedir(DIR *dirp);
+```
+
+ * Închide directorul reprezentat de `dirp`.
+ * **Returnează** `0` dacă apelul s-a executat cu succes, `-1` altfel.
