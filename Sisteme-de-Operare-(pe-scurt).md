@@ -91,8 +91,48 @@
  * **Returnează** `0` în caz de succes, `-1` în caz de eroare.
 
 ### Închiderea
- * Se face asemănător fișierelor, numai că se închid ambele capete:
+Se face asemănător fișierelor, numai că se închid ambele capete:
 ```c
   close(pipefd[0]);
   close(pipefd[1]);
 ```
+
+## Shared Memory (Memorie Partajată)
+### Crearea
+```c
+  int shmget(key_t key, size_t size, int shmflg);
+```
+
+ * Ia id-ul unui segment de memorie partajată dat de cheia `key`, având mărimea `size`. În `shmflg` trebuie specificată cel puțin masca de drepturi (de obicei se folosește `0666`, adică citire și scriere pentru toți).
+ * Dacă se vrea creearea unui nou segment de memorie partajată, trebuie menționat `IPC_CREAT` în lista de flaguri. Totodată, dacă se vrea ca memoria partajată să nu poată fi accesată decât de procesele fiu, valoarea parametrului `key` trebuie să fie `IPC_PRIVATE`.
+ * **Returnează** un fel de descriptor ce poate fi folosit de apelurile de mai jos sau -1 în caz de eroare.
+
+### Atașarea
+```c
+  void *shmat(int shmid, const void *shmaddr, int shmflg);
+```
+
+ * Atașează segmentul de memorie în procesul curent. `shmid` este identificatorul segmentului de memorie obținut anterior cu `shmget()`, `shmaddr` este adresa unde va fi atașat segmentul (e recomandat să fie `NULL`; astfel va aloca sistemul de operare automat memoria), iar în `shmflg` ar trebui să fie niște flag-uri, dar nu observ niciunul important, deci îl lași `0`.
+ * **Returnează** un pointer la începutul segmentului de memorie în caz de succes, `(void *) -1` în caz de eroare.
+ * După apel, pointer-ul returnat va putea fi folosit ca orice vector în C.
+
+### Detașarea
+```c
+  int shmdt(const void *shmaddr);
+```
+
+ * Detașează segmentul de memorie care a fost atașat la adresa `shmaddr`.
+ * A nu se confunda cu distrugerea completă a segmentului de memorie. El încă mai există în sistem, dar nu în proces. Se poate, desigur, reatașa folosind același `shmid` returnat la început de `shmget()`.
+ * **Returnează** `0` în caz de succes, `-1` în caz de eroare.
+
+### Distrugerea
+```c
+  // Funcția pentru controlul memoriei partajate.
+  int shmctl(int shmid, int cmd, struct shmid_ds *buf);
+
+  // Apelul pentru distrugerea segmentului de memorie.
+  int shmctl(shmid, IPC_RMID, NULL);
+```
+
+ * Sterge din sistem segmentul și toate datele acestuia.
+ * **Returnează** `0` în caz de succes, `-1` în caz de eroare. `shmctl()` poate returna și alte valori, dar în acest cazul de stergere, nu.
