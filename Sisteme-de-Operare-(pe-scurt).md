@@ -76,4 +76,4 @@
 ```
 
  * Închide directorul reprezentat de `dirp`.
- * **Returnează** `0` dacă apelul s-a executat cu succes, `-1` altfel.
+ * **Returnează** `0` dacă apelul s-a executat cu succes, `-1` altfel. La fel ca la `close()`, nu e cazul să verifici dacă apelul s-a executat sau nu cu succes.
