@@ -37,3 +37,27 @@
 
  * Închide fișierul având descriptorul `fd`.
  * **Returnează** `0` dacă apelul se termină cu succes, `-1` altfel. (NOTĂ: Nu e cazul să verifici dacă apelul a eșuat sau nu).
+
+## Directoare
+
+### Deschidere
+```c
+  DIR *opendir(const char *name);
+```
+
+ * Deschide directorul dat la calea `name`.
+ * **Returnează** un fel de structură ajutătoare ce va fi folosită ulterior la alte funcții cu directoare. (spre exemplu în `readdir()` mai jos). În caz de eroare, returnează `NULL`.
+
+### Citire
+```c
+  struct dirent *readdir(DIR *dirp);
+```
+
+ * Citește conținutul directorului deschis mai înainte.
+ * **Returnează** o structură ce conține date despre un fișier din acest director. La următoare apelare a lui `readdir()` se va obține o altă structură a altui fișier din director, și tot așa până cand nu mai sunt fișiere, caz în care se returnează `NULL`.
+ * Structura `dirent` este definită astfel:
+```c
+  struct dirent
+  {
+      ino_t d_ino
+```
