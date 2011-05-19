@@ -21,7 +21,7 @@ laborator. (HELL YEAH!)
 
 * **[[Programare Orientată pe Obiecte]]** 
   * Cuprinde modele de subiecte date între anii 2005-2009.
-Ele sunt identice cu cele din [[pdf-uri|https://github.com/aliasbind/Sesiune/tree/master/an1/subiecte/POO]],
+Ele sunt identice cu cele din [[pdf-uri|https://github.com/aliasbind/Sesiune/tree/master/an1/POO/subiecte]],
 însă am zis să le scriu pe categorii, într-un format mai plăcut ochilor și mai ușor de navigat.
 * **[[Sisteme de Operare]]**
   * Cuprinde câteva rezolvări la subiecte date în anii anteriori, cerințele fiind luate de pe
