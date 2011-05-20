@@ -139,9 +139,26 @@ Se face asemănător fișierelor, numai că se închid ambele capete:
 
 ## Procese
 ### Crearea unui proces fiu
-```
+```c
   pid_t fork(void);
 ```
 
  * Crează un proces fiu din punctul apelării.
- * **Returnează** `PID`-ul procesului fiu în tată, `0` în procesul fiu sau `-1` în caz de eroare.
+ * **Returnează** PID-ul procesului fiu în tată, `0` în procesul fiu sau `-1` în caz de eroare.
+
+### Așteptarea terminării unui proces fiu
+```c
+  pid_t wait(int *status);
+```
+
+ * Așteaptă terminarea unui proces fiu și îi setează în `status` date despre terminarea sa. Se poate obține direct codul de retur, apelând macroinstrucțiunea (= un fel de funcție) `WIFEXITED(status);`.
+ * **Returnează** PID-ul primului proces fiu care și-a terminat execuția, `-1` în caz de eroare.
+
+### Substituirea unui proces curent cu altul
+
+```c
+  int execve(const char *filename, char *const argv[], char *const envp[]);
+```
+
+ * Execută fișierul aflat la calea `filename`, punându-i argumentele și environment-ul terminate printr-un `NULL` în vectorul `argv`, respectiv `envp`.
+ * **Returnează** `-1` în caz de eroare.
