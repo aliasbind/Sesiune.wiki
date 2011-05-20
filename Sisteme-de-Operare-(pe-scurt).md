@@ -131,8 +131,17 @@ Se face asemănător fișierelor, numai că se închid ambele capete:
   int shmctl(int shmid, int cmd, struct shmid_ds *buf);
 
   // Apelul pentru distrugerea segmentului de memorie.
-  int shmctl(shmid, IPC_RMID, NULL);
+  shmctl(shmid, IPC_RMID, NULL);
 ```
 
  * Sterge din sistem segmentul și toate datele acestuia.
  * **Returnează** `0` în caz de succes, `-1` în caz de eroare. `shmctl()` poate returna și alte valori, dar în acest cazul de stergere, nu.
+
+## Procese
+### Crearea unui proces fiu
+```
+  pid_t fork(void);
+```
+
+ * Crează un proces fiu din punctul apelării.
+ * **Returnează** `PID`-ul procesului fiu în tată, `0` în procesul fiu sau `-1` în caz de eroare.
