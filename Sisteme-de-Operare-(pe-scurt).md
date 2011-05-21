@@ -162,3 +162,38 @@ Se face asemănător fișierelor, numai că se închid ambele capete:
 
  * Execută fișierul aflat la calea `filename`, punându-i argumentele și environment-ul terminate printr-un `NULL` în vectorul `argv`, respectiv `envp`.
  * **Returnează** `-1` în caz de eroare.
+
+## Semnale
+### Transmiterea unui semnal
+```c
+  int kill(pid_t pid, int sig);
+```
+
+ * Transmite procesului identificat prin `pid` semnalul `sig`.
+ * **Returnează** `0` dacă apelul s-a executat cu succes, `-1` în caz de eroare.
+
+### "Mulțimea" de semnale
+
+```c
+  // Tipul:
+  sigset_t set;
+
+  // Funcțiile ce execută operații peste mulțimea respectivă:
+  int sigemptyset(sigset_t *set);
+  int sigfillset(sigset_t *set);
+  int sigaddset(sigset_t *set, int signum);
+  int sigdelset(sigset_t *set, int signum);
+  int sigismember(const sigset_t *set, int signum);
+```
+
+### Mascarea semnalelor
+
+```c
+  int sigprocmask(int how, const sigset_t *set, sigset_t *oldset);
+```
+
+### Montarea unui handler pentru un anumit semnal
+
+```c
+  int sigaction(int signum, const struct sigaction *act, struct sigaction *oldact);
+```
