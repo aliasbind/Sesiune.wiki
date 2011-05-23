@@ -2,10 +2,10 @@
 
 **Materie**                            |             **Data**             | **Sala**
 ---------------------------------------|----------------------------------|---------
-[Inteligență Artificială][IA]          |   Marți, 31 mai, ora 12:00       |   TBD   
-[Metode de dezvoltare software][MDS]   |   Duminică, 5 iunie, ora 14:00   |   TBD   
-Programare Logică                      |   Vineri, 10 iunie, ora 14:00    |   TBD   
-[Baze de date][BD]                     |   Vineri, 17 iunie, ora 9:00     |   TBD   
+[Inteligență Artificială][IA]          |   Marți, 31 mai, ora 12:00       |   Amf. I   
+[Metode de dezvoltare software][MDS]   |   Duminică, 5 iunie, ora 14:00   |   Amf. II   
+Programare Logică                      |   Vineri, 10 iunie, ora 14:00    |   Amf. Parter   
+[Baze de date][BD]                     |   Vineri, 17 iunie, ora 9:00     |   Amf. I   
 
 **[[Sursa (PDF)|http://fmi.unibuc.ro/ro/pdf/2011/examene/mai-iunie/Programare_examene_anul%20II_sesiunea_22_mai-19_iunie_2011.pdf]]**
 ## Verificări
