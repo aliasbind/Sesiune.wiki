@@ -10,9 +10,9 @@ Programare Logică                      |   Vineri, 10 iunie, ora 14:00    |   T
 **[[Sursa (PDF)|http://fmi.unibuc.ro/ro/pdf/2011/examene/mai-iunie/Programare_examene_anul%20II_sesiunea_22_mai-19_iunie_2011.pdf]]**
 ## Verificări
 
-**Materie**             |               **Data**               |    **Sala**
-------------------------|--------------------------------------|--------------
-Statistică              |   Joi, 19 mai, ora 14:00 (la curs)   |   Amf. Parter   
+**Materie**             |                   **Data**                    |         **Sala**
+------------------------|-----------------------------------------------|-------------------------
+<del> Statistică </del> | <del> Joi, 19 mai, ora 14:00 (la curs) </del> | <del> Amf. Parter </del>   
 
 La Rețele de calculatoare nu se va mai ține examen, ci se va pune notă doar pe activitatea de la
 laborator. (HELL YEAH!)
