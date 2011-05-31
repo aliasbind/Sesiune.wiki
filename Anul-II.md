@@ -47,14 +47,15 @@ Funcția returnează produsul scalar dintre `vec` și vectorul format din primel
 **Probabilități:**
 
 **I**.
->1. Se aruncă 2 zaruri
-     >1. Care e probabilitatea ca suma obținută să fie mai mare (>) ca 5?
-     >2. Dar probabilitatea ca minimul numerelor să fie impar?
-     >3. Cunoscând că suma obținută e mai mare ca 5, care e probabilitatea ca minimul numărului sa fie impar?
->2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase. Aflați repartiția, media și dispersia lui X.
 
->3.  
-     >1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = 
+1. Se aruncă 2 zaruri
+    1. Care e probabilitatea ca suma obținută să fie mai mare (>) ca 5?
+    2. Dar probabilitatea ca minimul numerelor să fie impar?
+    3. Cunoscând că suma obținută e mai mare ca 5, care e probabilitatea ca minimul numărului sa fie impar?
+2. O urnă are 3 bile albe și 7 negre. Se extrag, pe rând, 3 bile cu întoarcere. Fie X numărul bilelor albe extrase. Aflați repartiția, media și dispersia lui X.
+
+3.  
+    1. Aflați \( a \in \mathbb{R} \) astfel încât \( \rho(x) = 
                                               \left\{ 
                                                   \begin{array}{rr}
                                                      \displaystyle\frac{a}{\sqrt{1-x^2}}, \quad x \in (-1, 1) \\\
@@ -62,17 +63,18 @@ Funcția returnează produsul scalar dintre `vec` și vectorul format din primel
                                                   \end{array}
                                               \right. 
          \) să fie densitatea de repartiție a unei variabile aleatoare \( X \).
-     >2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
+    2. Pentru \( a \) găsit anterior, aflați media și funcția de repartiție a lui \( X \).
 
 **II**.
->1. Definiți:
-    >1. Probabilitate finit aditivă
-    >2. Corp borelian generat de o familie de submulțimi
-    >3. Evenimente independente
->2. Enunțați:
-    >1. Formula lui Poincare
-    >2. Schema bilei neîntoarse
-    >3. Inegalitatea lui Marcov
+
+1. Definiți:
+    1. Probabilitate finit aditivă
+    2. Corp borelian generat de o familie de submulțimi
+    3. Evenimente independente
+2. Enunțați:
+    1. Formula lui Poincare
+    2. Schema bilei neîntoarse
+    3. Inegalitatea lui Marcov
 3. Demonstrați inegalitatea lui Marcov
 
 ## Verificări
