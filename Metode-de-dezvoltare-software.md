@@ -43,6 +43,8 @@ Ieșirea dintr-un thread
   void pthread_exit(void *retval);
 ```
 
+### Mutex-uri
+
 Inițializarea unui mutex
 ```c
   int pthread_mutex_init(pthread_mutex_t *mutex, const pthread_mutexattr_t *attr);
