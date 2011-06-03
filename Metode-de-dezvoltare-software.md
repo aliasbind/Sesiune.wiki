@@ -16,7 +16,7 @@ Aflarea ID-ului procesului curent (0 = primul proces)
   MPI_Comm_rank(MPI_COMM_WORLD, &rank);
 ```
 
-Trimite array-ul care incepe la adresa `buf`, având mărime `count` și elementele de tip `dtype` și le
+Trimite array-ul care începe la adresa `buf`, având mărime `count` și elementele de tip `dtype` și le
 trimite la procesul `dest` cu tag-ul `tag` aflat în universul `comm` (de obicei `MPI_COMM_WORLD`).
 ```c
   int MPI_Send(void *buf, int count, MPI_Datatype dtype, int dest, int tag, MPI_Comm comm);
