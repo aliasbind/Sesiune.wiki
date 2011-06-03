@@ -28,5 +28,17 @@ La fel ca mai sus numai că primește `buf` și mai setează o variabilă `statu
 ```
 ## PThread
 
+Crearea unui thread
 ```c
+  int pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine) (void *), void *arg);
+```
+
+Așteptarea unui thread să termine
+```c
+  int pthread_join(pthread_t thread, void **retval);
+```
+
+Ieșirea dintr-un thread
+```c
+  void pthread_exit(void *retval);
 ```
