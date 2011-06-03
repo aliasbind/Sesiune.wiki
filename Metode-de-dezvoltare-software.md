@@ -30,7 +30,6 @@ La fel ca mai sus numai că primește `buf` și mai setează o variabilă `statu
 ```
 
 ### Subiecte
-
 1. Dată o matrice cu numere întregi, determinați dacă există o secvență crescătoare de valori într-o formă de **L**, anume crescătoare pe pozițiile \( (i, j), (i, j+1), (i, j+2), (i+1, j+2) \).
 
 2. Se dă problema înmulțirii matricilor pătrare, cu numere întregi, de dimensiune putere a lui 2. Descrieți informal un algoritm paralel de tip devide-et-impera pentru această problemă, apoi dați o implementare în MPI-pseudocod. Discutați pe scurt eficiența versiunii paralele față de cea secvențială.
