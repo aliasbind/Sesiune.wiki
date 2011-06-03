@@ -8,11 +8,13 @@ Inițializarea MPI-ului
 
 Aflarea "mărimii lumii" (determină câte procese există)
 ```c
+  int size;
   MPI_Comm_size(MPI_COMM_WORLD, &size);
 ```
 
 Aflarea ID-ului procesului curent (0 = primul proces)
 ```c
+  int rank;
   MPI_Comm_rank(MPI_COMM_WORLD, &rank);
 ```
 
