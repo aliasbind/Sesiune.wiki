@@ -1,11 +1,11 @@
 ## Examene
 
-**Materie**                            |             **Data**             | **Sala**
----------------------------------------|----------------------------------|---------
-[Inteligență Artificială][IA]          |   Marți, 31 mai, ora 12:00       |   Amf. I   
-[Metode de dezvoltare software][MDS]   |   Duminică, 5 iunie, ora 14:00   |   Amf. I   
-Programare Logică                      |   Vineri, 10 iunie, ora 14:00    |   Amf. I   
-[Baze de date][BD]                     |   Vineri, 17 iunie, ora 9:00     |   Amf. I   
+**Materie**                                   |             **Data**             | **Sala**
+----------------------------------------------|----------------------------------|---------
+[Inteligență Artificială][IA]                 |   Marți, 31 mai, ora 12:00       |   Amf. I   
+[Metode de dezvoltare software][MDS][★][MDSM] |   Duminică, 5 iunie, ora 14:00   |   Amf. I   
+Programare Logică                             |   Vineri, 10 iunie, ora 14:00    |   Amf. I   
+[Baze de date][BD]                            |   Vineri, 17 iunie, ora 9:00     |   Amf. I   
 
 **[[Sursa (PDF)|http://fmi.unibuc.ro/ro/pdf/2011/examene/mai-iunie/Programare_examene_anul%20II_sesiunea_22_mai-19_iunie_2011.pdf]]**
 ## Verificări
@@ -32,3 +32,4 @@ Ele sunt identice cu cele din [[pdf-uri|https://github.com/aliasbind/Sesiune/tre
 [BD]:http://fmi.is-a-geek.net/index.php/Baze_de_date_(Ileana_Popescu)
 [IA]:http://fmi.is-a-geek.net/index.php/Inteligenta_artificiala_(Florentina_Hristea)
 [MDS]:http://fmi.is-a-geek.net/index.php/Metode_de_dezvoltare_software_(Gheorghe_Stefanescu)
+[MDSM]:https://github.com/aliasbind/Sesiune/wiki/Metode-de-dezvoltare-software
