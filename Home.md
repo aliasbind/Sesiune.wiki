@@ -3,7 +3,7 @@
 **Materie**                                    |                **Data**               | **Sala**
 -----------------------------------------------|---------------------------------------|---------
 <del> [Inteligență Artificială][IA] </del>     | <del> Marți, 31 mai, ora 12:00 </del> | <del> Amf. I </del>   
-[Metode de dezvoltare software][MDS] [★][MDSM] |   Duminică, 5 iunie, ora 14:00        |   Amf. I   
+<del>[Metode de dezvoltare software][MDS] [★][MDSM]</del> | <del> Duminică, 5 iunie, ora 14:00 </del> |   <del> Amf. I </del>   
 Programare Logică                              |   Vineri, 10 iunie, ora 14:00         |   Amf. I   
 [Baze de date][BD]                             |   Vineri, 17 iunie, ora 9:00          |   Amf. I   
 
