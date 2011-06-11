@@ -4,7 +4,7 @@
 -----------------------------------------------|---------------------------------------|---------
 <del> [Inteligență Artificială][IA] </del>     | <del> Marți, 31 mai, ora 12:00 </del> | <del> Amf. I </del>   
 <del>[Metode de dezvoltare software][MDS] [★][MDSM]</del> | <del> Duminică, 5 iunie, ora 14:00 </del> |   <del> Amf. I </del>   
-Programare Logică                              |   Vineri, 10 iunie, ora 14:00         |   Amf. I   
+<del> Programare Logică </del>                 | <del> Vineri, 10 iunie, ora 14:00 </del> | <del> Amf. I </del>  
 [Baze de date][BD]                             |   Vineri, 17 iunie, ora 9:00          |   Amf. I   
 
 **[[Sursa (PDF)|http://fmi.unibuc.ro/ro/pdf/2011/examene/mai-iunie/Programare_examene_anul%20II_sesiunea_22_mai-19_iunie_2011.pdf]]**
