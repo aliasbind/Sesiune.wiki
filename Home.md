@@ -1,3 +1,5 @@
+# Pagina principală
+
 ## Materii cu pagini proprii
 
 * **[[Programare Orientată pe Obiecte]]** 
