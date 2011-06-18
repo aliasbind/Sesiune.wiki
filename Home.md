@@ -10,6 +10,7 @@ Ele sunt identice cu cele din [[pdf-uri|https://github.com/aliasbind/Sesiune/tre
   * **[[Apeluri de sistem|Sisteme de Operare (pe scurt)]]** - Conține un rezumat al apelurilor de sistem POSIX.
   * **[[Exerciții rezolvate|Sisteme de Operare]]** - Cuprinde câteva rezolvări la subiecte date în anii anteriori, cerințele fiind luate de pe
 [[wikia cealaltă|http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)]].
-
+* **[[Metode de dezvoltare software]]**
+  * Definirea funcțiilor elementare din Pthreads și MPI.
 ## [[Anul II]]
 
