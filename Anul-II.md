@@ -100,6 +100,31 @@ Am pus niște probleme rezolvate la Sisteme de Operare [[aici|Sisteme-de-Operare
 ### 10 Ianuarie 2011
 Am adăugat niște probleme rezolvate la SO [[aici|https://github.com/aliasbind/Sesiune/tree/master/an2/SO/probleme%20rezolvate]]. Toate problemele (mai puțin A2) au primit binecuvântarea d-lui Drăgulici.
 
+## Semestrul 2
+
+## Examene
+
+**Materie**                                    |                **Data**               | **Sala**
+-----------------------------------------------|---------------------------------------|---------
+<del> [Inteligență Artificială][IA] </del>     | <del> Marți, 31 mai, ora 12:00 </del> | <del> Amf. I </del>   
+<del>[Metode de dezvoltare software][MDS] [★][MDSM]</del> | <del> Duminică, 5 iunie, ora 14:00 </del> |   <del> Amf. I </del>   
+<del> Programare Logică </del>                 | <del> Vineri, 10 iunie, ora 14:00 </del> | <del> Amf. I </del>  
+<del> [Baze de date][BD] </del>                | <del> Vineri, 17 iunie, ora 9:00 </del> | <del> Amf. I </del>   
+
+**[[Sursa (PDF)|http://fmi.unibuc.ro/ro/pdf/2011/examene/mai-iunie/Programare_examene_anul%20II_sesiunea_22_mai-19_iunie_2011.pdf]]**
+## Verificări
+
+**Materie**             |                   **Data**                    |         **Sala**
+------------------------|-----------------------------------------------|-------------------------
+<del> Statistică </del> | <del> Joi, 19 mai, ora 14:00 (la curs) </del> | <del> Amf. Parter </del>   
+
+La Rețele de calculatoare nu se va mai ține examen, ci se va pune notă doar pe activitatea de la
+laborator. (HELL YEAH!)
+
+[BD]:http://fmi.is-a-geek.net/index.php/Baze_de_date_(Ileana_Popescu)
+[IA]:http://fmi.is-a-geek.net/index.php/Inteligenta_artificiala_(Florentina_Hristea)
+[MDS]:http://fmi.is-a-geek.net/index.php/Metode_de_dezvoltare_software_(Gheorghe_Stefanescu)
+[MDSM]:https://github.com/aliasbind/Sesiune/wiki/Metode-de-dezvoltare-software
 [GC]:http://fmi.is-a-geek.net/index.php/Geometrie_computationala_(Mihai_Sorin_Stupariu)
 [CC]:http://fmi.is-a-geek.net/index.php/Calculabilitate_si_complexitate_(Victor_Mitrana)
 [SO]:http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)
