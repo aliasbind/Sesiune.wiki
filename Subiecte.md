@@ -8,4 +8,4 @@ Această pagină conține linkuri la subiecte date la examene.
 
 **Anul 2**
 
-* Programare Logică (Ioana Leustean) - [[10.06.2011|http://fmi.is-a-geek.net/images/a/af/ExamenINFO-10Iunie2011.pdf]] | 09.09.2011
+* Programare Logică (Ioana Leustean) - [[10.06.2011|http://fmi.is-a-geek.net/images/a/af/ExamenINFO-10Iunie2011.pdf]] | 09.09.2011 (TODO)
