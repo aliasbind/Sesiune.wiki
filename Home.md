@@ -1,5 +1,7 @@
 # Pagina principală
 
+**[[Subiecte din anii anteriori|Subiecte]]**
+
 ## Materii cu pagini proprii
 
 * **[[Programare Orientată pe Obiecte]]** 
