@@ -1,4 +1,3 @@
-
 ## I. Instrucțiuni PL/SQL. Blocuri
 
 1. Atribuire
@@ -41,22 +40,20 @@ Sau următoarea formă, în care fiecare clauză WHEN conține o expresie boolea
     END CASE [eticheta];
 ```
 
-4. Instrucțiuni iterative
-
-a.
+4. Instrucțiuni iterative  
+    a.
 ```mysql
 	LOOP
 		secventa_de_comenzi
 	END LOOP;
 ```
-
-b.
+    b.
 ```mysql
 	WHILE conditie LOOP
 		secventa_de_comenzi
 	END LOOP;
 ```
-c.
+    c.
 ```mysql
 	FOR contor_ciclu IN [REVERSE] lim_inf..lim_sup LOOP
 		secventa_de_comenzi
