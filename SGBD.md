@@ -87,7 +87,7 @@ Exemplu:
 
 ## 2. Tipuri de date
 
-1. Înregistrări (RECORD)
+### 1. Înregistrări (RECORD)
 ```sql
 	TYPE nume_tip IS RECORD
 	(
@@ -110,7 +110,7 @@ Exemplu:
 	v_angajat individ;
 ```
 
-2. Colecții  
+### 2. Colecții  
 a. Index-by table
 ```sql
 	TYPE nume_tip IS TABLE OF tip INDEX BY tip_indexare
