@@ -41,7 +41,7 @@ Sau următoarea formă, în care fiecare clauză WHEN conține o expresie boolea
     END CASE [eticheta];
 ```
 
-4. Instrucțiuni iterative
+4. Instrucțiuni iterative  
 a.
 ```sql
 	LOOP
