@@ -1,4 +1,5 @@
 ## I. Instrucțiuni PL/SQL. Blocuri
+###
 
 1. Atribuire
 ```sql
@@ -85,9 +86,8 @@ Exemplu:
 	END;
 ```
 
-## 2. Tipuri de date
-
-### 1. Înregistrări (RECORD)
+## II. Tipuri de date
+1. **Înregistrări (RECORD)**
 ```sql
 	TYPE nume_tip IS RECORD
 	(
@@ -110,8 +110,8 @@ Exemplu:
 	v_angajat individ;
 ```
 
-### 2. Colecții  
-a. Index-by table
+2. **Colecții**  
+a. **Index-by table**
 ```sql
 	TYPE nume_tip IS TABLE OF tip INDEX BY tip_indexare
 ```
@@ -128,7 +128,7 @@ Exemplu:
 	tab_zile(2) := to_date('01-02-1970', 'dd-mm-yyyy');
 	tab_zile(6) := to_date('21-10-1981', 'dd-mm-yyyy');
 ```
-b. Vectori
+b. **Vectori**
 ```sql
 	TYPE nume_tip IS VARRAY(lungime_maxima) OF tip_elemente;
 ```
@@ -149,7 +149,7 @@ Exemplu
 	-- iar la fiecare apel al metodei EXTEND, el isi creste lungimea
 	-- cu 1.
 ```
-c. Nested tables (Tablouri imbricate)
+c. **Nested tables (Tablouri imbricate)**
 ```sql
 	TYPE nume_tip IS TABLE OF tip_elemente;
 ```
