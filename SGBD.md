@@ -42,6 +42,7 @@ Sau următoarea formă, în care fiecare clauză WHEN conține o expresie boolea
 ```
 
 4. Instrucțiuni iterative
+
 a.
 ```sql
 	LOOP
