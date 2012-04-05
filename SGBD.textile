@@ -1,4 +1,3 @@
-
 h2. I. Instrucțiuni PL/SQL. Blocuri
 
 # Atribuire
@@ -107,16 +106,57 @@ TYPE nume_tip IS TABLE OF tip INDEX BY tip_indexare
 ```
 Exemplu:
 ```sql
--- Declararea tipului
-TYPE zile_de_nastere IS TABLE OF date INDEX BY NUMBER;
+SET SERVEROUTPUT ON;
+DECLARE
+    -- Declar tipul elementelor din tabel.
+    TYPE pereche is RECORD
+    (
+        num NUMBER,
+        some_date date
+    );
 
--- Declararea unui tabel de tipul <zile_de_nastere>
-tab_zile zile_de_nastere;
+    -- Declar tabelul de elemente de tipul definit mai sus.
+    -- Il voi indexa in functie de intregi astfel incat sa ma refer la
+    -- elemente prin numere. (ex: v_tab(1), v_tab(2)).
 
--- Inserarea de valori intr-un tabel
-tab_zile(0) := to_date('01-01-1970', 'dd-mm-yyyy');
-tab_zile(2) := to_date('01-02-1970', 'dd-mm-yyyy');
-tab_zile(6) := to_date('21-10-1981', 'dd-mm-yyyy');
+    -- Poate fi folosit si BINARY_INTEGER pentru aceeasi cauza. De
+    -- mentionat ca elementele dintr-un INDEX-BY Table NU pot fi
+    -- indexate dupa tipuri standard precum INTEGER, NUMBER, etc. In
+    -- schimb pot fi indexate dupa string-uri (VARCHAR2 etc.)
+    TYPE valori is TABLE of pereche INDEX BY PLS_INTEGER;
+
+    -- Declar o variabila de tipul tabelului definit mai sus.
+    v_tab valori;
+    
+    -- Declar o variabila de tipul structurii definite mai sus in care
+    -- voi stoca informatiile ce vor fi puse ulterior in tabel.
+    v_pereche pereche;
+    v_start_date date := to_date('01-01-1970', 'dd-mm-yyyy');
+BEGIN
+    for i in 1..5 loop
+        -- Adaug in campul 'num1' pe i si in campul 'some_date' a "i"-a
+        -- zi dupa 01.01.1970.
+        v_pereche.num := i;
+        v_pereche.some_date := v_start_date + i;
+
+        -- Adaug in tabel structura realizata mai sus.
+        v_tab(i) := v_pereche;
+    end loop;
+
+    -- Afisez elementele vectorului, separand fiecare camp prin spatiu.
+    for i in 1..v_tab.COUNT loop
+        dbms_output.put_line(v_tab(i).num || ' ' ||
+            to_char(v_tab(i).some_date, 'dd-mm-yyyy'));
+    end loop;
+END;
+```
+Output-ul pentru aceste instrucțiuni este următorul:
+```
+1 02-01-1970
+2 03-01-1970
+3 04-01-1970
+4 05-01-1970
+5 06-01-1970
 ```
 ## **Vectori**
 ```sql
