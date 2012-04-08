@@ -1,10 +1,11 @@
-h2. I. Instrucțiuni PL/SQL. Blocuri
 
-# Atribuire
+== I. Instrucțiuni PL/SQL. Blocuri ==
+
+. Atribuire
 ```sql
 nume_variabila := expresie;
 ```
-# Instrucțiunea **IF**
+. Instrucțiunea **IF**
 ```sql
 IF conditie1 THEN
     secventa_de_comenzi_1
@@ -15,7 +16,7 @@ IF conditie1 THEN
     secventa_de_comenzi_n]
 END IF;
 ```
-# Instrucțiunea **CASE**
+. Instrucțiunea **CASE**
 ```sql
 CASE test_var
     WHEN valoare_1 THEN secventa_de_comenzi_1;
@@ -35,26 +36,26 @@ CASE
     [ELSE alta_secventa;]
 END CASE;
 ```
-# Instrucțiuni iterative  
-## **LOOP**
+. Instrucțiuni iterative  
+.. **LOOP**
 ```sql
 LOOP
     secventa_de_comenzi
 END LOOP;
 ```
-## **WHILE**
+.. **WHILE**
 ```sql
 WHILE conditie LOOP
     secventa_de_comenzi
 END LOOP;
 ```
-## **FOR**
+.. **FOR**
 ```sql
 FOR contor_ciclu IN [REVERSE] lim_inf..lim_sup LOOP
     secventa_de_comenzi
 END LOOP;
 ```
-# Declararea unui bloc
+. Declararea unui bloc
 ```sql
 [DECLARE
     instructiuni de declarare]
@@ -76,8 +77,8 @@ BEGIN
 END;
 ```
 
-h2. II. Tipuri de date
-# **Înregistrări (RECORD)**
+== II. Tipuri de date ==
+. **Înregistrări (RECORD)**
 ```sql
 TYPE nume_tip IS RECORD
 (
@@ -99,8 +100,8 @@ TYPE individ IS RECORD
 -- Declararea unei variabile de tipul <individ>
 v_angajat individ;
 ```
-# **Colecții**  
-## **Index-by table**
+. **Colecții**  
+.. **Index-by table**
 ```sql
 TYPE nume_tip IS TABLE OF tip INDEX BY tip_indexare
 ```
@@ -111,7 +112,7 @@ DECLARE
     -- Declar tipul elementelor din tabel.
     TYPE pereche is RECORD
     (
-        num NUMBER,
+        num number,
         some_date date
     );
 
@@ -123,7 +124,7 @@ DECLARE
     -- mentionat ca elementele dintr-un INDEX-BY Table NU pot fi
     -- indexate dupa tipuri standard precum INTEGER, NUMBER, etc. In
     -- schimb pot fi indexate dupa string-uri (VARCHAR2 etc.)
-    TYPE valori is TABLE of pereche INDEX BY PLS_INTEGER;
+    TYPE valori is TABLE OF pereche INDEX BY PLS_INTEGER;
 
     -- Declar o variabila de tipul tabelului definit mai sus.
     v_tab valori;
@@ -158,7 +159,7 @@ Output-ul pentru aceste instrucțiuni este următorul:
 4 05-01-1970
 5 06-01-1970
 ```
-## **Vectori**
+.. **Vectori**
 ```sql
 TYPE nume_tip IS VARRAY(lungime_maxima) OF tip_elemente;
 ```
@@ -175,7 +176,7 @@ DECLARE
 
     -- Declar array-ul de elemente definite mai sus si initializez
     -- acest array.
-    TYPE valori is VARRAY(256) of pereche;
+    TYPE valori is VARRAY(256) OF pereche;
     v_vec valori := valori();
     
     -- Declar o variabila de tipul structurii definite mai sus in care
@@ -215,15 +216,92 @@ Output-ul comenzii de mai sus va arăta în felul următor:
 4 3
 5 4
 ```
-## **Nested tables (Tablouri imbricate)**
+.. **Nested tables (Tablouri imbricate)**
 ```sql
 TYPE nume_tip IS TABLE OF tip_elemente;
 ```
 Exemplu
 ```sql
--- Declararea tipului
-TYPE preturi IS TABLE OF NUMBER;
+SET SERVEROUTPUT ON;
+DECLARE
+    -- Declar tipul elementelor din tabel.
+    TYPE pereche is RECORD
+    (
+        num number,
+        some_date date
+    );
 
--- Declararea unui tabel
-v_tab_preturi preturi;
+    -- Declar tabelul de elemente de tipul definit mai sus.
+    TYPE valori is TABLE OF pereche;
+
+    -- Declar o variabila de tipul tabelului definit mai sus.
+    v_tab valori := valori();
+    
+    -- Declar o variabila de tipul structurii definite mai sus in care
+    -- voi stoca informatiile ce vor fi puse ulterior in tabel.
+    v_pereche pereche;
+    v_start_date date := to_date('01-01-1970', 'dd-mm-yyyy');
+BEGIN
+    for i in 1..5 loop
+        -- Adaug in campul 'num1' pe i si in campul 'some_date' a "i"-a
+        -- zi dupa 01.01.1970.
+        v_pereche.num := i;
+        v_pereche.some_date := v_start_date + i;
+
+        -- Adaug in tabel structura realizata mai sus.
+        v_tab.EXTEND;
+        v_tab(v_tab.COUNT) := v_pereche;
+    end loop;
+
+    -- Afisez elementele vectorului, separand fiecare camp prin spatiu.
+    for i in 1..5 loop
+        dbms_output.put_line(v_tab(i).num || ' ' ||
+            to_char(v_tab(i).some_date, 'dd-mm-yyyy'));
+    end loop;
+END;
+.
+/
 ```
+Executând blocul de mai sus, vom obține următorul rezultat (identic cu cel de la "Index-by" table)
+```
+1 02-01-1970
+2 03-01-1970
+3 04-01-1970
+4 05-01-1970
+5 06-01-1970
+```
+
+De menționat este faptul că există diferențe între "Index-By Table" și "Nested Table" și anume:
+
+- Nested Table
+```sql
+-- Trebuie initializat
+-- tabelul cu un constructor.
+v_tab valori := valori();
+```
+```sql
+-- Nu este mentionat tipul dupa care se face
+-- ordonarea elementelor
+TYPE valori is TABLE OF pereche;
+```
+- Index-by Table
+```sql
+-- Initializarea se face implicit.
+v_tab valori;
+```
+```sql
+-- Este mentionat tipul in functie de care
+-- este determinata pozitia elementului in tabel
+TYPE valori is TABLE OF pereche INDEX BY PLS_INTEGER;
+```
+
+Totodată, următorul tabel descrie diferențele semnificative dintre tipul de colecții:
+
+[frame="topbot",options="header"]
+|====
+|Nested Table|Varray|Index-by Table
+|Nu are lungime maximă|Are lungime maximă|Nu are lungime maximă
+|Elementele pot fi așezate în așa fel încât să existe elemente lipsă între oricare două elemente atunci când în acele spații s-au aflat alte elemente care au fost scoase ulterior. Nu pot fi adăugate elemente într-un mod împrăștiat ca la Index-by Table.|Nu există locuri libere între elemente. Componentele unui Varray pot fi scoase doar de la sfârșitul vectorului.|Elementele sunt aranjate într-un mod "împrăștiat" (ex: pot fi adăugate elemente pe pozițiile 1, 2, 4, iar pe poziția 3 să nu fie nimic).
+|Poate fi stocat într-o bază de date.|Poate fi stocat într-o bază de date.|Nu poate fi stocat într-o bază de date.
+|Inițializarea se face prin constructor.|Inițializarea se face prin constructor.|Inițializarea se face la declarare (implicit).
+|====
