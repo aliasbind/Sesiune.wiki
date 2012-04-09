@@ -1,5 +1,5 @@
-
 == Cuprins ==
+[options="compact"]
 . <<blocuri,Instrucțiuni PL/SQL. Blocuri>>
 .. <<attr,Atribuire>>
 .. <<if,Instrucțiunea *IF*>>
@@ -325,3 +325,14 @@ Totodată, următorul tabel descrie diferențele semnificative dintre tipul de c
 |Poate fi stocat într-o bază de date.|Poate fi stocat într-o bază de date.|Nu poate fi stocat într-o bază de date.
 |Inițializarea se face prin constructor.|Inițializarea se face prin constructor.|Inițializarea se face la declarare (implicit).
 |====
+
+.Optional Title
+[source,perl]
+----
+# *Source* block
+# Use: highlight code listings
+# (require `source-highlight` or `pygmentize`)
+use DBI;
+my $dbh = DBI->connect('...',$u,$p)
+    or die "connect: $dbh->errstr";
+----
