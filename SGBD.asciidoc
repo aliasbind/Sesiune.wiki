@@ -1,6 +1,8 @@
+= Sisteme de gestiune a bazelor de date =
+
 == I. Instrucțiuni PL/SQL. Blocuri ==
 
-. Atribuire
+. pass:[<a name="attr"></a>]Atribuire
 ```sql
 nume_variabila := expresie;
 ```
