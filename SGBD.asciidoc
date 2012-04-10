@@ -15,7 +15,7 @@
 ... <<index-by, Index-by Table>>
 ... <<vector, Vectori>>
 ... <<nested, Nested Table (Tablouri imbricate)>>
-.. <<cursoare, Cursoare>>
+.. <<cursoare, Cursoare (*CURSOR*)>>
 
 == pass:[<a name="wiki-blocuri"></a>]I. Instrucțiuni PL/SQL. Blocuri ==
 
