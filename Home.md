@@ -14,5 +14,7 @@ Ele sunt identice cu cele din [[pdf-uri|https://github.com/aliasbind/Sesiune/tre
 [[wikia cealaltă|http://fmi.is-a-geek.net/index.php/Sisteme_de_operare_(Andrei_Baranga)]].
 * **[[Metode de dezvoltare software]]**
   * Definirea funcțiilor elementare din Pthreads și MPI.
+* **[[Sisteme de gestiune a bazelor de date|SGBD]]**
+  * Un mic tutorial despre PL / SQL.
 
 ## [[Anul II]]
