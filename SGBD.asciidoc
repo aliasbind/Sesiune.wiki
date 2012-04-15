@@ -1,21 +1,23 @@
 == Cuprins ==
 [options="compact"]
-. <<blocuri,Instrucțiuni PL/SQL. Blocuri>>
+. <<blocuri,*Instrucțiuni PL/SQL. Blocuri*>>
 .. <<attr,Atribuire>>
-.. <<if,Instrucțiunea *IF*>>
-.. <<case, Instrucțiunea *CASE*>>
+.. <<if,Instrucțiunea +IF+>>
+.. <<case, Instrucțiunea +CASE+>>
 .. <<iterativ, Instrucțiuni iterative>>
-... <<loop, *LOOP*>>
-... <<while, *WHILE*>>
-... <<for, *FOR*>>
+... <<loop, +LOOP+>>
+... <<while, +WHILE+>>
+... <<for, +FOR+>>
 .. <<decl_bloc, Declararea unui bloc>>
-. <<tip_date, Tipuri de date>>
-.. <<record, Înregistrări (*RECORD*)>>
+. <<tip_date, *Tipuri de date*>>
+.. <<record, Înregistrări (+RECORD+)>>
 .. <<colectii, Colecții>>
 ... <<index-by, Index-by Table>>
 ... <<vector, Vectori>>
 ... <<nested, Nested Table (Tablouri imbricate)>>
-.. <<cursoare, Cursoare (*CURSOR*)>>
+.. <<cursoare, Cursoare (+CURSOR+)>>
+. <<proc-si-func, *Proceduri și funcții*>>
+.. <<proc, Proceduri>>
 
 == pass:[<a name="wiki-blocuri"></a>]I. Instrucțiuni PL/SQL. Blocuri ==
 
@@ -23,7 +25,7 @@
 ```sql
 nume_variabila := expresie;
 ```
-. pass:[<a name="wiki-if"></a>]Instrucțiunea **IF**
+. pass:[<a name="wiki-if"></a>]Instrucțiunea +IF+
 ```sql
 IF conditie1 THEN
     secventa_de_comenzi_1
@@ -34,7 +36,7 @@ IF conditie1 THEN
     secventa_de_comenzi_n]
 END IF;
 ```
-. pass:[<a name="wiki-case"></a>]Instrucțiunea **CASE**
+. pass:[<a name="wiki-case"></a>]Instrucțiunea +CASE+
 ```sql
 CASE test_var
     WHEN valoare_1 THEN secventa_de_comenzi_1;
@@ -55,19 +57,19 @@ CASE
 END CASE;
 ```
 . pass:[<a name="wiki-iterativ"></a>]Instrucțiuni iterative  
-.. pass:[<a name="wiki-loop"></a>] *LOOP*
+.. pass:[<a name="wiki-loop"></a>] +LOOP+
 ```sql
 LOOP
     secventa_de_comenzi
 END LOOP;
 ```
-.. pass:[<a name="wiki-while"></a>] *WHILE*
+.. pass:[<a name="wiki-while"></a>] +WHILE+
 ```sql
 WHILE conditie LOOP
     secventa_de_comenzi
 END LOOP;
 ```
-.. pass:[<a name="wiki-for"></a>] *FOR*
+.. pass:[<a name="wiki-for"></a>] +FOR+
 ```sql
 FOR contor_ciclu IN [REVERSE] lim_inf..lim_sup LOOP
     secventa_de_comenzi
@@ -96,7 +98,7 @@ END;
 ```
 
 == pass:[<a name="wiki-tip_date"></a>]II. Tipuri de date ==
-. pass:[<a name="wiki-record"></a>] Înregistrări (*RECORD*)
+. pass:[<a name="wiki-record"></a>] Înregistrări (+RECORD+)
 ```sql
 TYPE nume_tip IS RECORD
 (
@@ -331,7 +333,7 @@ CURSOR nume_cursor IS
     SELECT ...
 ```
 Cursoarele sunt folosite pentru a itera peste (a parcurge) rezultatele
-query-urilor (SELECT-urilor) executate asupra tabelelor. Fie
+query-urilor (+SELECT+-urilor) executate asupra tabelelor. Fie
 configurația bazei de date generată de următorul script:
 ```sql
 CREATE TABLE myTable (
@@ -390,4 +392,53 @@ Ambele exemple produc următorul output:
 8 Sudan
 9 Belize
 10 Afghanistan
+```
+
+== pass:[<a name="wiki-proc-si-func"></a>]III. Proceduri și funcții ==
+. pass:[<a name="wiki-proc"></a>] *Proceduri*
+```sql
+CREATE OR REPLACE PROCEDURE nume_procedura [(lista parametrii)] AS
+    [declaratiile variabilelor locale]
+BEGIN
+    instructiuni
+END;
+```
+Parametrii se scriu sub forma +nume_parametru [scop] tip_parametru+,
+unde +[scop]+ poate fi: +in+, +out+, sau ambele (+in out+). Implicit,
+parametrii sunt de tipul +in+. Dacă se dorește memorarea unei valori
+într-o variabilă dată ca parametru, se folosește +out+, însă
+valoarea acestei variabile nu va putea fi citită decât dacă este
+însoțită de cuvântul cheie +in+.
++
+Exemplu de procedură:
+```sql
+-- Tabel in care retin numerele pare.
+CREATE TABLE pare (
+    nr number
+);
+
+-- Tabel in care retin numerele impare.
+CREATE TABLE impare (
+    nr number
+);
+
+-- Procedura primeste ca parametru un numar pe care il introduce in
+-- tabelul 'pare' daca numarul introdus este 'par', altfel este introdus
+-- tabelul 'impare'.
+CREATE OR REPLACE PROCEDURE my_procedure(val number) AS
+BEGIN
+    if val mod 2 = 0 then
+        insert into pare values (val);
+    else
+        insert into impare values (val);
+    end if;
+END;
+.
+/
+```
+În urma execuției următoarei secvențe de instrucțiuni, vor fi introduse
+numărul +2+ în tabelul +par+ și +3+ în tabelul +impar+.
+```sql
+call my_procedure(2);
+call my_procedure(3);
 ```
