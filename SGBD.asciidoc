@@ -18,6 +18,7 @@
 .. <<cursoare, Cursoare (+CURSOR+)>>
 . <<proc-si-func, *Proceduri și funcții*>>
 .. <<proc, Proceduri>>
+.. <<func, Funcții>>
 
 == pass:[<a name="wiki-blocuri"></a>]I. Instrucțiuni PL/SQL. Blocuri ==
 
@@ -441,4 +442,52 @@ numărul +2+ în tabelul +par+ și +3+ în tabelul +impar+.
 ```sql
 call my_procedure(2);
 call my_procedure(3);
+```
+
+. pass:[<a name="wiki-func"></a>] *Funcții*
+```sql
+CREATE OR REPLACE FUNCTION nume_functie [(lista parametrii)]
+    RETURN tip_valoare_returnata AS
+BEGIN
+    instructiuni
+END;
+```
+Funcțiile sunt asemănătoare procedurilor, singura diferență fiind faptul
+că ele trebuie să returneze și o valoare de tipul menționat în
+declarația funcției, conform definiției de mai sus.
++
+Exemplu:
+```sql
+CREATE OR REPLACE FUNCTION prim(n number) RETURN number AS
+    divisor number := 2;
+BEGIN
+    while divisor <= n/2 loop
+        if mod(n, divisor) = 0 then
+            return 0;
+        end if;
+        divisor := divisor + 1;
+    end loop;
+
+    return 1;
+END;
+.
+/
+```
+Funcția de mai sus primește un număr +n+ și returnează +1+ în cazul în
+care +n+ este prim, +0+ altfel. Iată un mod de utilizare al funcției:
+```sql
+SET SERVEROUTPUT ON;
+BEGIN
+    dbms_output.put_line(prim(6));
+    dbms_output.put_line(prim(7));
+    dbms_output.put_line(prim(9));
+END;
+.
+/
+```
+În urma executării acelor instrucțiuni, se va produce următorul output:
+```
+0
+1
+0
 ```
