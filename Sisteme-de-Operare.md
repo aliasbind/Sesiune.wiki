@@ -120,12 +120,17 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
       //creat deja)
       if( (fd_2 = open(f2, O_RDWR | O_CREAT | O_APPEND, 0644)) < 0)
       {
+          //nu ai putut deschide f2, dar f1 e deschis
+          close(fd_1);
           return -1;
       }
 
       //Mut cursorul de citire la poziția 'm' a fișierului
       if( lseek(fd_1, m, SEEK_SET) < 0)
       {
+          //nu ai putut face lseek, dar ele sunt tot deschise, si asta e ideea peste tot
+          close(fd_1);
+          close(fd_2);
           return -1;
       }
 
@@ -139,6 +144,8 @@ Se iau caracterele din fișierul `f1` dintre pozițiile `m` și `n` și se pun l
           //Citesc un char.
           if( read(fd_1, &temp, 1) < 0 )
           {
+              close(fd_1);
+              close(fd_2);
               return -1;
           }
 
